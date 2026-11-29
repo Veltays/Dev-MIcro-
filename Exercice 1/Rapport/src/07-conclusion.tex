@@ -1,0 +1,11 @@
+Ce labo nous a permis de comparer plusieurs façons de commander une LED.
+Avec Arduino, les fonctions sont simples à utiliser mais on ne voit pas ce qui se passe dans le microcontrôleur.
+Avec les registres, il faut bien repérer les bits à modifier, mais on voit plus directement ce qui se passe dans le microcontrôleur.
+
+Le polling vérifie régulièrement l'état du bouton, tandis que l'interruption réagit à un changement sur l'entrée.
+ Dans les deux cas, il faut tenir compte des rebonds du bouton. La pull-up permet aussi de garder un état défini lorsqu'il est relâché.
+
+Pour le clignotement, \texttt{delay()} est facile à comprendre, mais bloque le programme pendant l'attente. Avec \texttt{millis()}, on peut continuer à exécuter le reste du code entre deux changements d'état de la LED.
+
+Les projets et les fichiers du rapport sont disponibles sur mon dépôt GitHub :
+\url{https://github.com/Veltays/Dev-MIcro-/}.

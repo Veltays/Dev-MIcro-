@@ -1,0 +1,93 @@
+﻿\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\pdfminorversion=7
+\usepackage[french]{babel}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{verbatim}
+\usepackage{pdfpages}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{pdflscape}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[protrusion=true,expansion=false]{microtype}
+
+\setlength{\parindent}{0pt}
+
+\definecolor{reportblue}{HTML}{244B78}
+\usepackage{listings}
+\lstset{
+    language=C++,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{reportblue},
+    commentstyle=\color{gray},
+    breaklines=true,
+    columns=fullflexible,
+    keepspaces=true,
+    showstringspaces=false,
+    frame=single,
+    rulecolor=\color{gray!40},
+    aboveskip=0.7em,
+    belowskip=0.7em
+}
+
+\titleformat{\section}
+    {\Large\bfseries\color{reportblue}}
+    {\thesection}{0.8em}{}
+    [\vspace{0.15em}\titlerule]
+\titleformat{\subsection}
+    {\large\bfseries}
+    {\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}
+    {\normalsize\bfseries}
+    {\thesubsubsection}{0.7em}{}
+
+\titlespacing*{\section}{0pt}{0pt}{1.2em}
+\titlespacing*{\subsection}{0pt}{1.3em}{0.45em}
+\titlespacing*{\subsubsection}{0pt}{1em}{0.35em}
+
+\captionsetup{
+    font=small,
+    labelfont={bf,color=reportblue},
+    justification=centering,
+    skip=0.5em
+}
+
+\setlist[itemize]{leftmargin=1.8em,itemsep=0.15em,topsep=0.35em}
+\setlist[enumerate]{leftmargin=2em,itemsep=0.15em,topsep=0.35em}
+
+\setlength{\headheight}{14pt}
+\fancypagestyle{rapport}{
+    \fancyhf{}
+    \fancyhead[L]{\small\textsc{Exercice 1}}
+    \fancyhead[R]{\small\nouppercase{\rightmark}}
+    \fancyfoot[C]{\thepage}
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0pt}
+}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=reportblue,
+    urlcolor=reportblue,
+    pdftitle={Exercice 1 -- Entrées-sorties, polling et interruptions}
+}
+
+\graphicspath{{Assets/}}
+\sisetup{locale = FR}
+
+% Leave enough space for the bonus numbers in the table of contents.
+\makeatletter
+\renewcommand*{\l@subsection}{\@dottedtocline{2}{1.5em}{5em}}
+\renewcommand*{\l@subsubsection}{\@dottedtocline{3}{3.8em}{6.5em}}
+\makeatother
+
+

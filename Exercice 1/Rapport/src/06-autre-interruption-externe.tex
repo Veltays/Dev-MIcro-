@@ -1,0 +1,36 @@
+Pour ce dernier exercice, j'ai repris le code par registres du 1.2.4. Cette fois, le bouton utilise INT5 à la place d'INT4. Le principe reste le même : un appui change l'état de la LED.
+
+\subsection{Montage}
+
+Je déplace le fil du bouton de D2 vers D3, qui correspond à PE5 sur l'ATmega2560. Le bouton reste relié à la masse, avec une résistance de pull-up externe entre D3 et le +5 V. La LED reste sur D13 (PB7).
+
+\subsection{Code}
+
+Je configure PE5 en entrée et je laisse la pull-up interne désactivée. Dans EICRB, les bits ISC51 et ISC50 sont réglés sur 10 pour déclencher INT5 sur un front descendant, donc à l'appui.
+
+% rayso-begin
+\iffalse
+\begin{lstlisting}
+// Pin 3 (PE5): input with an external pull-up resistor.
+ClrBit(DDRE, PE5);
+ClrBit(PORTE, PE5);
+
+// INT5: falling edge.
+SetBit(EICRB, ISC51);
+ClrBit(EICRB, ISC50);
+EIFR = (1 << INTF5);
+SetBit(EIMSK, INT5);
+\end{lstlisting}
+\fi
+\begin{center}
+    \includegraphics[width=0.85\textwidth,height=0.35\textheight,keepaspectratio]{Assets/Autre interruption externe/images/code/autre-interruption-externe-int5.png}
+\end{center}
+% rayso-end
+
+EIMSK autorise INT5. La routine utilise maintenant \texttt{INT5\_vect}, mais garde le filtrage de 50 ms et le drapeau. La boucle principale change ensuite l'état de la LED, comme dans le 1.2.4.
+
+\subsection{Vérification}
+
+Le programme a été compilé et téléversé sur l'Arduino Mega. Le message « System ready » apparaît sur le port série au démarrage.
+
+Lors des tests, chaque appui sur le bouton branché sur D3 change l'état de la LED. L'interruption externe INT5 fonctionne donc comme prévu.
