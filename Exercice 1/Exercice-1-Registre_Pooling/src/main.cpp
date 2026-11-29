@@ -12,8 +12,7 @@ ButtonDriver button(Buttonpin); // Initialize button
 
 void setup() {
     Serial.begin(115200);
-    pinMode(led.led, OUTPUT);   
-    pinMode(button.button,INPUT);
+
 }
 
 void loop() {
