@@ -1,0 +1,862 @@
+Haute École de la Province de Liège
+        Sciences de l'ingénieur industriel
+ Orientation Électronique  Systèmes embarqués
+
+
+
+
+              Exercice 1
+              Entrées-sorties :
+
+        polling et interruptions
+
+
+
+
+ Cours :    Introduction à la programmation µC
+ Sujet :    Programmation de GPIO
+
+
+
+
+                  Réalisé par
+
+                  Yassine Gran
+
+
+
+           Année académique 20262027
+Exercice 1                                                                         Table des matières
+
+
+Table des matières
+
+
+
+1 Introduction                                                                                       1
+  1.1         Objectifs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    1
+
+2 Exercice 1.2 : commande d'une LED par bouton poussoir                                              2
+  1.2.1        Arduino avec du polling . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     3
+        1.2.1.1         Montage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      3
+        1.2.1.2         Classe LED . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     4
+        1.2.1.3         Classe bouton poussoir . . . . . . . . . . . . . . . . . . . . . . . .       6
+        1.2.1.4         Programme principal . . . . . . . . . . . . . . . . . . . . . . . . .        8
+  1.2.2        Arduino avec une interruption . . . . . . . . . . . . . . . . . . . . . . . . .       9
+        1.2.2.1         Montage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      9
+        1.2.2.2         Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    10
+  1.2.3        Registres avec du polling . . . . . . . . . . . . . . . . . . . . . . . . . . . .    12
+        1.2.3.1         Montage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     12
+        1.2.3.2         Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    13
+  1.2.4        Registres avec une interruption . . . . . . . . . . . . . . . . . . . . . . . . .    14
+        1.2.4.1         Montage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     14
+        1.2.4.2         Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    15
+  1.2.bonus Registres avec interruption et pull-up interne . . . . . . . . . . . . . . . . .        16
+        1.2.bonus.1 Montage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         16
+        1.2.bonus.2 Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        16
+
+3 Exercice 1.3 : clignotement d'une LED                                                             17
+  1.3.1       Arduino avec delay() . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      17
+  1.3.2       Arduino avec millis() . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     18
+  1.3.3       Registres avec millis() . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   19
+
+4 Questions d'analyse                                                                               20
+  4.1       Compréhension des codes . . . . . . . . . . . . . . . . . . . . . . . . . . . .         20
+      4.1.1         Quelle est la diérence entre EICRA et EICRB ? . . . . . . . . . .              20
+      4.1.2         Pourquoi utilise-t-on INT4_vect et non INT0_vect ? Quelles sont
+                    les possibilités sur l'Arduino Mega ? . . . . . . . . . . . . . . . . .         21
+      4.1.3         Utilisez-vous  volatile  dans vos déclarations de variables ? Si oui,
+                    que signie-t-il ? . . . . . . . . . . . . . . . . . . . . . . . . . . . .      22
+      4.1.4         L'instruction sei() est-elle indispensable ici ? Que fait-elle exacte-
+                    ment ? Quel registre utilise-t-elle ? . . . . . . . . . . . . . . . . . .       23
+      4.1.5         Expliquer la partie du code utilisant millis() . . . . . . . . . . . . .        24
+      4.1.6         Expliquer les opérateurs &, |, ~ et << . . . . . . . . . . . . . . . .          25
+  4.2       Lien avec le matériel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     28
+
+
+                                                 i
+Exercice 1                                                                       Table des matières
+
+
+       4.2.1        Identier les ports et bits associés à D2 et D13 . . . . . . . . . . .       28
+       4.2.2        Expliquer le rôle de la résistance de pull-up externe . . . . . . . .        29
+  4.3       Lien avec la datasheet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   30
+      4.3.1         La table des vecteurs d'interruption . . . . . . . . . . . . . . . . .       30
+      4.3.2         Le registre EICRB . . . . . . . . . . . . . . . . . . . . . . . . . . .      31
+      4.3.3         Le registre EIMSK . . . . . . . . . . . . . . . . . . . . . . . . . . .      32
+      4.3.4         Les registres DDRx et PORTx . . . . . . . . . . . . . . . . . . . .          33
+      4.3.5         Le rôle des bits ISC4x pour INT4 . . . . . . . . . . . . . . . . . .         34
+
+A Codes sources                                                                                  35
+
+
+
+
+                                                ii
+Exercice 1                                                                         1 Introduction
+
+
+1   Introduction
+
+
+Ce laboratoire porte sur la programmation de microcontrôleurs en C/C++. On y aborde la
+programmation avec la librairie Arduino, puis l'accès direct aux registres de l'ATmega2560.
+
+1.1 Objectifs
+
+ Programmer les entrées et sorties avec les fonctions Arduino et les registres.
+ Étudier les fonctions millis() et delay().
+ Utiliser un bouton poussoir muni d'une résistance de pull-up externe.
+ Répondre aux questions d'analyse et de compréhension du code.
+
+
+
+
+                                              1
+Exercice 1                               2 Exercice 1.2 : commande d'une LED par bouton poussoir
+
+
+2   Exercice 1.2 : commande d'une LED par bouton poussoir
+
+
+Cet exercice consiste à faire changer l'état d'une LED à chaque appui sur un bouton poussoir.
+J'ai gardé le même montage pour les quatre manipulations : le bouton sur la pin 2 avec une
+pull-up externe et la LED intégrée sur la pin 13.
+
+ 1. Librairie Arduino avec du polling.
+ 2. Librairie Arduino avec une interruption.
+ 3. Registres d'entrées-sorties avec du polling.
+ 4. Registres d'entrées-sorties avec une interruption.
+
+
+
+
+                                                   2
+Exercice 1                                                     1.2.1 Arduino avec du polling
+
+
+1.2.1 Arduino avec du polling
+
+1.2.1.1 Montage
+
+
+
+
+                  Figure 1  Montage du bouton avec une pull-up externe.
+
+
+
+
+                                            3
+Exercice 1                                                        1.2.1 Arduino avec du polling
+
+
+1.2.1.2 Classe LED
+Pour commencer, j'ai créé une classe pour ma LED. Le chier d'en-tête reprend sa pin, son état
+et les fonctions pour l'allumer, l'éteindre ou changer son état. Le constructeur sans paramètre
+utilise directement la pin 13.
+
+
+
+
+                   Figure 2  Déclaration de la classe LED : led_driver.h.
+
+
+
+
+                                              4
+Exercice 1                                                           1.2.1 Arduino avec du polling
+
+
+Dans le chier source, la fonction importante est digitalWrite(). Elle reçoit la pin et la valeur à
+lui donner : HIGH pour allumer la LED, LOW pour l'éteindre. La fonction change_state() inverse
+l'état mémorisé avec le !, puis applique cette nouvelle valeur à la sortie.
+
+
+
+
+                    Figure 3  Fonctions de la classe LED : led_driver.cpp.
+
+
+
+
+                                                5
+Exercice 1                                                         1.2.1 Arduino avec du polling
+
+
+1.2.1.3 Classe bouton poussoir
+J'ai ensuite fait la même chose pour le bouton. Cette classe garde le numéro de sa pin et permet
+de lire sa valeur avec GetCurrentValue().
+
+
+
+
+                 Figure 4  Déclaration de la classe bouton : button_driver.h.
+
+
+
+
+                                               6
+Exercice 1                                                          1.2.1 Arduino avec du polling
+
+
+Ici, c'est digitalRead() qui lit l'état de l'entrée. Avec notre pull-up externe, le bouton relâché
+donne HIGH. Lorsqu'on appuie, l'entrée est reliée à la masse et donne LOW.
+
+
+
+
+                      Figure 5  Lecture du bouton : button_driver.cpp.
+
+
+
+
+                                                7
+Exercice 1                                                       1.2.1 Arduino avec du polling
+
+
+1.2.1.4 Programme principal
+Dans setup(), j'ai conguré la LED en sortie et le bouton en entrée. Ensuite, loop() lit régu-
+lièrement le bouton : c'est le principe du polling.
+
+
+
+
+Avec la pull-up externe, un appui correspond à LOW. Je valide le nouvel état après 50 ms de
+stabilité et je change la LED uniquement au nouvel appui. L'appel led_toggle(0) évite le délai
+prévu par défaut dans la classe LED.
+
+
+
+
+                                              8
+Exercice 1                                                1.2.2 Arduino avec une interruption
+
+
+1.2.2 Arduino avec une interruption
+
+1.2.2.1 Montage
+
+
+
+
+                  Figure 6  Montage du bouton avec une pull-up externe.
+
+
+
+
+                                            9
+Exercice 1                                                   1.2.2 Arduino avec une interruption
+
+
+1.2.2.2 Code
+J'ai gardé les classes LED et bouton. Cette fois, j'utilise attachInterrupt(). L'appui déclenche
+une fonction sans attendre la prochaine lecture du bouton.
+
+
+
+
+Le mode FALLING correspond au passage de l'état haut à l'état bas, donc à l'appui. La fonction
+appelée met buttonPressed à true. Dans loop(), je remets ce drapeau à false puis je change
+l'état de la LED.
+
+
+
+
+Le mot volatile indique que ce drapeau peut être modié par l'interruption. Sa lecture et sa
+remise à zéro sont protégées brièvement pour ne pas perdre un appui entre ces deux opérations.
+
+                                              10
+Exercice 1                                                    1.2.2 Arduino avec une interruption
+
+
+La routine ignore les fronts acceptés à moins de 50 ms d'intervalle, et aucun achage série ne se
+fait dans l'interruption.
+
+
+
+
+                                               11
+Exercice 1                                                     1.2.3 Registres avec du polling
+
+
+1.2.3 Registres avec du polling
+
+1.2.3.1 Montage
+
+
+
+
+                  Figure 7  Montage du bouton avec une pull-up externe.
+
+
+
+
+                                           12
+Exercice 1                                                          1.2.3 Registres avec du polling
+
+
+1.2.3.2 Code
+Pour les registres, j'ai tout regroupé dans un seul chier, sans classe, comme pour la version avec
+interruption. Sur l'ATmega2560, la pin 2 correspond à PE4 et la pin 13 à PB7.
+Les macros permettent de modier un seul bit sans toucher aux autres : SetBit le met à 1,
+ClrBit le met à 0 et TestBit lit sa valeur.
+
+
+
+
+Pour le bouton, le bit 4 de DDRE est mis à 0 pour congurer l'entrée. La résistance de rappel est
+externe. Pour la LED, le bit 7 de DDRB est mis à 1 pour congurer la sortie.
+
+
+
+
+La lecture se fait dans PINE. Le ! inverse le résultat : reading vaut donc true quand le bouton
+est appuyé.
+À chaque changement de lecture, je mémorise le temps avec millis(). Si la valeur reste stable
+pendant 50 ms, je valide le nouvel état du bouton. La LED change uniquement lors d'un nouvel
+appui : la garder appuyée ne fait donc pas clignoter la LED. Il n'y a pas de delay() dans cette
+version.
+
+
+
+
+                                                13
+Exercice 1                                               1.2.4 Registres avec une interruption
+
+
+1.2.4 Registres avec une interruption
+
+1.2.4.1 Montage
+
+
+
+
+                  Figure 8  Montage du bouton avec une pull-up externe.
+
+
+
+
+                                           14
+Exercice 1                                                    1.2.4 Registres avec une interruption
+
+
+1.2.4.2 Code
+Pour cette dernière manipulation, j'ai conguré l'interruption directement dans les registres. Le
+bouton reste sur PE4, qui correspond à l'interruption externe INT4 sur la Mega.
+
+
+
+
+Dans EICRB, les bits ISC41:ISC40 sont réglés sur 10 pour déclencher sur un front descendant.
+EIMSK autorise ensuite INT4. L'instruction sei() autorise globalement les interruptions.
+
+
+
+
+La routine utilise millis() pour ignorer les fronts trop rapprochés : il faut au moins 50 ms
+depuis le dernier front accepté. Cela limite les déclenchements dus aux rebonds. Elle pose ensuite
+le drapeau buttonPressed, puis loop() inverse l'état de la LED et écrit dans PORTB.
+Les deux versions par interruption signalent donc l'appui au programme principal. Les versions en
+polling doivent relire l'entrée régulièrement, et leur temps de réaction dépend des délais présents
+dans la boucle.
+
+
+
+
+                                                15
+Exercice 1                                 1.2.bonus Registres avec interruption et pull-up interne
+
+
+1.2.bonus Registres avec interruption et pull-up interne
+
+1.2.bonus.1 Montage
+Pour le bonus, j'ai repris le montage du 1.2.4 en retirant la résistance externe. Le bouton est
+branché entre la pin 2 et la masse.
+
+
+
+
+                     Figure 9  Montage du bonus avec la pull-up interne.
+
+1.2.bonus.2 Code
+La pin reste congurée en entrée avec DDRE. Cette fois, je mets le bit PE4 de PORTE à 1 pour
+activer la pull-up interne.
+
+
+
+
+Le reste du code est le même que pour le 1.2.4. Au repos, l'entrée est à l'état haut. L'appui la
+met à l'état bas et déclenche INT4 sur un front descendant.
+
+
+
+
+                                              16
+Exercice 1                                              3 Exercice 1.3 : clignotement d'une LED
+
+
+3   Exercice 1.3 : clignotement d'une LED
+
+
+Cet exercice consiste à faire clignoter la LED avec une période d'une seconde. J'utilise la LED
+intégrée sur la pin 13 de la Mega : elle reste allumée pendant 500 ms, puis éteinte pendant 500
+ms.
+
+1.3.1 Arduino avec delay()
+
+Pour cette première version, j'ai conguré la LED en sortie avec pinMode(). Dans loop(), je
+l'allume avec digitalWrite(), j'attends 500 ms, puis je fais la même chose pour l'éteindre. Les
+deux attentes donnent une période de 1000 ms.
+
+
+
+
+La fonction delay() bloque le programme pendant l'attente. C'est simple pour faire clignoter
+une LED, mais la boucle ne peut pas faire autre chose pendant ce temps.
+
+
+
+
+                                              17
+Exercice 1                                                            1.3.2 Arduino avec millis()
+
+
+1.3.2 Arduino avec millis()
+
+Ici, j'ai gardé les fonctions Arduino pour la LED, mais j'ai remplacé les attentes par millis().
+La variable previousMillis garde le temps du dernier changement d'état.
+
+
+
+
+À chaque boucle, je vérie si 500 ms se sont écoulées. Si c'est le cas, j'inverse ledState et je
+mets la sortie à jour. La LED garde la même période, mais le programme continue de tourner
+entre deux changements.
+
+
+
+
+                                              18
+Exercice 1                                                            1.3.3 Registres avec millis()
+
+
+1.3.3 Registres avec millis()
+
+Pour cette version, j'ai repris le même principe que dans le 1.2 : un seul chier, sans classe. La
+pin 13 correspond à PB7. Je la congure en sortie avec DDRB, puis je commande la LED avec
+PORTB.
+
+
+
+
+Le calcul du temps reste le même que dans la version précédente. Seule la commande de la LED
+change : SetBit met le bit à 1 pour l'allumer, et ClrBit le remet à 0 pour l'éteindre.
+
+
+
+
+                                               19
+Exercice 1                                                               4 Questions d'analyse
+
+
+4   Questions d'analyse
+
+
+4.1 Compréhension des codes
+
+4.1.1 Quelle est la diérence entre EICRA et EICRB ?
+EICRA et EICRB, appelés External Interrupt Control Registers A et B, permettent de choisir
+les conditions de déclenchement des interruptions externes.
+Leur diérence vient des interruptions qu'ils contrôlent : EICRA concerne INT0 à INT3, et
+EICRB concerne INT4 à INT7. Dans notre exercice 1.2.4, le bouton utilise INT4, donc nous
+congurons EICRB.
+
+
+
+
+             Figure 10  Répartition des bits de conguration dans EICRA et EICRB.
+
+Chaque interruption possède deux bits, ISCn1 et ISCn0, qui dénissent son mode de déclenche-
+ment. Pour INT4, il s'agit de ISC41 et ISC40.
+
+                      ISCn1 ISCn0 Mode pour INT4 à INT7
+                      0         0        Niveau bas (LOW)
+                      0         1        Changement d'état (CHANGE)
+                      1         0        Front descendant (FALLING)
+                      1         1        Front montant (RISING)
+
+Référence : datasheet DS40002211A, sections 15.2.1 et 15.2.2, pages 110111.
+
+
+
+
+                                              20
+Exercice 1                                                          4.1 Compréhension des codes
+
+
+4.1.2 Pourquoi utilise-t-on INT4_vect et non INT0_vect ? Quelles sont les possibi-
+      lités sur l'Arduino Mega ?
+La consigne demande de brancher le bouton sur D2. Cette broche correspond à PE4 sur l'AT-
+mega2560, et PE4 est reliée à l'interruption externe INT4. C'est pour cette raison qu'on utilise
+INT4_vect.
+Pour utiliser INT0, il faudrait brancher le bouton sur D21, correspondant à PD0. Le numéro 43
+désigne la patte du microcontrôleur dans son boîtier TQFP, pas la broche D43 de la carte.
+
+                Broche Arduino Port et bit Interruption matérielle
+                D2                    PE4            INT4
+                D3                    PE5            INT5
+                D18                   PD3            INT3
+                D19                   PD2            INT2
+                D20                   PD1            INT1
+                D21                   PD0            INT0
+
+L'ATmega2560 possède aussi INT6 et INT7 sur PE6 et PE7, mais ces broches ne sont pas
+disponibles sur les connecteurs standards de la Mega 2560.
+Il existe également les interruptions PCINT, déclenchées sur changement d'état. Elles concernent
+uniquement les broches qui possèdent cette fonction et sont regroupées par vecteur. Elles ne sont
+donc pas disponibles sur toutes les broches.
+Attention à la numérotation : digitalPinToInterrupt(2) renvoie le numéro Arduino 0. Le c÷ur
+Arduino le relie à l'interruption matérielle INT4 ; cela ne transforme pas D2 en INT0.
+Références : brochage ociel de la Mega 2560, et datasheet, gure 1-1, page 2.
+
+
+
+
+                                               21
+Exercice 1                                                          4.1 Compréhension des codes
+
+
+4.1.3 Utilisez-vous  volatile  dans vos déclarations de variables ? Si oui, que
+      signie-t-il ?
+Oui, on l'utilise pour buttonPressed, car cette variable est modiée dans l'interruption puis lue
+dans loop().
+volatile indique au compilateur qu'il doit réellement eectuer les accès à cette variable. Il ne
+peut pas supposer qu'elle garde la même valeur entre deux lectures.
+Cela ne rend pas toutes les opérations atomiques. Même avec un booléen, lire le drapeau puis le
+remettre à zéro représente deux étapes. Dans nos versions par interruption, je protège brièvement
+ces deux étapes pour éviter de perdre un événement entre la lecture et la remise à zéro.
+La variable ledState n'a pas besoin d'être volatile, car elle est utilisée uniquement dans le pro-
+gramme principal. De même, lastInterrupt est utilisé uniquement par la routine d'interruption
+après son initialisation.
+
+
+
+
+                                               22
+Exercice 1                                                           4.1 Compréhension des codes
+
+
+4.1.4 L'instruction sei() est-elle indispensable ici ? Que fait-elle exactement ? Quel
+      registre utilise-t-elle ?
+Dans un programme Arduino classique, le c÷ur active déjà les interruptions avant setup(). Un
+appel supplémentaire à sei() n'est donc pas nécessaire pour cette seule raison.
+Dans notre version corrigée par registres, j'utilise toutefois cli() pendant la conguration, puis
+sei() pour réactiver les interruptions. Sans le framework Arduino, il faudrait également prévoir
+cette activation, par exemple avec sei().
+
+Que fait sei() ?
+sei(), pour Set Interrupt Enable, met à 1 le bit I, situé au bit 7 de SREG. L'eet sur ce bit
+correspond à :
+
+
+
+
+sei() utilise une instruction dédiée du processeur. À l'inverse, cli() met le bit I à 0.
+
+Quelle est la diérence avec EIMSK ?
+EIMSK autorise chaque interruption externe séparément. Pour qu'INT4 puisse être traitée, son
+bit dans EIMSK et le bit I de SREG doivent être à 1.
+
+                 Instruction             Fonction
+                 SetBit(EIMSK, INT4)     Autorise INT4 individuellement
+                 sei()                   Autorise globalement les interruptions
+                 cli()                   Désactive globalement les interruptions
+
+Références : datasheet, section 7.4.1, page 13, bit 7 de SREG ; section 15.2.3, page 111, EIMSK.
+
+
+
+
+                                               23
+Exercice 1                                                          4.1 Compréhension des codes
+
+
+4.1.5 Expliquer la partie du code utilisant millis()
+millis() retourne le nombre de millisecondes écoulées depuis le démarrage. Elle permet de
+mesurer le temps sans bloquer la boucle avec delay().
+
+
+
+
+Ici, previousMillis garde le temps de la dernière action. On le soustrait au temps actuel pour
+vérier si l'intervalle est écoulé. Si c'est le cas, on mémorise le nouveau temps et on exécute
+l'action.
+Dans le 1.3, l'intervalle vaut 500 ms : la LED change d'état deux fois par seconde. Dans les
+versions en polling du 1.2, on valide une lecture stable pendant 50 ms pour ltrer les rebonds.
+Dans les versions par interruption, on ignore les fronts acceptés à moins de 50 ms d'intervalle.
+La routine reste très courte : millis() ne progresse pas pendant l'interruption, donc on y lit le
+temps sans attendre.
+Les calculs utilisent des unsigned long. La soustraction conserve le bon temps écoulé lorsque le
+compteur déborde, tant que l'intervalle reste adapté à ce type.
+
+
+
+
+                                               24
+Exercice 1                                                             4.1 Compréhension des codes
+
+
+4.1.6 Expliquer les opérateurs &, |, ~ et <<
+On utilise ces opérateurs pour agir sur les bits des registres. Les fonctions Arduino réalisent aussi
+ce genre d'opérations, mais la librairie nous en cache les détails.
+
+& : ET binaire
+Le résultat vaut 1 uniquement lorsque les deux bits comparés valent 1.
+
+
+
+
+En binaire : 0101 & 0011 = 0001. Pour vérier le bit 2 d'un registre, on l'isole avec un masque :
+
+
+
+
+Le masque vaut 00000100. Si le résultat est non nul, le bit 2 est à 1.
+
+
+
+
+                                                 25
+Exercice 1                                                         4.1 Compréhension des codes
+
+
+| : OU binaire
+Le résultat vaut 1 lorsqu'au moins un des deux bits vaut 1. C'est ce qu'on utilise pour mettre
+un bit à 1 sans modier les autres.
+
+
+
+
+En binaire : 0101 | 0011 = 0111.
+
+~ : NON binaire
+Cet opérateur inverse tous les bits. Sur l'AVR, un int occupe 16 bits :
+
+
+
+
+La valeur 5 s'écrit 0000 0000 0000 0101. Son complément vaut 1111 1111 1111 1010, soit -6 en
+complément à deux. Dans ClrBit, on inverse le masque puis on fait un ET : seul le bit choisi est
+forcé à 0.
+
+
+
+
+                                              26
+Exercice 1                                                           4.1 Compréhension des codes
+
+
+<< : décalage vers la gauche
+Cet opérateur décale les bits vers la gauche. Dans les macros, il sert à placer le 1 à la position
+du bit qu'on veut modier.
+
+
+
+
+En binaire : 0101 décalé d'une position donne 1010. Un décalage peut multiplier une valeur par
+une puissance de deux, tant que le résultat reste représentable dans le type utilisé.
+
+
+
+
+                                               27
+Exercice 1                                                              4.2 Lien avec le matériel
+
+
+4.2 Lien avec le matériel
+
+4.2.1 Identier les ports et bits associés à D2 et D13
+Dans ces exercices, nous utilisons D2 pour le bouton en entrée et D13 pour la LED en sortie. Ces
+numéros Arduino correspondent à des ports et à des bits du microcontrôleur :
+
+                     Broche Arduino Port Bit Nom Utilisation
+                     D2                  E         4   PE4     Bouton
+                     D13                 B         7   PB7     LED
+
+C'est pour cette raison qu'on écrit :
+
+
+
+
+Référence : brochage ociel de l'Arduino Mega 2560.
+
+
+
+
+                                              28
+Exercice 1                                                                 4.2 Lien avec le matériel
+
+
+4.2.2 Expliquer le rôle de la résistance de pull-up externe
+La résistance de pull-up évite de laisser l'entrée du bouton ottante lorsqu'il est relâché. Elle
+relie l'entrée au +5 V pour lui donner un état haut déni.
+Quand on appuie, le bouton relie l'entrée à la masse : elle passe à LOW. La résistance limite
+alors le courant entre le +5 V et la masse.
+
+
+
+
+                   Figure 11  Principe de la pull-up externe, bouton relâché.
+
+Le mode INPUT seul n'assure pas un niveau haut au repos. Avec INPUT_PULLUP, Arduino active la
+résistance interne. Dans le 1.2, nous utilisons la résistance externe ; dans le bonus, nous activons
+la résistance interne directement avec PORTE.
+
+
+
+
+                                                29
+Exercice 1                                                               4.3 Lien avec la datasheet
+
+
+4.3 Lien avec la datasheet
+
+Les pages indiquées ci-dessous correspondent à la datasheet ATmega640/1280/1281/2560/2561,
+DS40002211A. Une copie est disponible dans les références du rapport.
+
+4.3.1 La table des vecteurs d'interruption
+Pages 101102, section 14.1, table 14-1 : Reset and Interrupt Vectors.
+Cette table donne l'adresse et la source de chaque vecteur. Les entrées 2 à 9 concernent INT0 à
+INT7. Les entrées 10 à 12 concernent les groupes PCINT0 à PCINT2 ; l'entrée 13 est celle du
+watchdog.
+
+
+
+
+                  Figure 12  Début de la table des vecteurs de l'ATmega2560.
+
+Dans notre code, le vecteur utilisé est INT4_vect, car D2 correspond à PE4 et donc à INT4. Le
+principe du drapeau est le suivant ; le programme complet ajoute le ltrage de 50 ms :
+
+
+
+
+                                              30
+Exercice 1                                                         4.3 Lien avec la datasheet
+
+
+4.3.2 Le registre EICRB
+Page 111, section 15.2.2.
+EICRB choisit les conditions de déclenchement d'INT4 à INT7. Pour INT4, on congure les bits
+ISC41 et ISC40.
+
+
+
+
+                      Figure 13  EICRB et les modes de déclenchement.
+
+Dans notre exercice, on choisit un front descendant :
+
+
+
+
+Cette conguration correspond au passage de HIGH à LOW lors de l'appui avec une pull-up.
+
+
+
+
+                                              31
+Exercice 1                                                             4.3 Lien avec la datasheet
+
+
+4.3.3 Le registre EIMSK
+Page 111, section 15.2.3.
+EIMSK autorise ou désactive séparément les interruptions externes INT0 à INT7. Le bit INT4
+est le bit 4 de ce registre.
+
+
+
+
+                     Figure 14  Masque des interruptions externes EIMSK.
+
+
+
+
+Le bit I de SREG doit aussi être à 1 pour que le processeur puisse traiter l'interruption.
+
+
+
+
+                                               32
+Exercice 1                                                             4.3 Lien avec la datasheet
+
+
+4.3.4 Les registres DDRx et PORTx
+Pages 6869, section 13.2.1 ; page 69, table 13-1. Les adresses de DDRB et PORTB gurent aussi
+page 96, sections 13.4.5 et 13.4.6.
+DDRx choisit la direction des broches : 0 pour une entrée, 1 pour une sortie. PORTx xe le
+niveau d'une sortie ; pour une entrée, il permet d'activer la pull-up interne si le bit PUD de
+MCUCR reste à 0.
+
+
+
+
+              Figure 15  Conguration des broches selon DDRx, PORTx et PUD.
+
+Dans notre code avec la pull-up externe :
+
+
+
+
+La lecture de l'entrée se fait dans PINx : ici, PINE pour le bouton.
+
+
+
+
+                                               33
+Exercice 1                                                              4.3 Lien avec la datasheet
+
+
+4.3.5 Le rôle des bits ISC4x pour INT4
+Page 111, section 15.2.2, table 15-3.
+ISC41 et ISC40 sont les deux bits de poids faible d'EICRB. Ils dénissent le type de déclenchement
+d'INT4.
+
+                          ISC41 ISC40 Déclenchement
+                          0          0        Niveau bas
+                          0          1        Tout changement d'état
+                          1          0        Front descendant
+                          1          1        Front montant
+
+Dans notre version par registres :
+
+
+
+
+La valeur 10 donne le mode FALLING, qui correspond à l'appui sur notre bouton.
+
+
+
+
+                                               34
+Exercice 1                               A Codes sources
+
+
+A   Codes sources
+
+
+Brochage de l'Arduino Mega 2560 :
+
+
+
+
+Consignes du laboratoire
+
+Énoncé des exercices GPIO.
+
+
+
+
+                                    35
+

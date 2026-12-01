@@ -1,0 +1,66 @@
+      Electronique numérique : Introduc on à la programma on µC : Par e pra que
+
+
+
+Chacun des exercices devra être testé sur l’arduino mega (ou uno) et devra être intégré au
+rapport ﬁnal. Le code sera obligatoirement commenté en anglais. Le rapport devra également
+comporter les rappels théoriques strictement nécessaires à la compréhension (ceci vous sera
+d’u lité lors de l’examen oral).
+
+Une explica on ﬁne et précise du code sera demandée lors de l’examen oral.
+
+1. Exercices sur les GPIO : (u lisa on des macros obligatoire)
+Les énoncés
+Câbler un bouton poussoir (muni d’une pull-up externe) sur une GPIO (pin 2 de l’arduino
+méga) et u liser la led intégrée sur la carte (pin 13)
+
+  1.1. Réaliser un schéma (dans le rapport) de la connexion du BP sur l’entrée de l’arduino
+      en reprenant le schéma équivalent d’une entrée.
+
+  1.2. Faire changer l’état de la led à chaque appui sur le BP en u lisant :
+            Les instruc ons Arduino, par lecture du port (boucle de pooling)
+            Les instruc ons Arduino, par interrup on (u lisa on a achInterrupt(…))
+            Les registres d’IO, par lecture du port (voir ques ons d’analyse)
+            Les registres d’IO, par interrup on (voir ques ons d’analyse)
+
+  1.3. Faire clignoter une LED avec une période d’une seconde en u lisant :
+           Les instruc ons Arduino, fonc on delay()
+           Les instruc ons Arduino, fonc on millis()
+           Les registres d’IO, fonc on millis() (voir ques ons d’analyse)
+
+Bonus : Refaire un des tests avec le BP (au choix) mais sans pull-up externe (u lisa on d’une
+pull-up interne)
+
+Questions d’analyse
+1. Compréhension des codes
+
+          Quelle est la di érence entre EICRA et EICRB ?
+          Pourquoi utilise-t-on INT4_vect et non INT0_vect ? Quelles sont les
+           possibilités sur l’arduino Mega ?
+          Utilisez-vous « volatile » dans vos déclarations de variables ? Si oui, que
+           signiﬁe-t-elle ?
+          L’instruction sei() est-elle indispensable ici ? Que fait elle exactement ? Faire
+           le lien avec le registre réellement utilisé (voir datasheet).
+          Expliquer clairement la partie du code utilisant la fonction millis()
+          Expliquer (si utilisés) en détails les lignes de code utilisant les opérateurs &, |,
+           ~, <<
+
+2. Lien avec le matériel
+
+          Identiﬁer les ports et bits associés à la pin 2 et à la pin 13 sur l’ATmega2560.
+          Expliquer le rôle de la résistance de pull-up externe.
+
+3. Lien avec le datasheet (toujours indiquer où trouver l’informa on dans le datasheet)
+
+Rechercher dans le datasheet de l’ATmega2560 :
+
+          La table des vecteurs d’interruption.
+          La conﬁguration des registres EICRB, EIMSK, DDRx, PORTx.
+           Que conﬁgure-t-on exactement via le registre EICRB et EIMSK (faire le lien
+           avec le code) ?
+          Le rôle des registres ISC4x pour INT4 (faire le lien avec le code).
+
+4. Modiﬁcation du code existant
+
+          Utiliser une autre interruption externe et vériﬁer que cela fonctionne.
+
