@@ -1,13 +1,65 @@
-\subsection{Schéma électrique}
+% Exercice 1.1 : clignotement de la LED intégrée de l'Arduino Mega.
+\subsection*{Montage}
+\begin{figure}[H]\centering\includegraphics[width=0.90\textwidth,height=0.65\textheight,keepaspectratio]{Assets/1.1-clignotement-led/Montage.png}\caption{Montage commun aux quatre variantes.}\end{figure}
 
-Le bouton est relié à D2 (PE4), avec une résistance de pull-up externe de 10 k\(\Omega\). Le schéma reprend aussi le modèle équivalent de l'entrée du microcontrôleur.
+\clearpage
+\subsection{Mode normal par polling}
+\newcommand{\codeimage}[3]{%
+    \subsubsection*{#1}
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.98\textwidth,height=0.68\textheight,keepaspectratio]{Assets/Rayso/#2.png}
+        \par\smallskip
+        \begin{minipage}{0.98\textwidth}
+            \raggedright #3
+        \end{minipage}
+        \par\smallskip
+    \end{figure}
+}
+\codeimage{Initialisation}{1_1_1_initialisation}{On importe la bibliothèque Arduino et on définit les macros pour modifier ou lire un bit. Les constantes servent ensuite au calcul du timer.}
+\codeimage{Fonction \texttt{set\_led\_pin()}}{1_1_1_set_led_pin}{On configure PB7, soit la broche 13, en sortie. On la met à 0 pour que la LED soit éteinte au départ.}
+\codeimage{Fonction \texttt{set\_clock\_prescale()}}{1_1_1_set_clock_prescale}{On choisit un prescaler de 1024. Le timer compte donc à 15\,625 Hz, soit un tick toutes les 64~\textmu s.}
+\codeimage{Fonction \texttt{set\_wgm\_mode()}}{1_1_1_set_wgm_mode}{On met les bits WGM à 0 pour choisir le mode Normal. Le compteur monte jusqu'à 65\,535, puis déborde et repart à 0.}
+\codeimage{Fonction \texttt{set\_TCNT1()}}{1_1_1_set_TCNT1}{On charge 57\,724 dans TCNT1. Il reste alors 7\,812 ticks avant le débordement, ce qui donne environ 0,5 seconde.}
+\codeimage{Fonction \texttt{setup()}}{1_1_1_setup}{On lance la communication série, puis on appelle les fonctions de configuration. Le timer est prêt pour faire clignoter la LED.}
+\codeimage{Variable globale}{1_1_1_global_value}{La variable \texttt{value} garde l'état de la LED. Elle vaut \texttt{false} au départ, donc la LED est éteinte.}
+\codeimage{Fonction \texttt{loop()}}{1_1_1_loop}{On surveille le flag TOV1. À chaque débordement, on inverse l'état de la LED, on recharge TCNT1 et on remet le flag à 0 en écrivant un 1.}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{Assets/1.1 - Schema Electrique/schemaElec.png}
-    \caption{Connexion du bouton et modèle équivalent de l'entrée GPIO de l'ATmega2560.}
-\end{figure}
+\clearpage
+\subsection{Mode CTC par polling}
+\codeimage{Initialisation}{1_1_2_initialisation}{On reprend la bibliothèque Arduino, les macros de manipulation des bits et les constantes pour calculer le temps de comptage.}
+\codeimage{Fonction \texttt{set\_led\_pin()}}{1_1_2_set_led_pin}{On met PB7 en sortie pour commander la LED de la broche 13. Elle est éteinte au départ.}
+\codeimage{Fonction \texttt{set\_clock\_prescale()}}{1_1_2_set_clock_prescale}{On divise l'horloge de 16 MHz par 1024. Comme avant, un tick du timer dure 64~\textmu s.}
+\codeimage{Fonction \texttt{set\_wgm\_mode()}}{1_1_2_set_wgm_mode}{On choisit le mode CTC avec WGM = 0100. Le compteur repart automatiquement à 0 après avoir atteint la valeur de comparaison OCR1A.}
+\codeimage{Fonction \texttt{set\_TCNT1()}}{1_1_2_set_TCNT1}{On met TCNT1 à 0 pour démarrer le comptage depuis le début.}
+\codeimage{Fonction \texttt{set\_OCR1A()}}{1_1_2_set_OCR1A}{On fixe OCR1A à 7\,811 pour obtenir environ 0,5 seconde entre deux comparaisons. On retire 1 car le comptage commence à 0.}
+\codeimage{Fonction \texttt{setup()}}{1_1_2_setup}{On initialise la communication série, la LED et le timer. On règle aussi OCR1A pour fixer le temps entre deux changements d'état.}
+\codeimage{Variable globale}{1_1_2_global_value}{On utilise \texttt{value} pour mémoriser si la LED doit être allumée ou éteinte. Au départ, elle est éteinte.}
+\codeimage{Fonction \texttt{loop()}}{1_1_2_loop}{On surveille OCF1A et on inverse l'état de la LED quand une comparaison arrive. On efface le flag, mais on ne recharge pas TCNT1 : le mode CTC s'en charge.}
 
+\clearpage
+\subsection{Mode normal par interruption}
+\codeimage{Initialisation}{1_1_3_initialisation}{On retrouve les imports, les macros et les constantes du mode Normal. Cette fois, le débordement sera traité par une interruption.}
+\codeimage{Variable globale}{1_1_3_global_value}{La variable \texttt{value} garde l'état de la LED. On ajoute \texttt{volatile} car elle est modifiée dans l'interruption et lue dans la boucle principale.}
+\codeimage{Routine \texttt{TIMER1\_OVF\_vect}}{1_1_3_TIMER1_OVF_vect}{Cette routine est appelée au débordement du timer. On inverse \texttt{value} et on recharge TCNT1, déclarée avant l'ISR. Le flag TOV1 est effacé automatiquement à l'entrée dans l'interruption.}
+\codeimage{Fonction \texttt{set\_led\_pin()}}{1_1_3_set_led_pin}{On configure la broche 13 en sortie via PB7. On démarre avec la LED éteinte.}
+\codeimage{Fonction \texttt{set\_clock\_prescale()}}{1_1_3_set_clock_prescale}{On garde le prescaler de 1024. Le timer avance donc d'un tick toutes les 64~\textmu s.}
+\codeimage{Fonction \texttt{set\_wgm\_mode()}}{1_1_3_set_wgm_mode}{On sélectionne le mode Normal en mettant les bits WGM à 0. Le timer déclenchera un débordement après sa valeur maximale.}
+\codeimage{Fonction \texttt{set\_TCNT1()}}{1_1_3_set_TCNT1}{On recharge le compteur à 57\,724 pour garder environ 0,5 seconde entre deux interruptions.}
+\codeimage{Fonction \texttt{set\_TIMSK1()}}{1_1_3_set_TIMSK1}{On active TOIE1 dans TIMSK1 pour autoriser l'interruption de débordement du Timer 1.}
+\codeimage{Fonction \texttt{setup()}}{1_1_3_setup}{On configure la LED, le prescaler et le mode Normal. On charge ensuite TCNT1 et on active l'interruption de débordement.}
+\codeimage{Fonction \texttt{loop()}}{1_1_3_loop}{La boucle applique simplement l'état de \texttt{value} à la LED. Elle ne surveille plus le flag, car l'interruption s'occupe du changement d'état.}
 
-
-
+\clearpage
+\subsection{Mode CTC par interruption}
+\codeimage{Initialisation}{1_1_4_initialisation}{On garde les mêmes macros et constantes. Le timer fonctionnera en CTC avec une interruption à chaque comparaison avec OCR1A.}
+\codeimage{Variable globale}{1_1_4_global_value}{On mémorise l'état de la LED dans \texttt{value}. Elle est \texttt{volatile} car l'interruption peut la modifier pendant l'exécution de la boucle.}
+\codeimage{Routine \texttt{TIMER1\_COMPA\_vect}}{1_1_4_TIMER1_COMPA_vect}{Cette routine inverse \texttt{value} à chaque comparaison avec OCR1A. Pas besoin de recharger le compteur en CTC.}
+\codeimage{Fonction \texttt{set\_led\_pin()}}{1_1_4_set_led_pin}{On configure PB7 en sortie et on la met à 0. La LED de la broche 13 est donc éteinte au démarrage.}
+\codeimage{Fonction \texttt{set\_clock\_prescale()}}{1_1_4_set_clock_prescale}{On choisit une division de l'horloge par 1024, ce qui donne une fréquence de comptage de 15\,625 Hz.}
+\codeimage{Fonction \texttt{set\_wgm\_mode()}}{1_1_4_set_wgm_mode}{On règle WGM sur 0100 pour activer le mode CTC. OCR1A fixe alors la limite de comptage.}
+\codeimage{Fonction \texttt{set\_TCNT1()}}{1_1_4_set_TCNT1}{On remet le compteur à 0 avant de commencer. Ensuite, le retour à 0 se fait automatiquement en CTC.}
+\codeimage{Fonction \texttt{set\_OCR1A()}}{1_1_4_set_OCR1A}{On calcule OCR1A pour avoir environ 0,5 seconde entre deux comparaisons. La valeur obtenue est 7\,811.}
+\codeimage{Fonction \texttt{set\_TIMSK1()}}{1_1_4_set_TIMSK1}{On active OCIE1A dans TIMSK1 pour autoriser l'interruption lors d'une comparaison avec OCR1A.}
+\codeimage{Fonction \texttt{setup()}}{1_1_4_setup}{On configure la LED et le timer en CTC, puis on fixe la valeur de comparaison. Pour finir, on autorise l'interruption correspondante.}
+\codeimage{Fonction \texttt{loop()}}{1_1_4_loop}{On allume ou on éteint la LED selon \texttt{value}. Le changement de cette variable se fait dans l'interruption.}

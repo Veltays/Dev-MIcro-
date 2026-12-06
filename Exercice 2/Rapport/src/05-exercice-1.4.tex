@@ -1,0 +1,53 @@
+% Exercice 1.4 : filtre RC passe-bas.
+\subsection{Montage}
+\begin{figure}[H]
+    \centering
+    \begin{overpic}[width=0.90\textwidth,height=0.48\textheight,keepaspectratio]{Assets/1.4-filtre-rc/images/Montage PasseBas.png}
+        % Correct the existing label without changing the experimental photo.
+        \put(57.6,52.6){\makebox(0,0){\rotatebox{-90}{\setlength{\fboxsep}{2pt}\colorbox[rgb]{0,0.2,1}{\makebox[0.055\textwidth][c]{\color{white}\sffamily\bfseries\tiny 10 k\(\Omega\)}}}}}
+    \end{overpic}
+    \caption{Montage réel du filtre passe-bas RC.}
+\end{figure}
+
+On utilise finalement une résistance de 10 k\(\Omega\) et un condensateur de 1~\textmu F.
+La constante de temps et la fréquence de coupure valent donc :
+\[
+    \tau = RC = 10\,000 \times 10^{-6} = 10\text{ ms},
+    \qquad f_c = \frac{1}{2\pi RC} \approx 15{,}92\text{ Hz}.
+\]
+Le filtre lisse le PWM. La tension moyenne théorique est $V_{dc} \approx D \times V_{cc}$, avec $D$ entre 0 et 1.
+Pour une alimentation nominale de 5 V, on obtient :
+
+\begin{center}
+\begin{tabular}{cc}
+    \toprule
+    Rapport cyclique & Tension moyenne théorique \\
+    \midrule
+    0\,\% & 0 V \\
+    25\,\% & 1,25 V \\
+    50\,\% & 2,50 V \\
+    75\,\% & 3,75 V \\
+    100\,\% & 5 V \\
+    \bottomrule
+\end{tabular}
+\end{center}
+Ces valeurs sont théoriques, ce ne sont pas des mesures expérimentales.
+
+\subsection{Code}
+\codeimage{Initialisation}{1_4_initialisation}{On reprend la sortie PWM sur la broche 11. Le filtre RC est placé après cette sortie pour lisser le signal.}
+\codeimage{Fonction \texttt{convert\_to\_8bits()}}{1_4_convert_to_8bits}{Comme pour le PWM, on passe d'un pourcentage à une valeur entre 0 et 255. Cette valeur est ensuite utilisée par \texttt{analogWrite()}.}
+\codeimage{Fonction \texttt{setup()}}{1_4_setup}{On met la broche 11 en sortie. Le filtrage se fait avec la résistance et le condensateur, pas dans le code.}
+\codeimage{Fonction \texttt{loop()}}{1_4_loop}{On augmente le rapport cyclique par pas de 10\,\% toutes les 100 ms. Le filtre RC lisse le PWM et la tension moyenne varie avec le rapport cyclique.}
+
+\subsection{Vérification à l'oscilloscope}
+\begin{figure}[H]
+    \centering
+    \begin{overpic}[width=0.90\textwidth,height=0.48\textheight,keepaspectratio]{Assets/1.4-filtre-rc/images/circuit.png}
+        \put(29.1,48.0){\color[HTML]{1C1F24}\rule{1.4\unitlength}{4.6\unitlength}}
+        \put(29.74,50.45){\makebox(0,0){\rotatebox{-90}{\textcolor[HTML]{3498DB}{\sffamily\fontsize{5}{6}\selectfont 10 k\(\Omega\)}}}}
+    \end{overpic}
+    \caption{Schéma de principe du branchement du filtre RC et de l'oscilloscope.}
+\end{figure}
+Ce schéma est illustratif : dans notre programme, la sortie PWM est la broche 11.
+Il ne remplace pas une mesure réelle du signal filtré.
+\acompleter{capture réelle à l'oscilloscope, tension mesurée et observations}

@@ -4,12 +4,14 @@
 \usepackage[french]{babel}
 \usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{graphicx}
+\usepackage[percent]{overpic}
 \usepackage{verbatim}
 \usepackage{pdfpages}
 \usepackage{amsmath}
 \usepackage{siunitx}
 \usepackage{booktabs}
 \usepackage{xcolor}
+\usepackage[obeyspaces]{url}
 \usepackage{hyperref}
 \usepackage{float}
 \usepackage{pdflscape}
@@ -66,7 +68,7 @@
 \setlength{\headheight}{14pt}
 \fancypagestyle{rapport}{
     \fancyhf{}
-    \fancyhead[L]{\small\textsc{Exercice 1}}
+    \fancyhead[L]{\small\textsc{Exercice 2}}
     \fancyhead[R]{\small\nouppercase{\rightmark}}
     \fancyfoot[C]{\thepage}
     \renewcommand{\headrulewidth}{0.4pt}
@@ -78,16 +80,38 @@
     colorlinks=true,
     linkcolor=reportblue,
     urlcolor=reportblue,
-    pdftitle={Exercice 1 -- Entrées-sorties, polling et interruptions}
+    pdftitle={Exercice 2 -- Timers et PWM}
 }
 
 \graphicspath{{Assets/}}
 \sisetup{locale = FR}
 
-% Leave enough space for the bonus numbers in the table of contents.
+% Leave enough space for the exercise numbers in the table of contents.
 \makeatletter
+\patchcmd{\l@section}{1.5em}{2.4em}{}{}
 \renewcommand*{\l@subsection}{\@dottedtocline{2}{1.5em}{5em}}
 \renewcommand*{\l@subsubsection}{\@dottedtocline{3}{3.8em}{6.5em}}
 \makeatother
 
 
+
+% Empty areas to complete as the laboratory progresses.
+\newcommand{\acompleter}[1]{\par\textit{À compléter : #1.}\par}
+% Keep the annex illustration and its explanations on the same page.
+\newenvironment{pageexplication}[1]{%
+    \subsubsection*{Explications : #1}
+}{%
+    \vfill
+    \clearpage
+}
+\newcommand{\captureavenir}[2]{%
+    \begin{figure}[H]
+        \centering
+        \IfFileExists{#1}{%
+            \includegraphics[width=0.90\textwidth,height=0.48\textheight,keepaspectratio]{#1}%
+        }{%
+            \fbox{\parbox[c][3cm][c]{0.86\textwidth}{\centering\textit{#2 à ajouter}}}%
+        }
+        \caption{#2.}
+    \end{figure}
+}

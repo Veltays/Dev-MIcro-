@@ -1,55 +1,61 @@
 \babel@toc {french}{}\relax 
-\contentsline {section}{\numberline {1}Introduction}{1}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Schéma électrique}{2}{subsection.1.1}%
-\contentsline {section}{\numberline {2}Exercice 1.2 : commande d'une LED par bouton poussoir}{3}{section.2}%
-\contentsline {subsection}{\numberline {1.2.1}Arduino avec du polling}{4}{subsection.2.1}%
-\contentsline {subsubsection}{\numberline {1.2.1.1}Montage}{4}{subsubsection.2.1.1}%
-\contentsline {subsubsection}{\numberline {1.2.1.2}Classe LED}{5}{subsubsection.2.1.2}%
-\contentsline {subsubsection}{\numberline {1.2.1.3}Classe bouton poussoir}{7}{subsubsection.2.1.3}%
-\contentsline {subsubsection}{\numberline {1.2.1.4}Programme principal}{9}{subsubsection.2.1.4}%
-\contentsline {subsection}{\numberline {1.2.2}Arduino avec une interruption}{10}{subsection.2.2}%
-\contentsline {subsubsection}{\numberline {1.2.2.1}Montage}{10}{subsubsection.2.2.1}%
-\contentsline {subsubsection}{\numberline {1.2.2.2}Code}{11}{subsubsection.2.2.2}%
-\contentsline {subsection}{\numberline {1.2.3}Registres avec du polling}{12}{subsection.2.3}%
-\contentsline {subsubsection}{\numberline {1.2.3.1}Montage}{12}{subsubsection.2.3.1}%
-\contentsline {subsubsection}{\numberline {1.2.3.2}Code}{13}{subsubsection.2.3.2}%
-\contentsline {subsection}{\numberline {1.2.4}Registres avec une interruption}{14}{subsection.2.4}%
-\contentsline {subsubsection}{\numberline {1.2.4.1}Montage}{14}{subsubsection.2.4.1}%
-\contentsline {subsubsection}{\numberline {1.2.4.2}Code}{15}{subsubsection.2.4.2}%
-\contentsline {subsection}{\numberline {1.2.bonus}Registres avec interruption et pull-up interne}{16}{subsection.2.5}%
-\contentsline {subsubsection}{\numberline {1.2.bonus.1}Montage}{16}{subsubsection.2.5.1}%
-\contentsline {subsubsection}{\numberline {1.2.bonus.2}Code}{16}{subsubsection.2.5.2}%
-\contentsline {section}{\numberline {3}Exercice 1.3 : clignotement d'une LED}{17}{section.3}%
-\contentsline {subsection}{\numberline {1.3.1}Arduino avec delay()}{17}{subsection.3.1}%
-\contentsline {subsection}{\numberline {1.3.2}Arduino avec millis()}{18}{subsection.3.2}%
-\contentsline {subsection}{\numberline {1.3.3}Registres avec millis()}{19}{subsection.3.3}%
-\contentsline {section}{\numberline {4}Questions d'analyse}{20}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Compréhension des codes}{20}{subsection.4.1}%
-\contentsline {subsubsection}{\numberline {4.1.1}Quelle est la différence entre EICRA et EICRB ?}{20}{subsubsection.4.1.1}%
-\contentsline {subsubsection}{\numberline {4.1.2}Pourquoi utilise-t-on INT4\_vect et non INT0\_vect ? Quelles sont les possibilités sur l'Arduino Mega ?}{21}{subsubsection.4.1.2}%
-\contentsline {subsubsection}{\numberline {4.1.3}Utilisez-vous « volatile » dans vos déclarations de variables ? Si oui, que signifie-t-il ?}{22}{subsubsection.4.1.3}%
-\contentsline {subsubsection}{\numberline {4.1.4}L'instruction sei() est-elle indispensable ici ? Que fait-elle exactement ? Quel registre utilise-t-elle ?}{23}{subsubsection.4.1.4}%
-\contentsline {paragraph}{Que fait sei() ?}{23}{subsubsection.4.1.4}%
-\contentsline {paragraph}{Quelle est la différence avec EIMSK ?}{23}{subsubsection.4.1.4}%
-\contentsline {subsubsection}{\numberline {4.1.5}Expliquer la partie du code utilisant millis()}{24}{subsubsection.4.1.5}%
-\contentsline {subsubsection}{\numberline {4.1.6}Expliquer les opérateurs \&, \textbar {}, \textasciitilde {} et \texttt {<{}<}}{25}{subsubsection.4.1.6}%
-\contentsline {paragraph}{\& : ET binaire}{25}{subsubsection.4.1.6}%
-\contentsline {paragraph}{\textbar {} : OU binaire}{26}{subsubsection.4.1.6}%
-\contentsline {paragraph}{\textasciitilde {} : NON binaire}{26}{subsubsection.4.1.6}%
-\contentsline {paragraph}{\texttt {<{}<} : décalage vers la gauche}{27}{subsubsection.4.1.6}%
-\contentsline {subsection}{\numberline {4.2}Lien avec le matériel}{28}{subsection.4.2}%
-\contentsline {subsubsection}{\numberline {4.2.1}Identifier les ports et bits associés à D2 et D13}{28}{subsubsection.4.2.1}%
-\contentsline {subsubsection}{\numberline {4.2.2}Expliquer le rôle de la résistance de pull-up externe}{29}{subsubsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.3}Lien avec la datasheet}{30}{subsection.4.3}%
-\contentsline {subsubsection}{\numberline {4.3.1}La table des vecteurs d'interruption}{30}{subsubsection.4.3.1}%
-\contentsline {subsubsection}{\numberline {4.3.2}Le registre EICRB}{31}{subsubsection.4.3.2}%
-\contentsline {subsubsection}{\numberline {4.3.3}Le registre EIMSK}{32}{subsubsection.4.3.3}%
-\contentsline {subsubsection}{\numberline {4.3.4}Les registres DDRx et PORTx}{33}{subsubsection.4.3.4}%
-\contentsline {subsubsection}{\numberline {4.3.5}Le rôle des bits ISC4x pour INT4}{34}{subsubsection.4.3.5}%
-\contentsline {section}{\numberline {5}Autre interruption externe}{35}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Montage}{35}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Code}{35}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Vérification}{35}{subsection.5.3}%
-\contentsline {section}{\numberline {6}Conclusion}{36}{section.6}%
-\contentsline {section}{\numberline {A}Brochage et codes sources}{37}{appendix.A}%
-\contentsline {section}{\numberline {B}\ignorespaces Consignes du laboratoire}{38}{appendix.B}%
+\contentsline {section}{Introduction}{1}{section*.1}%
+\contentsline {section}{\numberline {1.1}Clignotement d'une LED}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1.1}Mode normal par polling}{3}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Mode CTC par polling}{6}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.1.3}Mode normal par interruption}{10}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.1.4}Mode CTC par interruption}{14}{subsection.1.4}%
+\contentsline {section}{\numberline {1.2}Génération d'un signal d'horloge de 100 kHz}{18}{section.2}%
+\contentsline {subsection}{\numberline {1.2.1}Montage}{18}{subsection.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Code}{18}{subsection.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Vérification à l'oscilloscope}{21}{subsection.2.3}%
+\contentsline {section}{\numberline {1.3}Génération d'un signal PWM}{22}{section.3}%
+\contentsline {subsection}{\numberline {1.3.1}Montage}{22}{subsection.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Code}{22}{subsection.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Vérification à l'oscilloscope}{23}{subsection.3.3}%
+\contentsline {section}{\numberline {1.4}Filtre passe-bas RC}{24}{section.4}%
+\contentsline {subsection}{\numberline {1.4.1}Montage}{24}{subsection.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Code}{25}{subsection.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Vérification à l'oscilloscope}{26}{subsection.4.3}%
+\contentsline {section}{Questions d'analyse}{27}{section*.61}%
+\contentsline {subsection}{\numberline {1}Compréhension des codes}{27}{subsection.analyse.1}%
+\contentsline {subsubsection}{\numberline {1.1}Par polling}{27}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Expliquer ce qu'on peut configurer via les registres \texttt {TCCR1A/B}.}{27}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{COM -- Compare Output Mode}{27}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{WGM -- Waveform Generation Mode}{27}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{ICNC -- Input Capture Noise Canceler}{27}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{ICES -- Input Capture Edge Select}{28}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{CS -- Clock Select}{28}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Expliquer l'utilité d'un « prescaler ».}{28}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Expliquer le calcul permettant de trouver la période de débordement du timer et donc la valeur à placer dans \texttt {TCNT1} en mode normal et \texttt {OCR1} en mode CTC.}{29}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{Mode Normal}{29}{subsubsection.analyse.1.1}%
+\contentsline {subparagraph}{Mode CTC}{30}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Que se passe-t-il si on oublie de réinitialiser le flag \texttt {TOV1} ?}{30}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Expliquer les différences au niveau du code entre le mode normal et le mode CTC.}{30}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Pourquoi utiliser le mode CTC plutôt que le mode normal ?}{31}{subsubsection.analyse.1.1}%
+\contentsline {paragraph}{Que se passe-t-il si le polling est trop lent et rate le flag (\texttt {OCF1A} et \texttt {TOV1}) ?}{31}{subsubsection.analyse.1.1}%
+\contentsline {subsubsection}{\numberline {1.2}Par interruption}{31}{subsubsection.analyse.1.2}%
+\contentsline {paragraph}{Quel est le rôle des vecteurs d'interruption \texttt {TIMER1\_OVF\_vect} et \texttt {TIMER1\_COMPA\_vect} ?}{31}{subsubsection.analyse.1.2}%
+\contentsline {paragraph}{Pourquoi faut-il recharger \texttt {TCNT1} dans l'interruption ?}{31}{subsubsection.analyse.1.2}%
+\contentsline {paragraph}{Que se passe-t-il si on oublie d'activer \texttt {TIMSK1 |= (1 <{}< TOIE1)} ?}{31}{subsubsection.analyse.1.2}%
+\contentsline {subsection}{\numberline {2}Liens vers le datasheet}{32}{subsection.analyse.2}%
+\contentsline {paragraph}{Dans quelle section du datasheet trouve-t-on la description des registres \texttt {TCCR1A}, \texttt {TCCR1B}, \texttt {TCNT1}, \texttt {OCR1A}, \texttt {TIFR1} ?}{32}{subsection.analyse.2}%
+\contentsline {paragraph}{Quelle est la table des vecteurs d'interruption pour le Timer 1 ? Quelle routine serait appelée si on utilisait une interruption ?}{36}{figure.caption.66}%
+\contentsline {paragraph}{Quels sont les bits à configurer pour activer le mode CTC dans \texttt {TCCR1B} ?}{37}{figure.caption.67}%
+\contentsline {section}{Conclusion}{39}{section*.69}%
+\contentsline {part}{Annexes}{40}{section*.70}%
+\contentsline {section}{\numberline {A}Brochage et codes sources}{41}{appendix.A}%
+\contentsline {section}{\numberline {B}\ignorespaces Consignes du laboratoire : timers et PWM}{42}{appendix.B}%
+\contentsline {section}{\numberline {C}Registres principaux du Timer 1}{44}{appendix.C}%
+\contentsline {section}{\numberline {D}Registres de configuration TCCR1A et TCCR1B}{45}{appendix.D}%
+\contentsline {section}{\numberline {E}Bits COM : Compare Output Mode}{46}{appendix.E}%
+\contentsline {section}{\numberline {F}Bits WGM : Waveform Generation Mode}{47}{appendix.F}%
+\contentsline {section}{\numberline {G}Bits CS : Clock Select}{48}{appendix.G}%
+\contentsline {section}{\numberline {H}Drapeaux, interruptions et autres bits}{49}{appendix.H}%
+\contentsline {section}{\numberline {I}Registre TCNT1 : Timer/Counter 1}{50}{appendix.I}%
+\contentsline {section}{\numberline {J}Registre OCR1A : Output Compare Register 1 A}{51}{appendix.J}%
+\contentsline {section}{\numberline {K}Registre TIFR1 : Timer Interrupt Flag Register}{52}{appendix.K}%
+\contentsline {section}{\numberline {L}Registre TIMSK1 : Timer Interrupt Mask Register}{53}{appendix.L}%
+\contentsline {section}{\numberline {M}Exemple de chronogramme en mode normal}{54}{appendix.M}%
+\contentsline {section}{\numberline {N}Exemple de chronogramme en mode CTC}{55}{appendix.N}%
+\contentsline {section}{\numberline {O}Exemple de chronogramme en mode Fast PWM}{56}{appendix.O}%

@@ -1,11 +1,20 @@
-Ce labo nous a permis de comparer plusieurs façons de commander une LED.
-Avec Arduino, les fonctions sont simples à utiliser mais on ne voit pas ce qui se passe dans le microcontrôleur.
-Avec les registres, il faut bien repérer les bits à modifier, mais on voit plus directement ce qui se passe dans le microcontrôleur.
+En conclusion, nous avons appris à utiliser les timers du
+microcontrôleur pour générer des signaux d'horloge et des
+signaux PWM.
 
-Le polling vérifie régulièrement l'état du bouton, tandis que l'interruption réagit à un changement sur l'entrée.
- Dans les deux cas, il faut tenir compte des rebonds du bouton. La pull-up permet aussi de garder un état défini lorsqu'il est relâché.
+Nous avons également étudié les modes Normal et CTC,
+ainsi que la gestion des événements par polling et par
+interruption.
 
-Pour le clignotement, \texttt{delay()} est facile à comprendre, mais bloque le programme pendant l'attente. Avec \texttt{millis()}, on peut continuer à exécuter le reste du code entre deux changements d'état de la LED.
+L'utilisation d'un filtre RC nous a permis de comprendre
+comment lisser un signal PWM afin d'obtenir une tension
+continue réglable.
 
-Les projets et les fichiers du rapport sont disponibles sur mon dépôt GitHub :
-\url{https://github.com/Veltays/Dev-MIcro-/}.
+Ces exercices nous ont permis de mieux comprendre le
+fonctionnement des timers, des registres associés et
+l'importance de la configuration correcte des bits pour
+obtenir les résultats souhaités.
+
+Nous n'avons cependant exploré qu'une petite partie des
+possibilités offertes par les timers. Il serait donc
+intéressant d'approfondir davantage leurs capacités !

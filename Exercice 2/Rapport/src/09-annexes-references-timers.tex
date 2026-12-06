@@ -1,0 +1,157 @@
+% Illustrations de référence et explications courtes.
+
+\clearpage
+\section{Registres principaux du Timer 1}
+\label{annexe-reference-timer-1}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/1.png}
+    \caption{Principaux registres du Timer 1.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+Ce tableau reprend les principaux registres du Timer 1. On y retrouve ceux qui servent au comptage, à la configuration et aux interruptions.
+\end{pageexplication}
+
+\clearpage
+\section{Registres de configuration TCCR1A et TCCR1B}
+\label{annexe-reference-timer-2}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/2.png}
+    \caption{Répartition des bits de configuration dans TCCR1A et TCCR1B.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+On voit où se trouvent les bits dans TCCR1A et TCCR1B. Les couleurs permettent de repérer leur rôle plus facilement.
+\end{pageexplication}
+
+\clearpage
+\section{Bits COM : Compare Output Mode}
+\label{annexe-reference-timer-3}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/3.png}
+    \caption{Bits COM et modes de la sortie de comparaison.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+Les bits COM choisissent l'action sur la sortie lors d'une comparaison : ne rien commander, inverser l'état, mettre à 0 ou à 1.
+\end{pageexplication}
+
+\clearpage
+\section{Bits WGM : Waveform Generation Mode}
+\label{annexe-reference-timer-4}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/4.png}
+    \caption{Bits WGM et modes de fonctionnement du compteur.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+Les bits WGM permettent de choisir le mode du timer. Le tableau indique aussi la valeur maximale du compteur selon le mode choisi.
+\end{pageexplication}
+
+\clearpage
+\section{Bits CS : Clock Select}
+\label{annexe-reference-timer-5}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/5.png}
+    \caption{Bits CS et sélection de la source d'horloge.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+Les bits CS règlent la source d'horloge et le prescaler. Plus on divise l'horloge, plus le compteur avance lentement.
+\end{pageexplication}
+
+\clearpage
+\section{Drapeaux, interruptions et autres bits}
+\label{annexe-reference-timer-6}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/6.png}
+    \caption{Drapeaux, interruptions et autres bits du Timer 1.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+On retrouve les flags et les bits qui autorisent les interruptions correspondantes. Les autres bits servent à la comparaison forcée et à la capture.
+\end{pageexplication}
+
+\clearpage
+\section{Registre TCNT1 : Timer/Counter 1}
+\label{annexe-reference-timer-7}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/7.png}
+    \caption{Registre TCNT1.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+TCNT1 contient la valeur actuelle du compteur sur 16 bits. Elle est répartie en deux parties de 8 bits : TCNT1H et TCNT1L.
+\end{pageexplication}
+
+\clearpage
+\section{Registre OCR1A : Output Compare Register 1 A}
+\label{annexe-reference-timer-8}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/8.png}
+    \caption{Registre OCR1A.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+OCR1A contient la valeur qu'on compare au compteur. Comme TCNT1, ce registre de 16 bits est séparé en une partie haute et une partie basse.
+\end{pageexplication}
+
+\clearpage
+\section{Registre TIFR1 : Timer Interrupt Flag Register}
+\label{annexe-reference-timer-9}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/9.png}
+    \caption{Registre TIFR1.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+TIFR1 indique les événements détectés par le timer. Par exemple, TOV1 signale un débordement et OCF1A une comparaison avec OCR1A.
+\end{pageexplication}
+
+\clearpage
+\section{Registre TIMSK1 : Timer Interrupt Mask Register}
+\label{annexe-reference-timer-10}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/10.png}
+    \caption{Registre TIMSK1.}
+\end{figure}
+\begin{pageexplication}{cette référence}
+TIMSK1 permet d'autoriser les interruptions du timer. On active le bit qui correspond à l'événement auquel on veut réagir.
+\end{pageexplication}
+
+\clearpage
+\section{Exemple de chronogramme en mode normal}
+\label{annexe-reference-timer-11}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/11.png}
+    \caption{Exemple de chronogramme en mode normal par débordement.}
+\end{figure}
+\begin{pageexplication}{cet exemple de chronogramme}
+Dans cet exemple, le compteur déborde après 65\,535. On doit le recharger à 65\,456 pour garder le même délai entre deux débordements.
+\end{pageexplication}
+
+\clearpage
+\section{Exemple de chronogramme en mode CTC}
+\label{annexe-reference-timer-12}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/12.png}
+    \caption{Exemple de chronogramme en mode CTC par comparaison.}
+\end{figure}
+\begin{pageexplication}{cet exemple de chronogramme}
+Ici, le compteur atteint OCR1A, fixé à 79, puis repart automatiquement à 0. Le flag OCF1A signale la comparaison.
+\end{pageexplication}
+
+\clearpage
+\section{Exemple de chronogramme en mode Fast PWM}
+\label{annexe-reference-timer-13}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Assets/References/Exemple/13.png}
+    \caption{Exemple de chronogramme en mode Fast PWM.}
+\end{figure}
+\begin{pageexplication}{cet exemple de chronogramme}
+Le compteur monte jusqu'à 159 puis repart à 0. La sortie change d'état à la comparaison avec 79, ce qui donne ici environ 50\,\% de rapport cyclique.
+\end{pageexplication}

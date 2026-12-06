@@ -1,11 +1,27 @@
-﻿% Present the exercise and its goals.
-Ce laboratoire porte sur la programmation de microcontrôleurs en C/C++. On y aborde la programmation avec la librairie Arduino, puis l'accès direct aux registres de l'ATmega2560.
+% Present the exercise and its goals.
 
+Dans ce module, nous allons étudier le fonctionnement des timers
+d'un microcontrôleur.
+Nous allons apprendre à utiliser les modes Normal et CTC,
+ainsi qu'à générer des signaux PWM.
+Nous allons également explorer le fonctionnement d'un filtre RC
+et son utilisation pour lisser un signal PWM.
 
 \subsection*{Objectifs}
+
+Les objectifs sont donc les suivants :
+
 \begin{itemize}
-    \item Programmer les entrées et sorties avec les fonctions Arduino et les registres.
-    \item Étudier les fonctions \texttt{millis()} et \texttt{delay()}.
-    \item Utiliser un bouton poussoir muni d'une résistance de pull-up externe.
-    \item Répondre aux questions d'analyse et de compréhension du code.
+    \item Comprendre les différents registres permettant
+          de contrôler les timers.
+    \item Comprendre le fonctionnement du prescaler.
+    \item Comprendre les modes Normal et CTC.
+    \item Comprendre la différence entre le polling
+          et les interruptions.
+    \item Apprendre à générer un signal d'horloge.
+    \item Comprendre le fonctionnement d'un signal PWM
+          et apprendre à faire varier son rapport cyclique.
+    \item Comprendre le fonctionnement d'un filtre RC
+          et son utilisation pour obtenir une tension
+          continue réglable à partir d'un signal PWM.
 \end{itemize}

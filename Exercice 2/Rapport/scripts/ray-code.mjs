@@ -9,58 +9,32 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const sections = [
   {
-    file: 'src/06-autre-interruption-externe.tex',
-    images: [
-      'Autre interruption externe/images/code/autre-interruption-externe-int5.png',
-    ],
+    "file": "src/02-exercice-1.1.tex",
+    "height": 0.48,
+    "images": [
+      "1.1-clignotement-led/images/code/1.1.1-mode-normal-polling-configuration.png",
+      "1.1-clignotement-led/images/code/1.1.1-mode-normal-polling-setup.png",
+      "1.1-clignotement-led/images/code/1.1.1-mode-normal-polling-traitement.png",
+      "1.1-clignotement-led/images/code/1.1.2-mode-ctc-polling-configuration.png",
+      "1.1-clignotement-led/images/code/1.1.2-mode-ctc-polling-setup.png",
+      "1.1-clignotement-led/images/code/1.1.2-mode-ctc-polling-traitement.png",
+      "1.1-clignotement-led/images/code/1.1.3-mode-normal-interruption-configuration.png",
+      "1.1-clignotement-led/images/code/1.1.3-mode-normal-interruption-setup.png",
+      "1.1-clignotement-led/images/code/1.1.3-mode-normal-interruption-traitement.png",
+      "1.1-clignotement-led/images/code/1.1.4-mode-ctc-interruption-configuration.png",
+      "1.1-clignotement-led/images/code/1.1.4-mode-ctc-interruption-setup.png",
+      "1.1-clignotement-led/images/code/1.1.4-mode-ctc-interruption-traitement.png"
+    ]
   },
   {
-    file: 'src/03-exercice-1.2.tex',
-    heights: [0.48, 0.35, 0.41, 0.25, 0.35, 0.25, 0.35, 0.20],
-    images: [
-      '1.2.1 - Arduino Polling/images/code/1.2.1-programme-principal.png',
-      '1.2.2 - Arduino Interruption/images/code/1.2.2-configuration-interruption.png',
-      '1.2.2 - Arduino Interruption/images/code/1.2.2-traitement-appui.png',
-      '1.2.3 - Registre Polling/images/code/1.2.3-macros-registres.png',
-      '1.2.3 - Registre Polling/images/code/1.2.3-entrees-sorties-registres.png',
-      '1.2.4 - Registre Interruption/images/code/1.2.4-configuration-int4.png',
-      '1.2.4 - Registre Interruption/images/code/1.2.4-routine-int4-antirebond.png',
-      '1.2.bonus - Registre Interruption/images/code/1.2.bonus-pull-up-interne-pe4.png',
-    ],
-  },
-  {
-    file: 'src/04-exercice-1.3.tex',
-    height: 0.62,
-    sources: [
-      '../Exercice 1.3 - Led/Arduino - delay/src/main.cpp',
-      '../Exercice 1.3 - Led/Arduino - millis/src/main.cpp',
-      '../Exercice 1.3 - Led/Registre - millis/src/main.cpp',
-    ],
-    images: [
-      '1.3.1 - Arduino delay/images/code/1.3.1-clignotement-delay.png',
-      '1.3.2 - Arduino millis/images/code/1.3.2-clignotement-millis.png',
-      '1.3.3 - Registre millis/images/code/1.3.3-clignotement-registres-millis.png',
-    ],
-  },
-  {
-    file: 'src/05-analyse.tex',
-    images: [
-      'Analyse/images/code/analyse-activation-interruptions-sreg.png',
-      'Analyse/images/code/analyse-temporisation-millis.png',
-      'Analyse/images/code/analyse-operateur-et-binaire.png',
-      'Analyse/images/code/analyse-test-bit-registre.png',
-      'Analyse/images/code/analyse-masque-binaire.png',
-      'Analyse/images/code/analyse-operateur-ou-binaire.png',
-      'Analyse/images/code/analyse-operateur-non-binaire.png',
-      'Analyse/images/code/analyse-decalage-gauche.png',
-      'Analyse/images/code/analyse-configuration-broches-d2-d13.png',
-      'Analyse/images/code/analyse-vecteur-int4-drapeau.png',
-      'Analyse/images/code/analyse-eicrb-front-descendant.png',
-      'Analyse/images/code/analyse-activation-int4-eimsk.png',
-      'Analyse/images/code/analyse-configuration-ddr-port.png',
-      'Analyse/images/code/analyse-bits-isc41-isc40.png',
-    ],
-  },
+    "file": "src/03-exercice-1.2.tex",
+    "height": 0.6,
+    "images": [
+      "1.2-horloge-100khz/images/code/1.2-horloge-1.png",
+      "1.2-horloge-100khz/images/code/1.2-horloge-2.png",
+      "1.2-horloge-100khz/images/code/1.2-horloge-3.png"
+    ]
+  }
 ];
 
 // Keep each original listing in an ignored LaTeX block for future exports.

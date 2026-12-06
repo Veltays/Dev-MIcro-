@@ -1,10 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.4)  29 NOV 2026 23:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.4)  6 DEC 2026 23:50
 entering extended mode
  restricted \write18 enabled.
- file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/grany/Desktop/Dev-MIcro-/Exercice 1/Rapport/rapport.tex"
-(c:/Users/grany/Desktop/Dev-MIcro-/Exercice 1/Rapport/rapport.tex
+**./rapport.tex
+(rapport.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -23,42 +22,57 @@ File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
 \bibindent=\dimen148
-) (preambule.tex (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+) (preambule.tex (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/base\f
+ontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks17
 \inpenc@posthook=\toks18
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
-Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
 \babel@savecnt=\count283
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2068.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2070.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2072.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2073.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2074.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2076.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2101.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2101.
 \U@D=\dimen149
 \l@unhyphenated=\language79
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read2
 \bbl@dirlevel=\count284
 Package babel Info: Configuration files are deprecated, as
 (babel)             they can break document portability.
 (babel)             Reported on input line 4196.
-
 *************************************
 * Local config file bblopts.cfg used
 *
 (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
-File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/fr\babel-french.tex)
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/fr\babel
+-french.tex)
 Package babel Info: Importing font and identification data for french
 (babel)             from babel-fr.ini. Reported on input line 4320.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french.ldf
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french.l
+df
 Language: french 2026-06-06 v4.1a French support from the babel system
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french3.ldf
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french3.
+ldf
 Language: french 2026-06-06 v3.7f French support from the babel system
 \FB@stdchar=\count285
 Package babel Info: Making : an active character on input line 266.
@@ -80,14 +94,16 @@ Package babel Info: Making ? an active character on input line 269.
 \FB@pardim=\dimen155
 \parindentFFN=\dimen156
 \FBfnindent=\dimen157
-))) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.sty) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+))) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.s
+ty) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.s
+ty
 Package: geometry 2026/03/07 v6.0 Page Geometry
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks20
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
 \Gm@cnth=\count292
@@ -102,53 +118,80 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \Gm@layouthoffset=\dimen164
 \Gm@layoutvoffset=\dimen165
 \Gm@dimlist=\toks21
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen166
 \Gin@req@width=\dimen167
+) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/overpic\overpic.sty
+Package: overpic 2026/07/28 2.3 picture overlays (RN)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/eepic\epic.sty
+Enhancements to Picture Environment. Version 1.2 - Released June 1, 1986
+\@@multicnt=\count295
+\d@lta=\count296
+\@delta=\dimen168
+\@@delta=\dimen169
+\@gridcnt=\count297
+\@joinkind=\count298
+\@dotgap=\dimen170
+\@ddotgap=\dimen171
+\@x@diff=\count299
+\@y@diff=\count300
+\x@diff=\dimen172
+\y@diff=\dimen173
+\@dotbox=\box53
+\num@segments=\count301
+\num@segmentsi=\count302
+\@datafile=\read3
+)
+\OVP@box=\box54
+\OVP@totalheight=\dimen174
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
 Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
 \every@verbatim=\toks22
 \verbatim@line=\toks23
-\verbatim@in@stream=\read3
+\verbatim@in@stream=\read4
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pdfpages.sty
 Package: pdfpages 2026/03/30 v0.6h Insert pages of external PDF documents (AM)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
-\calc@Acount=\count295
-\calc@Bcount=\count296
-\calc@Adimen=\dimen168
-\calc@Bdimen=\dimen169
+\calc@Acount=\count303
+\calc@Bcount=\count304
+\calc@Adimen=\dimen175
+\calc@Bdimen=\dimen176
 \calc@Askip=\skip51
 \calc@Bskip=\skip52
 LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
-\calc@Ccount=\count297
+\calc@Ccount=\count305
 \calc@Cskip=\skip53
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
 Package: eso-pic 2026/05/31 v3.0e eso-pic (RN)
-\ESO@tempdima=\dimen170
-\ESO@tempdimb=\dimen171
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+\ESO@tempdima=\dimen177
+\ESO@tempdimb=\dimen178
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -158,82 +201,82 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.st
+y
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count298
+\etb@tempcnta=\count306
 )
-\AM@pagewidth=\dimen172
-\AM@pageheight=\dimen173
-\AM@fboxrule=\dimen174
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pppdftex.def
+\AM@pagewidth=\dimen179
+\AM@pageheight=\dimen180
+\AM@fboxrule=\dimen181
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pppdftex.def
 File: pppdftex.def 2026/03/30 v0.6h Pdfpages driver for pdfTeX (AM)
 )
-\pdfpages@includegraphics@status=\count299
-\AM@pagebox=\box53
+\pdfpages@includegraphics@status=\count307
+\AM@pagebox=\box55
 \AM@global@opts=\toks24
-\AM@pagecnt=\count300
+\AM@pagecnt=\count308
 \AM@toc@title=\toks25
 \AM@lof@heading=\toks26
-\c@AM@survey=\count301
-\AM@templatesizebox=\box54
+\c@AM@survey=\count309
+\AM@templatesizebox=\box56
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip54
-
 For additional information on amsmath, use the `?' option.
 (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks27
-\ex@=\dimen175
+\ex@=\dimen182
 )) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen176
+\pmbraise@=\dimen183
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count302
+\inf@bad=\count310
 LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count303
-\leftroot@=\count304
+\uproot@=\count311
+\leftroot@=\count312
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count305
-\DOTSCASE@=\count306
+\classnum@=\count313
+\DOTSCASE@=\count314
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
-\Mathstrutbox@=\box55
-\strutbox@=\box56
+\Mathstrutbox@=\box57
+\strutbox@=\box58
 LaTeX Info: Redefining \big on input line 721.
 LaTeX Info: Redefining \Big on input line 722.
 LaTeX Info: Redefining \bigg on input line 723.
 LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen177
+\big@size=\dimen184
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count307
+\macc@depth=\count315
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count308
+\c@MaxMatrixCols=\count316
 \dotsspace@=\muskip17
-\c@parentequation=\count309
-\dspbrk@lvl=\count310
+\c@parentequation=\count317
+\dspbrk@lvl=\count318
 \tag@help=\toks28
-\row@=\count311
-\column@=\count312
-\maxfields@=\count313
+\row@=\count319
+\column@=\count320
+\maxfields@=\count321
 \andhelp@=\toks29
-\eqnshift@=\dimen178
-\alignsep@=\dimen179
-\tagshift@=\dimen180
-\tagwidth@=\dimen181
-\totwidth@=\dimen182
-\lineht@=\dimen183
+\eqnshift@=\dimen185
+\alignsep@=\dimen186
+\tagshift@=\dimen187
+\tagwidth@=\dimen188
+\totwidth@=\dimen189
+\lineht@=\dimen190
 \@envbody=\toks30
 \multlinegap=\skip55
 \multlinetaggap=\skip56
@@ -242,23 +285,31 @@ LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/siunitx\siunitx.sty
 Package: siunitx 2026-09-18 v3.6.2 A comprehensive (SI) units package
-\l__siunitx_number_uncert_offset_int=\count314
-\l__siunitx_number_exponent_fixed_int=\count315
-\l__siunitx_number_min_decimal_int=\count316
-\l__siunitx_number_min_integer_int=\count317
-\l__siunitx_number_round_precision_int=\count318
-\l__siunitx_number_lower_threshold_int=\count319
-\l__siunitx_number_upper_threshold_int=\count320
-\l__siunitx_number_group_first_int=\count321
-\l__siunitx_number_group_size_int=\count322
-\l__siunitx_number_group_min_int=\count323
-\l__siunitx_number_group_minimum_int=\count324
-\l__siunitx_compound_count_int=\count325
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/translations\translations.sty
-Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages (CN)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+\l__siunitx_number_uncert_offset_int=\count322
+\l__siunitx_number_exponent_fixed_int=\count323
+\l__siunitx_number_min_decimal_int=\count324
+\l__siunitx_number_min_integer_int=\count325
+\l__siunitx_number_round_precision_int=\count326
+\l__siunitx_number_lower_threshold_int=\count327
+\l__siunitx_number_upper_threshold_int=\count328
+\l__siunitx_number_group_first_int=\count329
+\l__siunitx_number_group_size_int=\count330
+\l__siunitx_number_group_min_int=\count331
+\l__siunitx_number_group_minimum_int=\count332
+\l__siunitx_compound_count_int=\count333
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/translations\translatio
+ns.sty
+Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
+ (CN)
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
@@ -268,85 +319,100 @@ Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
 ))
 Include code introduced on 2026-09-12
-\l__siunitx_table_tmp_box=\box57
-\l__siunitx_table_tmp_dim=\dimen184
-\l__siunitx_table_column_width_dim=\dimen185
-\l__siunitx_table_integer_box=\box58
-\l__siunitx_table_decimal_box=\box59
-\l__siunitx_table_uncert_box=\box60
-\l__siunitx_table_before_box=\box61
-\l__siunitx_table_after_box=\box62
-\l__siunitx_table_before_dim=\dimen186
-\l__siunitx_table_carry_dim=\dimen187
-\l__siunitx_unit_tmp_int=\count326
-\l__siunitx_unit_position_int=\count327
-\l__siunitx_unit_total_int=\count328
-\l__siunitx_sexagesimal_tmp_dim=\dimen188
-\l__siunitx_sexagesimal_marker_box=\box63
-\l__siunitx_sexagesimal_unit_box=\box64
+\l__siunitx_table_tmp_box=\box59
+\l__siunitx_table_tmp_dim=\dimen191
+\l__siunitx_table_column_width_dim=\dimen192
+\l__siunitx_table_integer_box=\box60
+\l__siunitx_table_decimal_box=\box61
+\l__siunitx_table_uncert_box=\box62
+\l__siunitx_table_before_box=\box63
+\l__siunitx_table_after_box=\box64
+\l__siunitx_table_before_dim=\dimen193
+\l__siunitx_table_carry_dim=\dimen194
+\l__siunitx_unit_tmp_int=\count334
+\l__siunitx_unit_position_int=\count335
+\l__siunitx_unit_total_int=\count336
+\l__siunitx_sexagesimal_tmp_dim=\dimen195
+\l__siunitx_sexagesimal_marker_box=\box65
+\l__siunitx_sexagesimal_unit_box=\box66
 (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
-\col@sep=\dimen189
-\ar@mcellbox=\box65
-\extrarowheight=\dimen190
+\col@sep=\dimen196
+\ar@mcellbox=\box67
+\extrarowheight=\dimen197
 \NC@list=\toks32
 \extratabsurround=\skip57
 \backup@length=\skip58
-\ar@cellbox=\box66
-)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+\ar@cellbox=\box68
+)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.st
+y
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen191
-\lightrulewidth=\dimen192
-\cmidrulewidth=\dimen193
-\belowrulesep=\dimen194
-\belowbottomsep=\dimen195
-\aboverulesep=\dimen196
-\abovetopsep=\dimen197
-\cmidrulesep=\dimen198
-\cmidrulekern=\dimen199
-\defaultaddspace=\dimen256
-\@cmidla=\count329
-\@cmidlb=\count330
-\@aboverulesep=\dimen257
-\@belowrulesep=\dimen258
-\@thisruleclass=\count331
-\@lastruleclass=\count332
-\@thisrulewidth=\dimen259
+\heavyrulewidth=\dimen198
+\lightrulewidth=\dimen199
+\cmidrulewidth=\dimen256
+\belowrulesep=\dimen257
+\belowbottomsep=\dimen258
+\aboverulesep=\dimen259
+\abovetopsep=\dimen260
+\cmidrulesep=\dimen261
+\cmidrulekern=\dimen262
+\defaultaddspace=\dimen263
+\@cmidla=\count337
+\@cmidlb=\count338
+\@aboverulesep=\dimen264
+\@belowrulesep=\dimen265
+\@thisruleclass=\count339
+\@lastruleclass=\count340
+\@thisrulewidth=\dimen266
+) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count333
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
-Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+\c@section@level=\count341
 )
-\@linkdim=\dimen260
-\Hy@linkcounter=\count334
-\Hy@pagecounter=\count335
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen267
+\Hy@linkcounter=\count342
+\Hy@pagecounter=\count343
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count336
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+\Hy@SavedSpaceFactor=\count344
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
@@ -358,21 +424,20 @@ Package hyperref Info: Plain pages OFF on input line 4210.
 Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4462.
-\c@Hy@tempcnt=\count337
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
-\Urlmuskip=\muskip18
-Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
-)
+\c@Hy@tempcnt=\count345
 LaTeX Info: Redefining \url on input line 4801.
-\XeTeXLinkMargin=\dimen261
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+\XeTeXLinkMargin=\dimen268
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
-Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
 ))
-\Fld@menulength=\count338
-\Field@Width=\dimen262
-\Fld@charsize=\dimen263
+\Fld@menulength=\count346
+\Field@Width=\dimen269
+\Fld@charsize=\dimen270
 Package hyperref Info: Hyper figures OFF on input line 6078.
 Package hyperref Info: Link nesting OFF on input line 6083.
 Package hyperref Info: Hyper index ON on input line 6086.
@@ -380,51 +445,62 @@ Package hyperref Info: backreferencing OFF on input line 6093.
 Package hyperref Info: Link coloring OFF on input line 6098.
 Package hyperref Info: Link coloring with OCG OFF on input line 6103.
 Package hyperref Info: PDF/A mode OFF on input line 6108.
-\Hy@abspage=\count339
-\c@Item=\count340
-\c@Hfootnote=\count341
+\Hy@abspage=\count347
+\c@Item=\count348
+\c@Hfootnote=\count349
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
-\Fld@listcount=\count342
-\c@bookmark@seq@number=\count343
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+\Fld@listcount=\count350
+\c@bookmark@seq@number=\count351
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
 )
 \Hy@SectionHShift=\skip59
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count344
+\c@float@type=\count352
 \float@exts=\toks33
-\float@box=\box67
+\float@box=\box69
 \@float@everytoks=\toks34
-\@floatcapt=\box68
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+\@floatcapt=\box70
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
 Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nometadata.sty
-Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PDF (HO)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nom
+etadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
 Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
-)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.st
+y
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
-\ttl@box=\box69
+\ttl@box=\box71
 \beforetitleunit=\skip60
 \aftertitleunit=\skip61
-\ttl@plus=\dimen264
-\ttl@minus=\dimen265
+\ttl@plus=\dimen271
+\ttl@minus=\dimen272
 \ttl@toksa=\toks35
-\titlewidth=\dimen266
-\titlewidthlast=\dimen267
-\titlewidthfirst=\dimen268
+\titlewidth=\dimen273
+\titlewidthlast=\dimen274
+\titlewidthfirst=\dimen275
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
 \f@nch@headwidth=\skip62
 \f@nch@offset@elh=\skip63
 \f@nch@offset@erh=\skip64
@@ -442,81 +518,85 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \@temptokenb=\toks36
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen269
-\captionmargin=\dimen270
-\caption@leftmargin=\dimen271
-\caption@rightmargin=\dimen272
-\caption@width=\dimen273
-\caption@indent=\dimen274
-\caption@parindent=\dimen275
-\caption@hangindent=\dimen276
+\caption@tempdima=\dimen276
+\captionmargin=\dimen277
+\caption@leftmargin=\dimen278
+\caption@rightmargin=\dimen279
+\caption@width=\dimen280
+\caption@indent=\dimen281
+\caption@parindent=\dimen282
+\caption@hangindent=\dimen283
 Package caption Info: Standard document class detected.
 Package caption Info: french babel package is loaded.
 )
-\c@caption@flags=\count345
-\c@continuedfloat=\count346
+\c@caption@flags=\count353
+\c@continuedfloat=\count354
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip76
-\enit@outerparindent=\dimen277
+\enit@outerparindent=\dimen284
 \enit@toks=\toks37
-\enit@inbox=\box70
-\enit@count@id=\count347
-\enitdp@description=\count348
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+\enit@inbox=\box72
+\enit@count@id=\count355
+\enitdp@description=\count356
+)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
 \MT@toks=\toks38
-\MT@tempbox=\box71
-\MT@count=\count349
+\MT@tempbox=\box73
+\MT@count=\count357
 LaTeX Info: Redefining \noprotrusionifhmode on input line 1084.
 LaTeX Info: Redefining \leftprotrusion on input line 1085.
 \MT@prot@toks=\toks39
 LaTeX Info: Redefining \rightprotrusion on input line 1104.
 LaTeX Info: Redefining \textls on input line 1449.
-\MT@outer@kern=\dimen278
+\MT@outer@kern=\dimen285
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
-\MT@listname@count=\count350
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+\MT@listname@count=\count358
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+tex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
+
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
 \MT@outer@space=\skip77
 )
 Package microtype Info: Loading configuration file microtype.cfg.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
 File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
-\lst@mode=\count351
-\lst@gtempboxa=\box72
+\lst@mode=\count359
+\lst@gtempboxa=\box74
 \lst@token=\toks40
-\lst@length=\count352
-\lst@currlwidth=\dimen279
-\lst@column=\count353
-\lst@pos=\count354
-\lst@lostspace=\dimen280
-\lst@width=\dimen281
-\lst@newlines=\count355
-\lst@lineno=\count356
-\lst@maxwidth=\dimen282
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+\lst@length=\count360
+\lst@currlwidth=\dimen286
+\lst@column=\count361
+\lst@pos=\count362
+\lst@lostspace=\dimen287
+\lst@width=\dimen288
+\lst@newlines=\count363
+\lst@lineno=\count364
+\lst@maxwidth=\dimen289
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count357
-\lst@skipnumbers=\count358
-\lst@framebox=\box73
+\c@lstnumber=\count365
+\lst@skipnumbers=\count366
+\lst@framebox=\box75
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
-
 ==> First Aid for listings.sty no longer applied!
     Expected:
         2024/09/23 1.10c (Carsten Heinz)
@@ -530,7 +610,7 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 82.
+Package hyperref Info: Option `colorlinks' set `true' on input line 84.
 
 Package siunitx Info: Option "locale = FR" has been deprecated in this
 (siunitx)             release.
@@ -546,9 +626,11 @@ Package french3.ldf Info: Setting StandardItemizeEnv=true for
 Package french3.ldf Info: Setting StandardEnumerateEnv=true for
 (french3.ldf)             compatibility with enumitem package,
 (french3.ldf)             reported on input line 5.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count359
+\l__color_backend_stack_int=\count367
 ) (rapport.aux
 Package babel Info: 'french' activates 'french' shorthands.
 (babel)             Reported on input line 11.
@@ -574,7 +656,6 @@ LaTeX Font Info:    ... okay on input line 5.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 5.
 LaTeX Font Info:    ... okay on input line 5.
 LaTeX Info: Redefining \degres on input line 5.
-
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -609,30 +690,41 @@ LaTeX Info: Redefining \degres on input line 5.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count360
-\scratchdimen=\dimen283
-\scratchbox=\box74
-\nofMPsegments=\count361
-\nofMParguments=\count362
+\scratchcounter=\count368
+\scratchdimen=\dimen290
+\scratchbox=\box76
+\nofMPsegments=\count369
+\nofMParguments=\count370
 \everyMPshowfont=\toks41
-\MPscratchCnt=\count363
-\MPscratchDim=\dimen284
-\MPnumerator=\count364
-\makeMPintoPDFobject=\count365
+\MPscratchCnt=\count371
+\MPscratchDim=\dimen291
+\MPnumerator=\count372
+\makeMPintoPDFobject=\count373
 \everyMPtoPDFconversion=\toks42
-) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
-Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
-File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
-)) (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\translations-basic-dictionary-french.trsl
-File: translations-basic-dictionary-french.trsl (french translation file `translations-basic-dictionary')
 )
-Package translations Info: loading dictionary `translations-basic-dictionary' for `french'. on input line 5.
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\tran
+slations-basic-dictionary-french.trsl
+File: translations-basic-dictionary-french.trsl (french translation file `trans
+lations-basic-dictionary')
+)
+Package translations Info: loading dictionary `translations-basic-dictionary' f
+or `french'. on input line 5.
 Package hyperref Info: Link coloring ON on input line 5.
- (rapport.out) (rapport.out)
+(rapport.out) (rapport.out)
 \@outlinefile=\write3
 \openout3 = `rapport.out'.
 
@@ -653,416 +745,765 @@ Package microtype Info: No font expansion.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
- (C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
-File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
+(C:\Users\grany\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
 )
-\c@lstlisting=\count366
+\c@lstlisting=\count374
 Package hyperref Info: Option `pageanchor' set `false' on input line 7.
-<Assets/Commun/commun-logo-hepl-haute-resolution.png, id=195, 1138.35574pt x 1138.35574pt>
-File: Assets/Commun/commun-logo-hepl-haute-resolution.png Graphic file (type png)
+<Assets/Commun/commun-logo-hepl-haute-resolution.png, id=163, 1138.35574pt x 11
+38.35574pt>
+File: Assets/Commun/commun-logo-hepl-haute-resolution.png Graphic file (type pn
+g)
 <use Assets/Commun/commun-logo-hepl-haute-resolution.png>
-Package pdftex.def Info: Assets/Commun/commun-logo-hepl-haute-resolution.png  used on input line 13.
+Package pdftex.def Info: Assets/Commun/commun-logo-hepl-haute-resolution.png  u
+sed on input line 13.
 (pdftex.def)             Requested size: 142.26378pt x 53.96677pt.
- [1
+[1
 
-{C:/Users/grany/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./Assets/Commun/commun-logo-hepl-haute-resolution.png>] (rapport.toc
+{C:/Users/grany/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./Assets/Com
+mun/commun-logo-hepl-haute-resolution.png>] (rapport.toc
+Package babel Info: 'french' activates 'french' shorthands.
+(babel)             Reported on input line 52.
+[1])
+\tf@toc=\write4
+\openout4 = `rapport.toc'.
+
+[2]
+Package hyperref Info: Option `pageanchor' set `true' on input line 60.
+(src/01-introduction.tex) [1
+
+] (src/02-exercice-1.1.tex
+<Assets/1.1-clignotement-led/Montage.png, id=233, 575.14874pt x 276.28218pt>
+File: Assets/1.1-clignotement-led/Montage.png Graphic file (type png)
+<use Assets/1.1-clignotement-led/Montage.png>
+Package pdftex.def Info: Assets/1.1-clignotement-led/Montage.png  used on input
+ line 3.
+(pdftex.def)             Requested size: 409.72752pt x 196.81937pt.
+[2
+
+ <./Assets/1.1-clignotement-led/Montage.png>]
+<Assets/Rayso/1_1_1_initialisation.png, id=242, 4015.0pt x 1208.515pt>
+File: Assets/Rayso/1_1_1_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_initialisation.png  used on input l
+ine 19.
+(pdftex.def)             Requested size: 446.12364pt x 134.2832pt.
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <10.95> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 20.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package babel Info: 'french' activates 'french' shorthands.
-(babel)             Reported on input line 42.
- [1])
-\tf@toc=\write4
-\openout4 = `rapport.toc'.
+<Assets/Rayso/1_1_1_set_led_pin.png, id=243, 4015.0pt x 847.165pt>
+File: Assets/Rayso/1_1_1_set_led_pin.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_set_led_pin.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_set_led_pin.png  used on input line
+ 20.
+(pdftex.def)             Requested size: 446.12364pt x 94.13208pt.
+<Assets/Rayso/1_1_1_set_clock_prescale.png, id=244, 4015.0pt x 1750.54pt>
+File: Assets/Rayso/1_1_1_set_clock_prescale.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_set_clock_prescale.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_set_clock_prescale.png  used on inp
+ut line 21.
+(pdftex.def)             Requested size: 446.12364pt x 194.5099pt.
+<Assets/Rayso/1_1_1_set_wgm_mode.png, id=245, 4015.0pt x 1569.865pt>
+File: Assets/Rayso/1_1_1_set_wgm_mode.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_set_wgm_mode.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_set_wgm_mode.png  used on input lin
+e 22.
+(pdftex.def)             Requested size: 446.12364pt x 174.43434pt.
+[3
 
- [2]
-Package hyperref Info: Option `pageanchor' set `true' on input line 60.
- (src/01-introduction.tex) [1
-
-] (src/02-exercice-1.1.tex
-<Assets/1.1 - Schema Electrique/schemaElec.png, id=277, 886.06032pt x 601.4972pt>
-File: Assets/1.1 - Schema Electrique/schemaElec.png Graphic file (type png)
-<use Assets/1.1 - Schema Electrique/schemaElec.png>
-Package pdftex.def Info: Assets/1.1 - Schema Electrique/schemaElec.png  used on input line 7.
-(pdftex.def)             Requested size: 455.25131pt x 309.04486pt.
-) [2
-
- <./Assets/1.1 - Schema Electrique/schemaElec.png>] (src/03-exercice-1.2.tex [3]
-<Assets/Commun/commun-montage-pull-up-externe.png, id=295, 530.73282pt x 363.60844pt>
-File: Assets/Commun/commun-montage-pull-up-externe.png Graphic file (type png)
-<use Assets/Commun/commun-montage-pull-up-externe.png>
-Package pdftex.def Info: Assets/Commun/commun-montage-pull-up-externe.png  used on input line 18.
-(pdftex.def)             Requested size: 409.72641pt x 280.70618pt.
- [4
-
- <./Assets/Commun/commun-montage-pull-up-externe.png>]
-<Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-h.png, id=303, 3336.465pt x 3103.595pt>
-File: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-h.png Graphic file (type png)
-<use Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-h.png>
-Package pdftex.def Info: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-h.png  used on input line 30.
-(pdftex.def)             Requested size: 364.16132pt x 338.74452pt.
- [5
-
- <./Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-h.png>]
-<Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-cpp.png, id=311, 3336.465pt x 5725.39pt>
-File: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-cpp.png Graphic file (type png)
-<use Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-cpp.png>
-Package pdftex.def Info: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-cpp.png  used on input line 39.
-(pdftex.def)             Requested size: 327.60773pt x 562.17644pt.
- [6
-
- <./Assets/1.2.1 - Arduino Polling/images/code/1.2.1-led-driver-cpp.png>]
-<Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-h.png, id=318, 3336.465pt x 2561.57pt>
-File: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-h.png Graphic file (type png)
-<use Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-h.png>
-Package pdftex.def Info: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-h.png  used on input line 50.
-(pdftex.def)             Requested size: 386.91821pt x 297.05634pt.
- [7
-
- <./Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-h.png>]
-<Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-cpp.png, id=325, 3336.465pt x 3376.615pt>
-File: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-cpp.png Graphic file (type png)
-<use Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-cpp.png>
-Package pdftex.def Info: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-cpp.png  used on input line 59.
-(pdftex.def)             Requested size: 455.23982pt x 460.71805pt.
- [8
-
- <./Assets/1.2.1 - Arduino Polling/images/code/1.2.1-button-driver-cpp.png>]
-<Assets/1.2.1 - Arduino Polling/images/code/1.2.1-programme-principal.png, id=332, 2268.475pt x 1569.865pt>
-File: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-programme-principal.png Graphic file (type png)
-<use Assets/1.2.1 - Arduino Polling/images/code/1.2.1-programme-principal.png>
-Package pdftex.def Info: Assets/1.2.1 - Arduino Polling/images/code/1.2.1-programme-principal.png  used on input line 87.
-(pdftex.def)             Requested size: 386.95099pt x 267.78378pt.
- [9
-
- <./Assets/1.2.1 - Arduino Polling/images/code/1.2.1-programme-principal.png>]
-File: Assets/Commun/commun-montage-pull-up-externe.png Graphic file (type png)
-<use Assets/Commun/commun-montage-pull-up-externe.png>
-Package pdftex.def Info: Assets/Commun/commun-montage-pull-up-externe.png  used on input line 99.
-(pdftex.def)             Requested size: 409.72641pt x 280.70618pt.
- [10
-
+ <./Assets/Rayso/1_1_1_initialisation.png> <./Assets/Rayso/1_1_1_set_led_pin.pn
+g> <./Assets/Rayso/1_1_1_set_clock_prescale.png>]
+<Assets/Rayso/1_1_1_set_TCNT1.png, id=258, 4015.0pt x 1569.865pt>
+File: Assets/Rayso/1_1_1_set_TCNT1.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_set_TCNT1.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_set_TCNT1.png  used on input line 2
+3.
+(pdftex.def)             Requested size: 446.12364pt x 174.43434pt.
+<Assets/Rayso/1_1_1_setup.png, id=259, 4015.0pt x 1750.54pt>
+File: Assets/Rayso/1_1_1_setup.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_setup.png  used on input line 24.
+(pdftex.def)             Requested size: 446.12364pt x 194.5099pt.
+[4 <./Assets/Rayso/1_1_1_set_wgm_mode.png> <./Assets/Rayso/1_1_1_set_TCNT1.png>
 ]
-<Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-configuration-interruption.png, id=344, 2557.555pt x 1296.845pt>
-File: Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-configuration-interruption.png Graphic file (type png)
-<use Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-configuration-interruption.png>
-Package pdftex.def Info: Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-configuration-interruption.png  used on input line 125.
-(pdftex.def)             Requested size: 386.93384pt x 196.20035pt.
-<Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-traitement-appui.png, id=345, 2087.8pt x 1838.87pt>
-File: Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-traitement-appui.png Graphic file (type png)
-<use Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-traitement-appui.png>
-Package pdftex.def Info: Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-traitement-appui.png  used on input line 153.
-(pdftex.def)             Requested size: 327.14182pt x 288.13644pt.
- [11
+<Assets/Rayso/1_1_1_global_value.png, id=269, 4015.0pt x 529.98pt>
+File: Assets/Rayso/1_1_1_global_value.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_global_value.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_global_value.png  used on input lin
+e 25.
+(pdftex.def)             Requested size: 446.12364pt x 58.8883pt.
+<Assets/Rayso/1_1_1_loop.png, id=270, 4015.0pt x 2111.89pt>
+File: Assets/Rayso/1_1_1_loop.png Graphic file (type png)
+<use Assets/Rayso/1_1_1_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_1_1_loop.png  used on input line 26.
+(pdftex.def)             Requested size: 446.12364pt x 234.66103pt.
+[5 <./Assets/Rayso/1_1_1_setup.png> <./Assets/Rayso/1_1_1_global_value.png> <./
+Assets/Rayso/1_1_1_loop.png>]
+<Assets/Rayso/1_1_2_initialisation.png, id=281, 4015.0pt x 1208.515pt>
+File: Assets/Rayso/1_1_2_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_initialisation.png  used on input l
+ine 30.
+(pdftex.def)             Requested size: 446.12364pt x 134.2832pt.
+<Assets/Rayso/1_1_2_set_led_pin.png, id=282, 4015.0pt x 847.165pt>
+File: Assets/Rayso/1_1_2_set_led_pin.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_set_led_pin.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_set_led_pin.png  used on input line
+ 31.
+(pdftex.def)             Requested size: 446.12364pt x 94.13208pt.
+<Assets/Rayso/1_1_2_set_clock_prescale.png, id=283, 4015.0pt x 1838.87pt>
+File: Assets/Rayso/1_1_2_set_clock_prescale.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_set_clock_prescale.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_set_clock_prescale.png  used on inp
+ut line 32.
+(pdftex.def)             Requested size: 446.12364pt x 204.32462pt.
+<Assets/Rayso/1_1_2_set_wgm_mode.png, id=284, 4015.0pt x 1569.865pt>
+File: Assets/Rayso/1_1_2_set_wgm_mode.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_set_wgm_mode.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_set_wgm_mode.png  used on input lin
+e 33.
+(pdftex.def)             Requested size: 446.12364pt x 174.43434pt.
+[6
 
- <./Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-configuration-interruption.png> <./Assets/1.2.2 - Arduino Interruption/images/code/1.2.2-traitement-appui.png>]
-File: Assets/Commun/commun-montage-pull-up-externe.png Graphic file (type png)
-<use Assets/Commun/commun-montage-pull-up-externe.png>
-Package pdftex.def Info: Assets/Commun/commun-montage-pull-up-externe.png  used on input line 165.
-(pdftex.def)             Requested size: 409.72641pt x 280.70618pt.
- [12
+ <./Assets/Rayso/1_1_2_initialisation.png> <./Assets/Rayso/1_1_2_set_led_pin.pn
+g> <./Assets/Rayso/1_1_2_set_clock_prescale.png>]
+<Assets/Rayso/1_1_2_set_TCNT1.png, id=295, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_1_2_set_TCNT1.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_set_TCNT1.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_set_TCNT1.png  used on input line 3
+4.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_1_2_set_OCR1A.png, id=296, 4015.0pt x 1208.515pt>
+File: Assets/Rayso/1_1_2_set_OCR1A.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_set_OCR1A.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_set_OCR1A.png  used on input line 3
+5.
+(pdftex.def)             Requested size: 446.12364pt x 134.2832pt.
+<Assets/Rayso/1_1_2_setup.png, id=297, 4015.0pt x 2019.545pt>
+File: Assets/Rayso/1_1_2_setup.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_setup.png  used on input line 36.
+(pdftex.def)             Requested size: 446.12364pt x 224.40018pt.
+[7 <./Assets/Rayso/1_1_2_set_wgm_mode.png> <./Assets/Rayso/1_1_2_set_TCNT1.png>
+ <./Assets/Rayso/1_1_2_set_OCR1A.png>]
+<Assets/Rayso/1_1_2_global_value.png, id=308, 4015.0pt x 529.98pt>
+File: Assets/Rayso/1_1_2_global_value.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_global_value.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_global_value.png  used on input lin
+e 37.
+(pdftex.def)             Requested size: 446.12364pt x 58.8883pt.
+<Assets/Rayso/1_1_2_loop.png, id=309, 4015.0pt x 2292.565pt>
+File: Assets/Rayso/1_1_2_loop.png Graphic file (type png)
+<use Assets/Rayso/1_1_2_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_1_2_loop.png  used on input line 38.
+(pdftex.def)             Requested size: 446.12364pt x 254.73659pt.
+[8 <./Assets/Rayso/1_1_2_setup.png> <./Assets/Rayso/1_1_2_global_value.png>] [9
+ <./Assets/Rayso/1_1_2_loop.png>]
+<Assets/Rayso/1_1_3_initialisation.png, id=324, 4015.0pt x 1208.515pt>
+File: Assets/Rayso/1_1_3_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_initialisation.png  used on input l
+ine 42.
+(pdftex.def)             Requested size: 446.12364pt x 134.2832pt.
+<Assets/Rayso/1_1_3_global_value.png, id=325, 4015.0pt x 529.98pt>
+File: Assets/Rayso/1_1_3_global_value.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_global_value.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_global_value.png  used on input lin
+e 43.
+(pdftex.def)             Requested size: 446.12364pt x 58.8883pt.
+<Assets/Rayso/1_1_3_TIMER1_OVF_vect.png, id=326, 4015.0pt x 847.165pt>
+File: Assets/Rayso/1_1_3_TIMER1_OVF_vect.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_TIMER1_OVF_vect.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_TIMER1_OVF_vect.png  used on input 
+line 44.
+(pdftex.def)             Requested size: 446.12364pt x 94.13208pt.
+<Assets/Rayso/1_1_3_set_led_pin.png, id=327, 4015.0pt x 847.165pt>
+File: Assets/Rayso/1_1_3_set_led_pin.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_set_led_pin.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_set_led_pin.png  used on input line
+ 45.
+(pdftex.def)             Requested size: 446.12364pt x 94.13208pt.
+<Assets/Rayso/1_1_3_set_clock_prescale.png, id=328, 4015.0pt x 1931.215pt>
+File: Assets/Rayso/1_1_3_set_clock_prescale.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_set_clock_prescale.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_set_clock_prescale.png  used on inp
+ut line 46.
+(pdftex.def)             Requested size: 446.12364pt x 214.58546pt.
+[10
 
-]
-<Assets/1.2.3 - Registre Polling/images/code/1.2.3-macros-registres.png, id=357, 2087.8pt x 666.49pt>
-File: Assets/1.2.3 - Registre Polling/images/code/1.2.3-macros-registres.png Graphic file (type png)
-<use Assets/1.2.3 - Registre Polling/images/code/1.2.3-macros-registres.png>
-Package pdftex.def Info: Assets/1.2.3 - Registre Polling/images/code/1.2.3-macros-registres.png  used on input line 186.
-(pdftex.def)             Requested size: 386.93782pt x 123.52245pt.
-<Assets/1.2.3 - Registre Polling/images/code/1.2.3-entrees-sorties-registres.png, id=358, 2087.8pt x 1569.865pt>
-File: Assets/1.2.3 - Registre Polling/images/code/1.2.3-entrees-sorties-registres.png Graphic file (type png)
-<use Assets/1.2.3 - Registre Polling/images/code/1.2.3-entrees-sorties-registres.png>
-Package pdftex.def Info: Assets/1.2.3 - Registre Polling/images/code/1.2.3-entrees-sorties-registres.png  used on input line 211.
-(pdftex.def)             Requested size: 327.10995pt x 245.96152pt.
- [13
+ <./Assets/Rayso/1_1_3_initialisation.png> <./Assets/Rayso/1_1_3_global_value.p
+ng> <./Assets/Rayso/1_1_3_TIMER1_OVF_vect.png> <./Assets/Rayso/1_1_3_set_led_pi
+n.png>]
+<Assets/Rayso/1_1_3_set_wgm_mode.png, id=342, 4015.0pt x 1658.195pt>
+File: Assets/Rayso/1_1_3_set_wgm_mode.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_set_wgm_mode.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_set_wgm_mode.png  used on input lin
+e 47.
+(pdftex.def)             Requested size: 446.12364pt x 184.24905pt.
+<Assets/Rayso/1_1_3_set_TCNT1.png, id=343, 4015.0pt x 1658.195pt>
+File: Assets/Rayso/1_1_3_set_TCNT1.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_set_TCNT1.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_set_TCNT1.png  used on input line 4
+8.
+(pdftex.def)             Requested size: 446.12364pt x 184.24905pt.
+[11 <./Assets/Rayso/1_1_3_set_clock_prescale.png> <./Assets/Rayso/1_1_3_set_wgm
+_mode.png>]
+<Assets/Rayso/1_1_3_set_TIMSK1.png, id=352, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_1_3_set_TIMSK1.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_set_TIMSK1.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_set_TIMSK1.png  used on input line 
+49.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_1_3_setup.png, id=353, 4015.0pt x 2019.545pt>
+File: Assets/Rayso/1_1_3_setup.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_setup.png  used on input line 50.
+(pdftex.def)             Requested size: 446.12364pt x 224.40018pt.
+<Assets/Rayso/1_1_3_loop.png, id=354, 4015.0pt x 1477.52pt>
+File: Assets/Rayso/1_1_3_loop.png Graphic file (type png)
+<use Assets/Rayso/1_1_3_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_1_3_loop.png  used on input line 51.
+(pdftex.def)             Requested size: 446.12364pt x 164.1735pt.
+[12 <./Assets/Rayso/1_1_3_set_TCNT1.png> <./Assets/Rayso/1_1_3_set_TIMSK1.png> 
+<./Assets/Rayso/1_1_3_setup.png>] [13 <./Assets/Rayso/1_1_3_loop.png>]
+<Assets/Rayso/1_1_4_initialisation.png, id=371, 4015.0pt x 1208.515pt>
+File: Assets/Rayso/1_1_4_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_initialisation.png  used on input l
+ine 55.
+(pdftex.def)             Requested size: 446.12364pt x 134.2832pt.
+<Assets/Rayso/1_1_4_global_value.png, id=372, 4015.0pt x 529.98pt>
+File: Assets/Rayso/1_1_4_global_value.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_global_value.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_global_value.png  used on input lin
+e 56.
+(pdftex.def)             Requested size: 446.12364pt x 58.8883pt.
+<Assets/Rayso/1_1_4_TIMER1_COMPA_vect.png, id=373, 4015.0pt x 935.495pt>
+File: Assets/Rayso/1_1_4_TIMER1_COMPA_vect.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_TIMER1_COMPA_vect.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_TIMER1_COMPA_vect.png  used on inpu
+t line 57.
+(pdftex.def)             Requested size: 446.12364pt x 103.9468pt.
+<Assets/Rayso/1_1_4_set_led_pin.png, id=374, 4015.0pt x 847.165pt>
+File: Assets/Rayso/1_1_4_set_led_pin.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_set_led_pin.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_set_led_pin.png  used on input line
+ 58.
+(pdftex.def)             Requested size: 446.12364pt x 94.13208pt.
+[14
 
- <./Assets/1.2.3 - Registre Polling/images/code/1.2.3-macros-registres.png> <./Assets/1.2.3 - Registre Polling/images/code/1.2.3-entrees-sorties-registres.png>]
-File: Assets/Commun/commun-montage-pull-up-externe.png Graphic file (type png)
-<use Assets/Commun/commun-montage-pull-up-externe.png>
-Package pdftex.def Info: Assets/Commun/commun-montage-pull-up-externe.png  used on input line 225.
-(pdftex.def)             Requested size: 409.72641pt x 280.70618pt.
- [14
+ <./Assets/Rayso/1_1_4_initialisation.png> <./Assets/Rayso/1_1_4_global_value.p
+ng> <./Assets/Rayso/1_1_4_TIMER1_COMPA_vect.png>]
+<Assets/Rayso/1_1_4_set_clock_prescale.png, id=385, 4015.0pt x 1838.87pt>
+File: Assets/Rayso/1_1_4_set_clock_prescale.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_set_clock_prescale.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_set_clock_prescale.png  used on inp
+ut line 59.
+(pdftex.def)             Requested size: 446.12364pt x 204.32462pt.
+<Assets/Rayso/1_1_4_set_wgm_mode.png, id=386, 4015.0pt x 1569.865pt>
+File: Assets/Rayso/1_1_4_set_wgm_mode.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_set_wgm_mode.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_set_wgm_mode.png  used on input lin
+e 60.
+(pdftex.def)             Requested size: 446.12364pt x 174.43434pt.
+<Assets/Rayso/1_1_4_set_TCNT1.png, id=387, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_1_4_set_TCNT1.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_set_TCNT1.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_set_TCNT1.png  used on input line 6
+1.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+[15 <./Assets/Rayso/1_1_4_set_led_pin.png> <./Assets/Rayso/1_1_4_set_clock_pres
+cale.png> <./Assets/Rayso/1_1_4_set_wgm_mode.png>]
+<Assets/Rayso/1_1_4_set_OCR1A.png, id=398, 4015.0pt x 1208.515pt>
+File: Assets/Rayso/1_1_4_set_OCR1A.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_set_OCR1A.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_set_OCR1A.png  used on input line 6
+2.
+(pdftex.def)             Requested size: 446.12364pt x 134.2832pt.
+<Assets/Rayso/1_1_4_set_TIMSK1.png, id=399, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_1_4_set_TIMSK1.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_set_TIMSK1.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_set_TIMSK1.png  used on input line 
+63.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_1_4_setup.png, id=400, 4015.0pt x 2111.89pt>
+File: Assets/Rayso/1_1_4_setup.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_setup.png  used on input line 64.
+(pdftex.def)             Requested size: 446.12364pt x 234.66103pt.
+[16 <./Assets/Rayso/1_1_4_set_TCNT1.png> <./Assets/Rayso/1_1_4_set_OCR1A.png> <
+./Assets/Rayso/1_1_4_set_TIMSK1.png>]
+<Assets/Rayso/1_1_4_loop.png, id=412, 4015.0pt x 1477.52pt>
+File: Assets/Rayso/1_1_4_loop.png Graphic file (type png)
+<use Assets/Rayso/1_1_4_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_1_4_loop.png  used on input line 65.
+(pdftex.def)             Requested size: 446.12364pt x 164.1735pt.
+) [17 <./Assets/Rayso/1_1_4_setup.png> <./Assets/Rayso/1_1_4_loop.png>] (src/03
+-exercice-1.2.tex
+<Assets/Rayso/1_2_initialisation.png, id=421, 4015.0pt x 847.165pt>
+File: Assets/Rayso/1_2_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_2_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_2_initialisation.png  used on input lin
+e 6.
+(pdftex.def)             Requested size: 446.12364pt x 94.13208pt.
+<Assets/Rayso/1_2_set_pin_to_output.png, id=422, 4380.365pt x 935.495pt>
+File: Assets/Rayso/1_2_set_pin_to_output.png Graphic file (type png)
+<use Assets/Rayso/1_2_set_pin_to_output.png>
+Package pdftex.def Info: Assets/Rayso/1_2_set_pin_to_output.png  used on input 
+line 7.
+(pdftex.def)             Requested size: 446.08284pt x 95.26791pt.
+<Assets/Rayso/1_2_set_WaveForm_Mode_To_CTC.png, id=423, 5279.725pt x 1477.52pt>
 
-]
-<Assets/1.2.4 - Registre Interruption/images/code/1.2.4-configuration-int4.png, id=370, 2087.8pt x 847.165pt>
-File: Assets/1.2.4 - Registre Interruption/images/code/1.2.4-configuration-int4.png Graphic file (type png)
-<use Assets/1.2.4 - Registre Interruption/images/code/1.2.4-configuration-int4.png>
-Package pdftex.def Info: Assets/1.2.4 - Registre Interruption/images/code/1.2.4-configuration-int4.png  used on input line 246.
-(pdftex.def)             Requested size: 386.93782pt x 157.00745pt.
-<Assets/1.2.4 - Registre Interruption/images/code/1.2.4-routine-int4-antirebond.png, id=371, 2087.8pt x 1208.515pt>
-File: Assets/1.2.4 - Registre Interruption/images/code/1.2.4-routine-int4-antirebond.png Graphic file (type png)
-<use Assets/1.2.4 - Registre Interruption/images/code/1.2.4-routine-int4-antirebond.png>
-Package pdftex.def Info: Assets/1.2.4 - Registre Interruption/images/code/1.2.4-routine-int4-antirebond.png  used on input line 267.
-(pdftex.def)             Requested size: 386.93782pt x 223.97746pt.
- [15
+File: Assets/Rayso/1_2_set_WaveForm_Mode_To_CTC.png Graphic file (type png)
+<use Assets/Rayso/1_2_set_WaveForm_Mode_To_CTC.png>
+Package pdftex.def Info: Assets/Rayso/1_2_set_WaveForm_Mode_To_CTC.png  used on
+ input line 8.
+(pdftex.def)             Requested size: 446.07187pt x 124.83228pt.
+<Assets/Rayso/1_2_make_OC1A_toggle_on_compare_match.png, id=424, 4862.165pt x 1
+116.17pt>
+File: Assets/Rayso/1_2_make_OC1A_toggle_on_compare_match.png Graphic file (type
+ png)
+<use Assets/Rayso/1_2_make_OC1A_toggle_on_compare_match.png>
+Package pdftex.def Info: Assets/Rayso/1_2_make_OC1A_toggle_on_compare_match.png
+  used on input line 9.
+(pdftex.def)             Requested size: 446.1079pt x 102.40956pt.
+[18
 
- <./Assets/1.2.4 - Registre Interruption/images/code/1.2.4-configuration-int4.png> <./Assets/1.2.4 - Registre Interruption/images/code/1.2.4-routine-int4-antirebond.png>]
-<Assets/1.2.bonus - Registre Interruption/images/1.2.bonus-montage-pull-up-interne.png, id=378, 465.23813pt x 310.91156pt>
-File: Assets/1.2.bonus - Registre Interruption/images/1.2.bonus-montage-pull-up-interne.png Graphic file (type png)
-<use Assets/1.2.bonus - Registre Interruption/images/1.2.bonus-montage-pull-up-interne.png>
-Package pdftex.def Info: Assets/1.2.bonus - Registre Interruption/images/1.2.bonus-montage-pull-up-interne.png  used on input line 284.
-(pdftex.def)             Requested size: 409.73027pt x 273.81648pt.
-<Assets/1.2.bonus - Registre Interruption/images/code/1.2.bonus-pull-up-interne-pe4.png, id=379, 2304.61pt x 666.49pt>
-File: Assets/1.2.bonus - Registre Interruption/images/code/1.2.bonus-pull-up-interne-pe4.png Graphic file (type png)
-<use Assets/1.2.bonus - Registre Interruption/images/code/1.2.bonus-pull-up-interne-pe4.png>
-Package pdftex.def Info: Assets/1.2.bonus - Registre Interruption/images/code/1.2.bonus-pull-up-interne-pe4.png  used on input line 301.
-(pdftex.def)             Requested size: 386.96085pt x 111.90854pt.
-) [16
+ <./Assets/Rayso/1_2_initialisation.png> <./Assets/Rayso/1_2_set_pin_to_output.
+png> <./Assets/Rayso/1_2_set_WaveForm_Mode_To_CTC.png>]
+<Assets/Rayso/1_2_set_OCR1A.png, id=436, 6415.97pt x 1208.515pt>
+File: Assets/Rayso/1_2_set_OCR1A.png Graphic file (type png)
+<use Assets/Rayso/1_2_set_OCR1A.png>
+Package pdftex.def Info: Assets/Rayso/1_2_set_OCR1A.png  used on input line 10.
 
- <./Assets/1.2.bonus - Registre Interruption/images/1.2.bonus-montage-pull-up-interne.png> <./Assets/1.2.bonus - Registre Interruption/images/code/1.2.bonus-pull-up-interne-pe4.png>] (src/04-exercice-1.3.tex
-<Assets/1.3.1 - Arduino delay/images/code/1.3.1-clignotement-delay.png, id=388, 2087.8pt x 2200.22pt>
-File: Assets/1.3.1 - Arduino delay/images/code/1.3.1-clignotement-delay.png Graphic file (type png)
-<use Assets/1.3.1 - Arduino delay/images/code/1.3.1-clignotement-delay.png>
-Package pdftex.def Info: Assets/1.3.1 - Arduino delay/images/code/1.3.1-clignotement-delay.png  used on input line 35.
-(pdftex.def)             Requested size: 386.93782pt x 407.77293pt.
- [17 <./Assets/1.3.1 - Arduino delay/images/code/1.3.1-clignotement-delay.png>]
-<Assets/1.3.2 - Arduino millis/images/code/1.3.2-clignotement-millis.png, id=394, 2192.19pt x 2742.245pt>
-File: Assets/1.3.2 - Arduino millis/images/code/1.3.2-clignotement-millis.png Graphic file (type png)
-<use Assets/1.3.2 - Arduino millis/images/code/1.3.2-clignotement-millis.png>
-Package pdftex.def Info: Assets/1.3.2 - Arduino millis/images/code/1.3.2-clignotement-millis.png  used on input line 78.
-(pdftex.def)             Requested size: 348.31572pt x 435.71361pt.
- [18
+(pdftex.def)             Requested size: 446.1289pt x 84.03304pt.
+<Assets/Rayso/1_2_set_prescaler_to_8.png, id=437, 5207.455pt x 1296.845pt>
+File: Assets/Rayso/1_2_set_prescaler_to_8.png Graphic file (type png)
+<use Assets/Rayso/1_2_set_prescaler_to_8.png>
+Package pdftex.def Info: Assets/Rayso/1_2_set_prescaler_to_8.png  used on input
+ line 11.
+(pdftex.def)             Requested size: 446.0843pt x 111.09116pt.
+<Assets/Rayso/1_2_setup.png, id=438, 4015.0pt x 1658.195pt>
+File: Assets/Rayso/1_2_setup.png Graphic file (type png)
+<use Assets/Rayso/1_2_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_2_setup.png  used on input line 12.
+(pdftex.def)             Requested size: 446.12364pt x 184.24905pt.
+[19 <./Assets/Rayso/1_2_make_OC1A_toggle_on_compare_match.png> <./Assets/Rayso/
+1_2_set_OCR1A.png> <./Assets/Rayso/1_2_set_prescaler_to_8.png>]
+<Assets/Rayso/1_2_loop.png, id=449, 4015.0pt x 666.49pt>
+File: Assets/Rayso/1_2_loop.png Graphic file (type png)
+<use Assets/Rayso/1_2_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_2_loop.png  used on input line 13.
+(pdftex.def)             Requested size: 446.12364pt x 74.05652pt.
+<Assets/1.2-horloge-100khz/images/image.png, id=450, 2168.1pt x 2890.8pt>
+File: Assets/1.2-horloge-100khz/images/image.png Graphic file (type png)
+<use Assets/1.2-horloge-100khz/images/image.png>
+Package pdftex.def Info: Assets/1.2-horloge-100khz/images/image.png  used on in
+put line 16.
+(pdftex.def)             Requested size: 432.48401pt x 340.10876pt.
+[20 <./Assets/Rayso/1_2_setup.png> <./Assets/Rayso/1_2_loop.png>]) [21 <./Asset
+s/1.2-horloge-100khz/images/image.png (PNG copy)>] (src/04-exercice-1.3.tex
+<Assets/Rayso/1_3_initialisation.png, id=471, 4015.0pt x 666.49pt>
+File: Assets/Rayso/1_3_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_3_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_3_initialisation.png  used on input lin
+e 6.
+(pdftex.def)             Requested size: 446.12364pt x 74.05652pt.
+<Assets/Rayso/1_3_convert_to_8bits.png, id=472, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_3_convert_to_8bits.png Graphic file (type png)
+<use Assets/Rayso/1_3_convert_to_8bits.png>
+Package pdftex.def Info: Assets/Rayso/1_3_convert_to_8bits.png  used on input l
+ine 7.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_3_setup.png, id=473, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_3_setup.png Graphic file (type png)
+<use Assets/Rayso/1_3_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_3_setup.png  used on input line 8.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_3_loop.png, id=474, 4015.0pt x 1116.17pt>
+File: Assets/Rayso/1_3_loop.png Graphic file (type png)
+<use Assets/Rayso/1_3_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_3_loop.png  used on input line 9.
+(pdftex.def)             Requested size: 446.12364pt x 124.02237pt.
+[22
 
- <./Assets/1.3.2 - Arduino millis/images/code/1.3.2-clignotement-millis.png>]
-<Assets/1.3.3 - Registre millis/images/code/1.3.3-clignotement-registres-millis.png, id=400, 2087.8pt x 3195.94pt>
-File: Assets/1.3.3 - Registre millis/images/code/1.3.3-clignotement-registres-millis.png Graphic file (type png)
-<use Assets/1.3.3 - Registre millis/images/code/1.3.3-clignotement-registres-millis.png>
-Package pdftex.def Info: Assets/1.3.3 - Registre millis/images/code/1.3.3-clignotement-registres-millis.png  used on input line 126.
-(pdftex.def)             Requested size: 284.64427pt x 435.7247pt.
-) [19
+ <./Assets/Rayso/1_3_initialisation.png> <./Assets/Rayso/1_3_convert_to_8bits.p
+ng> <./Assets/Rayso/1_3_setup.png>]
+<Assets/1.3-pwm/OscilloScopePMW.png, id=486, 2168.1pt x 2890.8pt>
+File: Assets/1.3-pwm/OscilloScopePMW.png Graphic file (type png)
+<use Assets/1.3-pwm/OscilloScopePMW.png>
+Package pdftex.def Info: Assets/1.3-pwm/OscilloScopePMW.png  used on input line
+ 12.
+(pdftex.def)             Requested size: 263.53519pt x 351.38025pt.
+) [23 <./Assets/Rayso/1_3_loop.png> <./Assets/1.3-pwm/OscilloScopePMW.png (PNG 
+copy)>] (src/05-exercice-1.4.tex
+<Assets/1.4-filtre-rc/images/Montage PasseBas.png, id=494, 1974.37625pt x 1631.
+09375pt>
+File: Assets/1.4-filtre-rc/images/Montage PasseBas.png Graphic file (type png)
+<use Assets/1.4-filtre-rc/images/Montage PasseBas.png>
+Package pdftex.def Info: Assets/1.4-filtre-rc/images/Montage PasseBas.png  used
+ on input line 5.
+(pdftex.def)             Requested size: 408.33481pt x 337.33812pt.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmss' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+<Assets/Rayso/1_4_initialisation.png, id=495, 4015.0pt x 666.49pt>
+File: Assets/Rayso/1_4_initialisation.png Graphic file (type png)
+<use Assets/Rayso/1_4_initialisation.png>
+Package pdftex.def Info: Assets/Rayso/1_4_initialisation.png  used on input lin
+e 37.
+(pdftex.def)             Requested size: 446.12364pt x 74.05652pt.
+[24
 
- <./Assets/1.3.3 - Registre millis/images/code/1.3.3-clignotement-registres-millis.png>] (src/05-analyse.tex
-<Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf, id=406, page=1, 614.295pt x 794.97pt>
-File: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf Graphic file (type pdf)
-<use Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf, page 1>
-Package pdftex.def Info: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf , page1 used on input line 16.
-(pdftex.def)             Requested size: 455.24411pt x 76.56885pt.
-<Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf, id=408, page=2, 614.295pt x 794.97pt>
-File: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf Graphic file (type pdf)
-<use Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf, page 2>
-Package pdftex.def Info: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf , page2 used on input line 18.
-(pdftex.def)             Requested size: 455.24411pt x 71.57521pt.
- [20
+ <./Assets/1.4-filtre-rc/images/Montage PasseBas.png>]
+<Assets/Rayso/1_4_convert_to_8bits.png, id=505, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_4_convert_to_8bits.png Graphic file (type png)
+<use Assets/Rayso/1_4_convert_to_8bits.png>
+Package pdftex.def Info: Assets/Rayso/1_4_convert_to_8bits.png  used on input l
+ine 38.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_4_setup.png, id=506, 4015.0pt x 754.82pt>
+File: Assets/Rayso/1_4_setup.png Graphic file (type png)
+<use Assets/Rayso/1_4_setup.png>
+Package pdftex.def Info: Assets/Rayso/1_4_setup.png  used on input line 39.
+(pdftex.def)             Requested size: 446.12364pt x 83.87123pt.
+<Assets/Rayso/1_4_loop.png, id=507, 4015.0pt x 1116.17pt>
+File: Assets/Rayso/1_4_loop.png Graphic file (type png)
+<use Assets/Rayso/1_4_loop.png>
+Package pdftex.def Info: Assets/Rayso/1_4_loop.png  used on input line 40.
+(pdftex.def)             Requested size: 446.12364pt x 124.02237pt.
+<Assets/1.4-filtre-rc/images/circuit.png, id=508, 875.77188pt x 1243.64626pt>
+File: Assets/1.4-filtre-rc/images/circuit.png Graphic file (type png)
+<use Assets/1.4-filtre-rc/images/circuit.png>
+Package pdftex.def Info: Assets/1.4-filtre-rc/images/circuit.png  used on input
+ line 45.
+(pdftex.def)             Requested size: 237.54398pt x 337.32607pt.
+[25 <./Assets/Rayso/1_4_initialisation.png> <./Assets/Rayso/1_4_convert_to_8bit
+s.png> <./Assets/Rayso/1_4_setup.png> <./Assets/Rayso/1_4_loop.png>]) [26 <./As
+sets/1.4-filtre-rc/images/circuit.png>] (src/06-analyse.tex [27
 
- <./Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf> <./Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf>] [21
+] [28] [29] [30] [31]
+<Assets/References/datasheetScreen/TCCR1A.png, id=550, 546.46503pt x 520.37132p
+t>
+File: Assets/References/datasheetScreen/TCCR1A.png Graphic file (type png)
+<use Assets/References/datasheetScreen/TCCR1A.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/TCCR1A.png  used on 
+input line 407.
+(pdftex.def)             Requested size: 442.83438pt x 421.68903pt.
+<Assets/References/datasheetScreen/TCCR1B.png, id=551, 546.46503pt x 341.54065p
+t>
+File: Assets/References/datasheetScreen/TCCR1B.png Graphic file (type png)
+<use Assets/References/datasheetScreen/TCCR1B.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/TCCR1B.png  used on 
+input line 412.
+(pdftex.def)             Requested size: 446.15305pt x 278.84566pt.
+[32 <./Assets/References/datasheetScreen/TCCR1A.png>]
+<Assets/References/datasheetScreen/TCNT1H.png, id=558, 546.46503pt x 427.88211p
+t>
+File: Assets/References/datasheetScreen/TCNT1H.png Graphic file (type png)
+<use Assets/References/datasheetScreen/TCNT1H.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/TCNT1H.png  used on 
+input line 418.
+(pdftex.def)             Requested size: 446.15305pt x 349.33781pt.
+[33 <./Assets/References/datasheetScreen/TCCR1B.png>]
+<Assets/References/datasheetScreen/OCR1A.png, id=565, 546.46503pt x 515.31653pt
+>
+File: Assets/References/datasheetScreen/OCR1A.png Graphic file (type png)
+<use Assets/References/datasheetScreen/OCR1A.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/OCR1A.png  used on i
+nput line 422.
+(pdftex.def)             Requested size: 446.15305pt x 420.72232pt.
+[34 <./Assets/References/datasheetScreen/TCNT1H.png>]
+<Assets/References/datasheetScreen/TIFR1.png, id=573, 546.46503pt x 241.1277pt>
 
-] [22
+File: Assets/References/datasheetScreen/TIFR1.png Graphic file (type png)
+<use Assets/References/datasheetScreen/TIFR1.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/TIFR1.png  used on i
+nput line 427.
+(pdftex.def)             Requested size: 446.15305pt x 196.86502pt.
+[35 <./Assets/References/datasheetScreen/OCR1A.png>]
+<Assets/References/datasheetScreen/VecteurTimer1.png, id=580, 546.46503pt x 579
+.66278pt>
+File: Assets/References/datasheetScreen/VecteurTimer1.png Graphic file (type pn
+g)
+<use Assets/References/datasheetScreen/VecteurTimer1.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/VecteurTimer1.png  u
+sed on input line 449.
+(pdftex.def)             Requested size: 397.52365pt x 421.6732pt.
+[36 <./Assets/References/datasheetScreen/TIFR1.png>]
+<Assets/References/datasheetScreen/CTC WGM.png, id=587, 546.46503pt x 384.71138
+pt>
+File: Assets/References/datasheetScreen/CTC WGM.png Graphic file (type png)
+<use Assets/References/datasheetScreen/CTC WGM.png>
+Package pdftex.def Info: Assets/References/datasheetScreen/CTC WGM.png  used on
+ input line 464.
+(pdftex.def)             Requested size: 446.15305pt x 314.09174pt.
+) [37 <./Assets/References/datasheetScreen/VecteurTimer1.png>] [38 <./Assets/Re
+ferences/datasheetScreen/CTC WGM.png>] (src/07-conclusion.tex) [39
 
-]
-<Assets/Analyse/images/code/analyse-activation-interruptions-sreg.png, id=457, 2087.8pt x 529.98pt>
-File: Assets/Analyse/images/code/analyse-activation-interruptions-sreg.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-activation-interruptions-sreg.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-activation-interruptions-sreg.png  used on input line 98.
-(pdftex.def)             Requested size: 386.93782pt x 98.22267pt.
- [23
-
- <./Assets/Analyse/images/code/analyse-activation-interruptions-sreg.png>]
-<Assets/Analyse/images/code/analyse-temporisation-millis.png, id=463, 2192.19pt x 1296.845pt>
-File: Assets/Analyse/images/code/analyse-temporisation-millis.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-temporisation-millis.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-temporisation-millis.png  used on input line 143.
-(pdftex.def)             Requested size: 386.95056pt x 228.91031pt.
- [24
-
- <./Assets/Analyse/images/code/analyse-temporisation-millis.png>]
-LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <10.95> not available
-(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 156.
-<Assets/Analyse/images/code/analyse-operateur-et-binaire.png, id=469, 2087.8pt x 529.98pt>
-File: Assets/Analyse/images/code/analyse-operateur-et-binaire.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-operateur-et-binaire.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-operateur-et-binaire.png  used on input line 171.
-(pdftex.def)             Requested size: 386.93782pt x 98.22267pt.
-<Assets/Analyse/images/code/analyse-test-bit-registre.png, id=470, 2087.8pt x 935.495pt>
-File: Assets/Analyse/images/code/analyse-test-bit-registre.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-test-bit-registre.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-test-bit-registre.png  used on input line 189.
-(pdftex.def)             Requested size: 386.93782pt x 173.3779pt.
-<Assets/Analyse/images/code/analyse-masque-binaire.png, id=471, 2087.8pt x 754.82pt>
-File: Assets/Analyse/images/code/analyse-masque-binaire.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-masque-binaire.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-masque-binaire.png  used on input line 205.
-(pdftex.def)             Requested size: 386.93782pt x 139.8929pt.
- [25
-
- <./Assets/Analyse/images/code/analyse-operateur-et-binaire.png> <./Assets/Analyse/images/code/analyse-test-bit-registre.png> <./Assets/Analyse/images/code/analyse-masque-binaire.png>]
-<Assets/Analyse/images/code/analyse-operateur-ou-binaire.png, id=479, 2087.8pt x 574.145pt>
-File: Assets/Analyse/images/code/analyse-operateur-ou-binaire.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-operateur-ou-binaire.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-operateur-ou-binaire.png  used on input line 222.
-(pdftex.def)             Requested size: 386.93782pt x 106.4079pt.
-<Assets/Analyse/images/code/analyse-operateur-non-binaire.png, id=480, 2304.61pt x 574.145pt>
-File: Assets/Analyse/images/code/analyse-operateur-non-binaire.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-operateur-non-binaire.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-operateur-non-binaire.png  used on input line 240.
-(pdftex.def)             Requested size: 386.96085pt x 96.40314pt.
- [26
-
- <./Assets/Analyse/images/code/analyse-operateur-ou-binaire.png> <./Assets/Analyse/images/code/analyse-operateur-non-binaire.png>]
-<Assets/Analyse/images/code/analyse-decalage-gauche.png, id=487, 2087.8pt x 574.145pt>
-File: Assets/Analyse/images/code/analyse-decalage-gauche.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-decalage-gauche.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-decalage-gauche.png  used on input line 259.
-(pdftex.def)             Requested size: 386.93782pt x 106.4079pt.
- [27
-
- <./Assets/Analyse/images/code/analyse-decalage-gauche.png>]
-<Assets/Analyse/images/code/analyse-configuration-broches-d2-d13.png, id=493, 2192.19pt x 574.145pt>
-File: Assets/Analyse/images/code/analyse-configuration-broches-d2-d13.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-configuration-broches-d2-d13.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-configuration-broches-d2-d13.png  used on input line 292.
-(pdftex.def)             Requested size: 386.95056pt x 101.3442pt.
- [28
-
- <./Assets/Analyse/images/code/analyse-configuration-broches-d2-d13.png>]
-<Assets/Analyse/images/analyse-schema-pull-up-externe.png, id=501, 621.82312pt x 464.4853pt>
-File: Assets/Analyse/images/analyse-schema-pull-up-externe.png Graphic file (type png)
-<use Assets/Analyse/images/analyse-schema-pull-up-externe.png>
-Package pdftex.def Info: Assets/Analyse/images/analyse-schema-pull-up-externe.png  used on input line 309.
-(pdftex.def)             Requested size: 327.78088pt x 244.8436pt.
- [29
-
- <./Assets/Analyse/images/analyse-schema-pull-up-externe.png>]
-<Assets/Analyse/images/analyse-datasheet-vecteurs-page-101.pdf, id=509, 614.295pt x 794.97pt>
-File: Assets/Analyse/images/analyse-datasheet-vecteurs-page-101.pdf Graphic file (type pdf)
-<use Assets/Analyse/images/analyse-datasheet-vecteurs-page-101.pdf>
-Package pdftex.def Info: Assets/Analyse/images/analyse-datasheet-vecteurs-page-101.pdf  used on input line 328.
-(pdftex.def)             Requested size: 455.24411pt x 232.46411pt.
-<Assets/Analyse/images/code/analyse-vecteur-int4-drapeau.png, id=511, 2087.8pt x 754.82pt>
-File: Assets/Analyse/images/code/analyse-vecteur-int4-drapeau.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-vecteur-int4-drapeau.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-vecteur-int4-drapeau.png  used on input line 344.
-(pdftex.def)             Requested size: 386.93782pt x 139.8929pt.
- [30
-
- <./Assets/Analyse/images/code/analyse-vecteur-int4-drapeau.png> <./Assets/Analyse/images/analyse-datasheet-vecteurs-page-101.pdf>]
-File: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf Graphic file (type pdf)
-<use Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf, page 2>
-Package pdftex.def Info: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf , page2 used on input line 357.
-(pdftex.def)             Requested size: 455.24411pt x 313.76578pt.
-<Assets/Analyse/images/code/analyse-eicrb-front-descendant.png, id=542, 2087.8pt x 574.145pt>
-File: Assets/Analyse/images/code/analyse-eicrb-front-descendant.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-eicrb-front-descendant.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-eicrb-front-descendant.png  used on input line 371.
-(pdftex.def)             Requested size: 386.93782pt x 106.4079pt.
- [31
-
- <./Assets/Analyse/images/code/analyse-eicrb-front-descendant.png>]
-File: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf Graphic file (type pdf)
-<use Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf, page 2>
-Package pdftex.def Info: Assets/Analyse/images/analyse-datasheet-eicra-eicrb-eimsk-pages-110-111.pdf , page2 used on input line 386.
-(pdftex.def)             Requested size: 455.24411pt x 143.15044pt.
-<Assets/Analyse/images/code/analyse-activation-int4-eimsk.png, id=551, 2413.015pt x 529.98pt>
-File: Assets/Analyse/images/code/analyse-activation-int4-eimsk.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-activation-int4-eimsk.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-activation-int4-eimsk.png  used on input line 397.
-(pdftex.def)             Requested size: 386.93715pt x 84.98451pt.
- [32
-
- <./Assets/Analyse/images/code/analyse-activation-int4-eimsk.png>]
-<Assets/Analyse/images/analyse-datasheet-configuration-ddr-port-page-69.pdf, id=559, 614.295pt x 794.97pt>
-File: Assets/Analyse/images/analyse-datasheet-configuration-ddr-port-page-69.pdf Graphic file (type pdf)
-<use Assets/Analyse/images/analyse-datasheet-configuration-ddr-port-page-69.pdf>
-Package pdftex.def Info: Assets/Analyse/images/analyse-datasheet-configuration-ddr-port-page-69.pdf  used on input line 412.
-(pdftex.def)             Requested size: 432.48051pt x 166.19244pt.
-<Assets/Analyse/images/code/analyse-configuration-ddr-port.png, id=561, 2376.88pt x 1208.515pt>
-File: Assets/Analyse/images/code/analyse-configuration-ddr-port.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-configuration-ddr-port.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-configuration-ddr-port.png  used on input line 433.
-(pdftex.def)             Requested size: 386.94566pt x 196.74095pt.
- [33
-
- <./Assets/Analyse/images/code/analyse-configuration-ddr-port.png> <./Assets/Analyse/images/analyse-datasheet-configuration-ddr-port-page-69.pdf>]
-<Assets/Analyse/images/code/analyse-bits-isc41-isc40.png, id=602, 2087.8pt x 574.145pt>
-File: Assets/Analyse/images/code/analyse-bits-isc41-isc40.png Graphic file (type png)
-<use Assets/Analyse/images/code/analyse-bits-isc41-isc40.png>
-Package pdftex.def Info: Assets/Analyse/images/code/analyse-bits-isc41-isc40.png  used on input line 469.
-(pdftex.def)             Requested size: 386.93782pt x 106.4079pt.
-) [34
-
- <./Assets/Analyse/images/code/analyse-bits-isc41-isc40.png>] (src/06-autre-interruption-externe.tex
-<Assets/Autre interruption externe/images/code/autre-interruption-externe-int5.png, id=609, 2304.61pt x 1208.515pt>
-File: Assets/Autre interruption externe/images/code/autre-interruption-externe-int5.png Graphic file (type png)
-<use Assets/Autre interruption externe/images/code/autre-interruption-externe-int5.png>
-Package pdftex.def Info: Assets/Autre interruption externe/images/code/autre-interruption-externe-int5.png  used on input line 26.
-(pdftex.def)             Requested size: 386.96085pt x 202.91849pt.
-) [35
-
- <./Assets/Autre interruption externe/images/code/autre-interruption-externe-int5.png>] (src/07-conclusion.tex) [36
+] [40
 
 ] (src/08-annexes.tex
-<Assets/Commun/commun-brochage-arduino-mega.png, id=621, 483.8075pt x 459.7175pt>
-File: Assets/Commun/commun-brochage-arduino-mega.png Graphic file (type png)
-<use Assets/Commun/commun-brochage-arduino-mega.png>
-Package pdftex.def Info: Assets/Commun/commun-brochage-arduino-mega.png  used on input line 5.
-(pdftex.def)             Requested size: 455.26634pt x 432.59747pt.
-) [37
+<Assets/Commun/commun-brochage-arduino-mega.pdf, id=609, page=2, 1195.01462pt x
+ 845.0471pt>
+File: Assets/Commun/commun-brochage-arduino-mega.pdf Graphic file (type pdf)
+<use Assets/Commun/commun-brochage-arduino-mega.pdf, page 2>
+Package pdftex.def Info: Assets/Commun/commun-brochage-arduino-mega.pdf , page2
+ used on input line 4.
+(pdftex.def)             Requested size: 455.24081pt x 321.92068pt.
+) [41
 
- <./Assets/Commun/commun-brochage-arduino-mega.png>]
-<Assets/References/consignes-laboratoire-gpio.pdf, id=630, 614.295pt x 794.97pt>
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf  used on input line 97.
-(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-<Assets/References/consignes-laboratoire-gpio.pdf, id=632, page=1, 614.295pt x 794.97pt>
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 1>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page1 used on input line 97.
-(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 1>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page1 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 1>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page1 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 1>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page1 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 1>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page1 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
- [38
+ <./Assets/Commun/commun-brochage-arduino-mega.pdf>]
+<../documentation/Exercices_Elec_Num_µC_Timers.pdf, id=883, 597.55246pt x 845.
+07718pt>
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf  us
+ed on input line 123.
+(pdftex.def)             Requested size: 597.551pt x 845.07512pt.
+<../documentation/Exercices_Elec_Num_µC_Timers.pdf, id=885, page=1, 597.55246p
+t x 845.07718pt>
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 1>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age1 used on input line 123.
+(pdftex.def)             Requested size: 597.551pt x 845.07512pt.
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 1>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age1 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 1>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age1 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 1>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age1 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 1>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age1 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+[42
 
 
- <./Assets/References/consignes-laboratoire-gpio.pdf>]
-<Assets/References/consignes-laboratoire-gpio.pdf, id=694, page=2, 614.295pt x 794.97pt>
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 2>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page2 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 2>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page2 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
-File: Assets/References/consignes-laboratoire-gpio.pdf Graphic file (type pdf)
-<use Assets/References/consignes-laboratoire-gpio.pdf, page 2>
-Package pdftex.def Info: Assets/References/consignes-laboratoire-gpio.pdf , page2 used on input line 97.
-(pdftex.def)             Requested size: 597.78697pt x 773.60669pt.
- [39
+ <../documentation/Exercices_Elec_Num_µC_Timers.pdf>]
+<../documentation/Exercices_Elec_Num_µC_Timers.pdf, id=956, page=2, 597.55246p
+t x 845.07718pt>
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 2>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age2 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 2>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age2 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+File: ../documentation/Exercices_Elec_Num_µC_Timers.pdf Graphic file (type pdf
+)
+<use ../documentation/Exercices_Elec_Num_µC_Timers.pdf, page 2>
+Package pdftex.def Info: ../documentation/Exercices_Elec_Num_µC_Timers.pdf , p
+age2 used on input line 123.
+(pdftex.def)             Requested size: 597.57834pt x 845.1138pt.
+[43
 
- <./Assets/References/consignes-laboratoire-gpio.pdf>] (rapport.aux)
+ <../documentation/Exercices_Elec_Num_µC_Timers.pdf>] (src/09-annexes-referenc
+es-timers.tex
+<Assets/References/Exemple/1.png, id=962, 1044.90375pt x 571.13374pt>
+File: Assets/References/Exemple/1.png Graphic file (type png)
+<use Assets/References/Exemple/1.png>
+Package pdftex.def Info: Assets/References/Exemple/1.png  used on input line 8.
+
+(pdftex.def)             Requested size: 455.24693pt x 248.83334pt.
+[44
+
+ <./Assets/References/Exemple/1.png (PNG copy)>]
+<Assets/References/Exemple/2.png, id=968, 1043.9pt x 365.365pt>
+File: Assets/References/Exemple/2.png Graphic file (type png)
+<use Assets/References/Exemple/2.png>
+Package pdftex.def Info: Assets/References/Exemple/2.png  used on input line 20
+.
+(pdftex.def)             Requested size: 455.23969pt x 159.3339pt.
+[45
+
+
+ <./Assets/References/Exemple/2.png (PNG copy)>]
+<Assets/References/Exemple/3.png, id=974, 1006.76125pt x 461.725pt>
+File: Assets/References/Exemple/3.png Graphic file (type png)
+<use Assets/References/Exemple/3.png>
+Package pdftex.def Info: Assets/References/Exemple/3.png  used on input line 32
+.
+(pdftex.def)             Requested size: 455.23512pt x 208.78181pt.
+[46
+
+
+ <./Assets/References/Exemple/3.png (PNG copy)>]
+<Assets/References/Exemple/4.png, id=981, 576.1525pt x 696.6025pt>
+File: Assets/References/Exemple/4.png Graphic file (type png)
+<use Assets/References/Exemple/4.png>
+Package pdftex.def Info: Assets/References/Exemple/4.png  used on input line 44
+.
+(pdftex.def)             Requested size: 319.69807pt x 386.53394pt.
+[47
+
+
+ <./Assets/References/Exemple/4.png (PNG copy)>]
+<Assets/References/Exemple/5.png, id=987, 672.5125pt x 444.66125pt>
+File: Assets/References/Exemple/5.png Graphic file (type png)
+<use Assets/References/Exemple/5.png>
+Package pdftex.def Info: Assets/References/Exemple/5.png  used on input line 56
+.
+(pdftex.def)             Requested size: 455.2501pt x 301.00865pt.
+[48
+
+
+ <./Assets/References/Exemple/5.png (PNG copy)>]
+<Assets/References/Exemple/6.png, id=993, 820.06375pt x 520.94624pt>
+File: Assets/References/Exemple/6.png Graphic file (type png)
+<use Assets/References/Exemple/6.png>
+Package pdftex.def Info: Assets/References/Exemple/6.png  used on input line 68
+.
+(pdftex.def)             Requested size: 455.25339pt x 289.20013pt.
+[49
+
+
+ <./Assets/References/Exemple/6.png (PNG copy)>]
+<Assets/References/Exemple/7.png, id=999, 918.43124pt x 524.96124pt>
+File: Assets/References/Exemple/7.png Graphic file (type png)
+<use Assets/References/Exemple/7.png>
+Package pdftex.def Info: Assets/References/Exemple/7.png  used on input line 80
+.
+(pdftex.def)             Requested size: 455.2485pt x 260.21307pt.
+[50
+
+
+ <./Assets/References/Exemple/7.png (PNG copy)>]
+<Assets/References/Exemple/8.png, id=1005, 886.31125pt x 497.86pt>
+File: Assets/References/Exemple/8.png Graphic file (type png)
+<use Assets/References/Exemple/8.png>
+Package pdftex.def Info: Assets/References/Exemple/8.png  used on input line 92
+.
+(pdftex.def)             Requested size: 455.245pt x 255.72086pt.
+[51
+
+
+ <./Assets/References/Exemple/8.png (PNG copy)>]
+<Assets/References/Exemple/9.png, id=1011, 814.04124pt x 501.875pt>
+File: Assets/References/Exemple/9.png Graphic file (type png)
+<use Assets/References/Exemple/9.png>
+Package pdftex.def Info: Assets/References/Exemple/9.png  used on input line 10
+4.
+(pdftex.def)             Requested size: 455.23892pt x 280.66518pt.
+[52
+
+
+ <./Assets/References/Exemple/9.png (PNG copy)>]
+<Assets/References/Exemple/10.png, id=1018, 807.015pt x 505.89pt>
+File: Assets/References/Exemple/10.png Graphic file (type png)
+<use Assets/References/Exemple/10.png>
+Package pdftex.def Info: Assets/References/Exemple/10.png  used on input line 1
+16.
+(pdftex.def)             Requested size: 455.2501pt x 285.38066pt.
+[53
+
+
+ <./Assets/References/Exemple/10.png (PNG copy)>]
+<Assets/References/Exemple/11.png, id=1024, 724.7075pt x 300.12125pt>
+File: Assets/References/Exemple/11.png Graphic file (type png)
+<use Assets/References/Exemple/11.png>
+Package pdftex.def Info: Assets/References/Exemple/11.png  used on input line 1
+28.
+(pdftex.def)             Requested size: 455.25223pt x 188.53242pt.
+[54
+
+
+ <./Assets/References/Exemple/11.png (PNG copy)>]
+<Assets/References/Exemple/12.png, id=1030, 709.65125pt x 320.19624pt>
+File: Assets/References/Exemple/12.png Graphic file (type png)
+<use Assets/References/Exemple/12.png>
+Package pdftex.def Info: Assets/References/Exemple/12.png  used on input line 1
+40.
+(pdftex.def)             Requested size: 455.25809pt x 205.41347pt.
+[55
+
+
+ <./Assets/References/Exemple/12.png (PNG copy)>]
+<Assets/References/Exemple/13.png, id=1036, 792.9625pt x 338.26375pt>
+File: Assets/References/Exemple/13.png Graphic file (type png)
+<use Assets/References/Exemple/13.png>
+Package pdftex.def Info: Assets/References/Exemple/13.png  used on input line 1
+52.
+(pdftex.def)             Requested size: 455.24811pt x 194.20076pt.
+[56
+
+
+ <./Assets/References/Exemple/13.png (PNG copy)>]) (rapport.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `rapport.out' has not changed.
-(rerunfilecheck)             Checksum: C7BBF03054BA792C1D1C002FD48C6AEB;9927.
+(rerunfilecheck)             Checksum: 85134737D3873AC73EC96F3CE07F6810;7584.
  ) 
 Here is how much of TeX's memory you used:
- 23422 strings out of 467871
- 463323 string characters out of 5418376
- 1049042 words of memory out of 5000000
- 51903 multiletter control sequences out of 15000+600000
- 645126 words of font info for 75 fonts, out of 8000000 for 9000
+ 24018 strings out of 467871
+ 471615 string characters out of 5418376
+ 1049175 words of memory out of 5000000
+ 52411 multiletter control sequences out of 15000+600000
+ 651210 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 80i,17n,93p,1059b,1317s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecxc1000.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1440.pk><C:/Users/grany/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb>
-Output written on rapport.pdf (42 pages, 5480384 bytes).
+ 80i,17n,93p,1006b,1342s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt
+1000.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi37
+5\ecss0800.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi450\ecsx0800.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\ecti1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\tcrm1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/
+ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\grany\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\grany\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecxc1000.pk> <C:\Users\grany\AppData\Loca
+l\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\grany\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:\Users\grany\
+AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\
+grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\
+Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk
+> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1
+200.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600
+\ecbx1200.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/
+dpi600\ecrm1728.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/jknapp
+en/ec/dpi600\ecbx2488.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/ljfour/
+jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\grany\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\eccc1440.pk><C:/Users/grany/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/grany/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/grany/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/grany/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/
+grany/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:
+/Users/grany/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.
+pfb><C:/Users/grany/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/c
+m/cmsy10.pfb><C:/Users/grany/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
+msfonts/cm/cmsy8.pfb>
+Output written on rapport.pdf (59 pages, 27800407 bytes).
 PDF statistics:
- 1308 PDF objects out of 1440 (max. 8388607)
- 109 named destinations out of 1000 (max. 500000)
- 12423 words of extra memory for PDF output out of 14400 (max. 10000000)
+ 1761 PDF objects out of 2073 (max. 8388607)
+ 177 named destinations out of 1000 (max. 500000)
+ 18678 words of extra memory for PDF output out of 20736 (max. 10000000)
 

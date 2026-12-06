@@ -1,0 +1,464 @@
+\subsection{Compréhension des codes}
+\subsubsection{Par polling}
+
+% Mise en forme locale de l'analyse : le contenu des réponses reste inchangé.
+\titleformat{\paragraph}
+    {\normalsize\bfseries\color{reportblue}}
+    {}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{1.2em}{0.35em}
+\titleformat{\subparagraph}
+    {\small\bfseries\color{reportblue}}
+    {}{0pt}{}
+\titlespacing*{\subparagraph}{0pt}{0.9em}{0.25em}
+\setlength{\parskip}{0.45em}
+
+\newcommand{\datasheetfigure}[2]{%
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.98\textwidth,height=0.60\textheight,keepaspectratio]{Assets/References/datasheetScreen/#1}
+        \caption{#2.}
+        \par\vspace{2\baselineskip}% Espace pour une explication personnelle.
+    \end{figure}
+}
+
+\paragraph{Expliquer ce qu'on peut configurer via les registres
+\texttt{TCCR1A/B}.}
+
+TCCR1A et TCCR1B sont des registres de configuration de 8 bits
+du Timer 1. Ils permettent de configurer le fonctionnement
+de notre timer en paramétrant son mode de fonctionnement,
+son prescaler ainsi que d'autres options.
+
+\subparagraph{COM -- Compare Output Mode}
+
+Le registre TCCR1A contient notamment les bits suivants :
+COM1A1, COM1A0, COM1B1, COM1B0, COM1C1 et COM1C0.
+
+Ils permettent de configurer le comportement des broches
+OC1A, OC1B et OC1C, qui sont les sorties de comparaison
+du Timer 1.
+
+Par exemple, lorsque la valeur du compteur TCNT1 atteint
+la valeur du registre de comparaison OCR1A, il est possible
+de demander au timer de mettre la sortie OC1A à 1, à 0
+ou d'inverser son état.
+
+En mode Normal ou CTC, les configurations possibles sont :
+
+\begin{itemize}
+    \item 00 : Fonctionnement normal de la broche,
+    déconnectée du timer.
+    \item 01 : Inversion de l'état de la sortie lors
+    d'une comparaison réussie (Toggle).
+    \item 10 : Mise à 0 de la sortie lors d'une
+    comparaison réussie.
+    \item 11 : Mise à 1 de la sortie lors d'une
+    comparaison réussie.
+\end{itemize}
+
+
+On retrouve ces informations dans la datasheet,
+section 17.11, tableau 17-3, page 155.
+
+\subparagraph{WGM -- Waveform Generation Mode}
+
+Les registres TCCR1A et TCCR1B contiennent également
+les bits WGM10, WGM11, WGM12 et WGM13, qui permettent
+de configurer le mode de fonctionnement du Timer 1.
+
+Ces bits permettent notamment de choisir entre le mode
+Normal, le mode CTC et les différents modes PWM.
+
+Dans nos programmes, nous avons notamment utilisé :
+
+\begin{itemize}
+    \item 0000 : Mode Normal.
+    \item 0100 : Mode CTC avec OCR1A comme valeur maximale.
+\end{itemize}
+
+La liste complète des modes de fonctionnement est
+disponible dans la datasheet, section 17.9,
+tableau 17-2, page 145.
+
+\subparagraph{ICNC -- Input Capture Noise Canceler}
+
+Le registre TCCR1B contient le bit ICNC1, qui permet
+d'activer un filtrage du bruit sur l'entrée de capture
+ICP1.
+
+Ce filtrage nécessite quatre échantillons successifs
+identiques avant de valider un changement d'état.
+
+Ce bit n'a pas été utilisé dans nos programmes.
+
+\subparagraph{ICES -- Input Capture Edge Select}
+
+Le bit ICES1 permet de sélectionner le front de
+déclenchement de la capture :
+
+\begin{itemize}
+    \item 0 : Front descendant.
+    \item 1 : Front montant.
+\end{itemize}
+
+Lors de cette capture, la valeur du compteur TCNT1
+est copiée dans le registre ICR1.
+
+Ce bit n'a pas été utilisé dans nos programmes.
+
+Ces deux bits sont décrits dans la datasheet,
+section 17.11.5, page 156.
+
+\subparagraph{CS -- Clock Select}
+
+Pour finir, le registre TCCR1B contient les bits
+CS10, CS11 et CS12, qui permettent de sélectionner
+la source d'horloge et le prescaler du Timer 1.
+
+Notre Arduino Mega possède une fréquence d'horloge
+de 16 MHz. Le prescaler permet de diviser cette
+fréquence afin d'obtenir une fréquence plus basse
+pour le Timer 1.
+
+Ces bits permettent également d'arrêter le timer
+ou d'utiliser une horloge externe sur la broche T1.
+
+\begin{itemize}
+    \item 000 : Timer arrêté.
+    \item 001 : Division par 1 (sans prescaler).
+    \item 010 : Division par 8.
+    \item 011 : Division par 64.
+    \item 100 : Division par 256.
+    \item 101 : Division par 1024.
+    \item 110 : Horloge externe sur front descendant.
+    \item 111 : Horloge externe sur front montant.
+\end{itemize}
+
+On retrouve ces configurations dans la datasheet,
+section 17.11, tableau 17-6, page 157.
+
+
+
+\paragraph{Expliquer l'utilité d'un « prescaler ».}
+
+Un prescaler est un diviseur de fréquence interne à l'ATmega.
+Il permet de diviser la fréquence d'horloge du microcontrôleur,
+qui est de 16 MHz dans notre cas, par un facteur prédéfini
+(1, 8, 64, 256 ou 1024), afin d'obtenir une fréquence de
+comptage plus basse pour le Timer 1.
+
+Cela permet d'augmenter la durée d'un tick du timer et donc
+de générer des délais plus longs sans avoir à utiliser des
+compteurs plus grands ou des boucles de code plus complexes.
+
+La fréquence du timer est donnée par :
+
+\[
+    f_{timer} = \frac{f_{CPU}}{N}
+\]
+
+où $N$ représente la valeur du prescaler.
+
+Par exemple, avec un prescaler de 1024 :
+\[
+    f_{timer} = \frac{16\,000\,000}{1024}
+    = 15\,625 \text{ Hz}
+\]
+
+La durée d'un tick est donc :
+
+\[
+    T_{tick} = \frac{1}{15\,625}
+    = 64 \text{ \textmu s}
+\]
+
+
+
+\paragraph{Expliquer le calcul permettant de trouver la période
+de débordement du timer et donc la valeur à placer dans
+\texttt{TCNT1} en mode normal et \texttt{OCR1} en mode CTC.}
+
+Dans les deux modes, la fréquence de comptage du timer
+est déterminée par la fréquence d'horloge du microcontrôleur
+et la valeur du prescaler.
+
+\[
+f_{timer} = \frac{f_{clock}}{prescaler}
+\]
+
+Dans notre cas, avec un prescaler de 1024 :
+
+\[
+f_{timer} = \frac{16\,000\,000}{1024}
+= 15\,625 \text{ Hz}
+\]
+
+Pour obtenir une période de clignotement d'une seconde,
+nous devons inverser l'état de la LED toutes les 0,5 seconde.
+
+\subparagraph{Mode Normal}
+
+En mode Normal, le compteur compte jusqu'à sa valeur
+maximale (65535 pour un compteur de 16 bits) avant
+de déborder et de revenir à zéro.
+
+La période de débordement dépend donc de la valeur
+initiale du registre TCNT1.
+
+\[
+T_{overflow} = \frac{2^{16} - TCNT1}{f_{timer}}
+\]
+
+En isolant TCNT1, nous obtenons :
+
+\[
+TCNT1 = 2^{16} - (T_{overflow} \times f_{timer})
+\]
+
+Le nombre de ticks nécessaires est :
+
+\[
+N_{ticks} = 0,5 \times 15\,625 = 7812,5
+\]
+
+En tronquant cette valeur à 7812 ticks, comme dans
+notre programme, nous obtenons :
+
+\[
+TCNT1 = 65536 - 7812 = 57724
+\]
+
+Cette valeur doit être rechargée dans TCNT1 après
+chaque débordement.
+
+\subparagraph{Mode CTC}
+
+En mode CTC, la période est déterminée par le registre
+de comparaison OCR1A.
+
+\[
+T_{CTC} = \frac{OCR1A + 1}{f_{timer}}
+\]
+
+En isolant OCR1A, nous obtenons :
+
+\[
+OCR1A = (T_{CTC} \times f_{timer}) - 1
+\]
+
+En utilisant également 7812 ticks :
+
+\[
+OCR1A = 7812 - 1 = 7811
+\]
+
+Le -1 est nécessaire car le compteur commence à zéro.
+
+Dans l'ensemble, le fonctionnement du timer est similaire.
+Cependant, en mode CTC, le compteur revient automatiquement
+à zéro après avoir atteint la valeur de comparaison définie
+par OCR1A, tandis qu'en mode Normal, il continue de compter
+jusqu'à sa valeur maximale avant de déborder.
+
+
+
+
+
+\paragraph{Que se passe-t-il si on oublie de réinitialiser le flag \texttt{TOV1} ?}
+
+Le flag TOV1 (Timer Overflow Flag) est situé dans le registre
+TIFR1 et permet d'indiquer qu'un débordement du compteur
+s'est produit.
+
+Si on oublie de le réinitialiser en polling, le flag reste
+à 1, même si aucun nouveau débordement ne s'est produit.
+
+Dans notre programme, cela provoque une inversion de l'état
+de la LED et un rechargement de TCNT1 à chaque passage dans
+la boucle, empêchant ainsi le clignotement souhaité.
+
+Pour réinitialiser ce flag, il faut écrire un 1 dans
+le bit TOV1 du registre TIFR1.
+
+
+
+
+\paragraph{Expliquer les différences au niveau du code entre le mode normal et le mode CTC.}
+
+Les modes Normal et CTC sont deux modes de fonctionnement
+du Timer 1, configurés à l'aide des bits Waveform Generation Mode (WGM).
+
+\textbf{Mode Normal (WGM = 0000) :}
+
+Le timer compte à partir de sa valeur initiale définie
+dans le registre TCNT1 jusqu'à sa valeur maximale (65535).
+Il déborde ensuite, revient à zéro et met le flag TOV1 à 1.
+
+Dans notre programme, il faut alors réinitialiser le flag
+TOV1 et recharger le registre TCNT1 afin de conserver
+la période souhaitée.
+
+\textbf{Mode CTC (WGM = 0100) :}
+
+Le timer compte jusqu'à la valeur définie dans le registre
+OCR1A. Le flag OCF1A est alors mis à 1 et le compteur
+revient automatiquement à zéro au tick suivant.
+
+Il suffit donc de réinitialiser le flag OCF1A en polling,
+sans devoir recharger le registre TCNT1, ce qui simplifie
+le code.
+
+Dans l'ensemble, le principe reste le même. En mode Normal,
+nous définissons la valeur initiale du compteur, tandis
+qu'en mode CTC, nous définissons sa valeur maximale.
+
+\paragraph{Pourquoi utiliser le mode CTC plutôt que le mode normal ?}
+
+Conceptuellement, les deux modes permettent d'obtenir le même
+résultat dans notre exercice, mais de manière différente.
+
+Le mode CTC est plus simple et plus clair à utiliser, car il
+n'est pas nécessaire de recharger le compteur manuellement
+après chaque événement.
+
+De plus, la remise à zéro automatique du compteur permet
+d'obtenir une période plus précise, car elle ne dépend pas
+du temps d'exécution du programme.
+
+Il est donc plus facile de maintenir un code propre,
+compréhensible et précis.
+
+\paragraph{Que se passe-t-il si le polling est trop lent et rate le flag (\texttt{OCF1A} et \texttt{TOV1}) ?}
+
+Si le polling est trop lent, le flag restera à 1 et le
+programme le détectera lors de la prochaine itération
+de la boucle.
+
+Cependant, si plusieurs débordements ou comparaisons
+se produisent avant sa réinitialisation, le programme
+ne détectera qu'un seul événement.
+
+Cela peut donc entraîner une perte d'événements et
+perturber la période de clignotement de la LED.
+
+
+
+\subsubsection{Par interruption}
+
+\paragraph{Quel est le rôle des vecteurs d'interruption \texttt{TIMER1\_OVF\_vect} et \texttt{TIMER1\_COMPA\_vect} ?}
+
+Les vecteurs d'interruption correspondent à des adresses
+mémoire permettant au microcontrôleur de savoir quelle
+routine d'interruption (ISR) exécuter selon l'événement
+qui s'est produit.
+
+Le vecteur TIMER1\_OVF\_vect est utilisé lorsque le compteur
+du Timer 1 déborde, c'est-à-dire lorsqu'il passe de sa
+valeur maximale à zéro.
+
+Le vecteur TIMER1\_COMPA\_vect est utilisé lorsque la valeur
+du compteur TCNT1 atteint la valeur de comparaison OCR1A.
+
+Dans notre cas, ces routines permettent d'inverser l'état de la LED.
+
+
+\paragraph{Pourquoi faut-il recharger \texttt{TCNT1} dans l'interruption ?}
+
+En mode Normal, après un débordement, le compteur revient
+automatiquement à zéro.
+
+Si on ne recharge pas TCNT1 avec sa valeur initiale
+(57724), le compteur devra effectuer 65536 ticks au lieu
+de 7812 avant le prochain débordement.
+
+Le clignotement sera donc plus lent que prévu.
+Il est nécessaire de recharger TCNT1 à chaque interruption
+pour conserver la période souhaitée.
+
+En mode CTC, ce rechargement n'est pas nécessaire.
+
+
+\paragraph{Que se passe-t-il si on oublie d'activer \texttt{TIMSK1 |= (1 <{}< TOIE1)} ?}
+
+Si on oublie d'activer le bit TOIE1 dans le registre TIMSK1,
+le timer continuera de compter normalement et le flag TOV1
+sera mis à 1 lors d'un débordement.
+
+Cependant, la routine d'interruption TIMER1\_OVF\_vect
+ne sera pas exécutée et la LED ne clignotera pas.
+
+L'activation de ce bit permet au microcontrôleur de réagir
+aux débordements sans avoir à vérifier constamment l'état
+du flag dans la boucle principale.
+
+
+
+
+
+
+
+
+\subsection{Liens vers le datasheet}
+% Always indicate where the information can be found in the datasheet.
+\paragraph{Dans quelle section du datasheet trouve-t-on la description des registres \texttt{TCCR1A}, \texttt{TCCR1B}, \texttt{TCNT1}, \texttt{OCR1A}, \texttt{TIFR1} ?}
+pour le TCCR1A, on trouve la description dans la datasheet, section 17.11.1, page 154.
+On y apprend nottament qu'on a pas uniquement le registre TCCR1A mais plusieurs autres qui permettent de configurer le timer 1.
+
+\datasheetfigure{TCCR1A.png}{Registre TCCR1A dans la datasheet}
+
+pour le TCCR1B on retrouve ca section 17.11.5 page 156 
+On y apprend également qu'on a pas uniquement le registre TCCR1B mais plusieurs autres qui permettent de configurer le timer 1.
+
+\datasheetfigure{TCCR1B.png}{Registre TCCR1B dans la datasheet}
+
+Pour le TCNT1H  on retrouve ceci section 17.11.13 page 158
+On y apprend que le registre TCNT1 est un registre de 16 bits, divisé en deux registres de 8 bits : TCNT1H (high byte) et TCNT1L (low byte).
+On a également 4 compteurs de 16 bits dans l'ATmega2560 : les timers 1, 3, 4 et 5, chacun ayant son propre registre TCNTx.
+
+\datasheetfigure{TCNT1H.png}{Registre TCNT1H dans la datasheet}
+
+Pour le OCR1A on retrouve ceci section 17.11.17 page 159
+On y apprend que le registre OCR1A est un registre de comparaison de 16 bits, divisé en deux registres de 8 bits : OCR1AH (high byte) et OCR1AL (low byte).
+\datasheetfigure{OCR1A.png}{Registre OCR1A dans la datasheet}
+
+Pour le TIFR1 on retrouve ceci section 17.11.37 page 162
+On y apprend qu'on a 5 flag pour chaque timer de 16 bits, chacun ayant son propre registre TIFRx. Le registre TIFR1 contient les flags pour le Timer 1, notamment le flag TOV1 (Timer Overflow Flag) et le flag OCF1A (Output Compare Flag A).
+
+\datasheetfigure{TIFR1.png}{Registre TIFR1 dans la datasheet}
+
+
+
+\paragraph{Quelle est la table des vecteurs d'interruption pour le Timer 1 ? Quelle routine serait appelée si on utilisait une interruption ?}
+On retrouve ces informations dans la datasheet, section 14.1, tableau 14-1, page 101.
+Pour le Timer 1, on a les vecteurs suivants :
+
+\begin{itemize}
+    \item \texttt{\$0020 -- TIMER1 CAPT} : capture d'entrée.
+    \item \texttt{\$0022 -- TIMER1 COMPA} : comparaison avec OCR1A.
+    \item \texttt{\$0024 -- TIMER1 COMPB} : comparaison avec OCR1B.
+    \item \texttt{\$0026 -- TIMER1 COMPC} : comparaison avec OCR1C.
+    \item \texttt{\$0028 -- TIMER1 OVF} : débordement du compteur.
+\end{itemize}
+
+Dans nos programmes, le débordement appelle la routine
+\texttt{ISR(TIMER1\_OVF\_vect)} en mode Normal.
+En mode CTC, la comparaison avec OCR1A appelle
+\texttt{ISR(TIMER1\_COMPA\_vect)}.
+
+
+\datasheetfigure{VecteurTimer1.png}{Vecteurs d'interruption du Timer 1}
+
+
+
+\paragraph{Quels sont les bits à configurer pour activer le mode CTC dans \texttt{TCCR1B} ?}
+On peut retrouver cette information dans la datasheet, tableau 17-2 page 145.
+On y voit les différents modes de fonctionnement du Timer 1, ainsi que les bits WGM13, WGM12, WGM11 et WGM10 à configurer dans les registres TCCR1A et TCCR1B pour activer le mode CTC.
+Pour activer le mode CTC avec OCR1A comme valeur maximale, on met WGM12 à 1 et WGM13, WGM11 et WGM10 à 0, soit WGM13:0 = 0100.
+Dans TCCR1B, on règle donc WGM13 à 0 et WGM12 à 1.
+Les deux autres bits, WGM11 et WGM10, se trouvent dans TCCR1A.
+
+On y voit également les explications de chaque mode.
+
+
+
+\datasheetfigure{CTC WGM.png}{Modes WGM pour le fonctionnement CTC}
