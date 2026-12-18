@@ -1,0 +1,31 @@
+\subsection{Montage}
+
+Les deux extrémités du potentiomètre sont reliées au \qty{5}{\volt} et à
+la masse. Le curseur fournit la tension à mesurer sur une entrée analogique.
+
+\subsection{Code}
+
+La mesure est effectuée toutes les secondes à l'aide de \verb|millis()|.
+La fonction \verb|analogReference()| permet de choisir la référence et
+\verb|analogRead()| donne le résultat de la conversion sur 10 bits.
+La valeur est envoyée à la console série via l'UART.
+
+\acompleter{programme ADC utilisant les fonctions Arduino}
+
+\subsection{Vérification sur la console série}
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{ccc}
+        \toprule
+        Tension estimée & Code ADC attendu & Code ADC relevé \\
+        \midrule
+        \qty{0}{\volt}   & -- & -- \\
+        \qty{1}{\volt}   & -- & -- \\
+        \qty{2.5}{\volt} & -- & -- \\
+        \qty{4}{\volt}   & -- & -- \\
+        \qty{5}{\volt}   & -- & -- \\
+        \bottomrule
+    \end{tabular}
+    \caption{Comparaison des codes ADC attendus et relevés.}
+\end{table}

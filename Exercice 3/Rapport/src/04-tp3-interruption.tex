@@ -1,0 +1,17 @@
+\subsection{Montage}
+
+Le potentiomètre reste raccordé à l'entrée A2. La LED indique si la
+tension mesurée atteint le seuil de \qty{3.5}{\volt}.
+
+\subsection{Code}
+
+Une conversion est lancée toutes les secondes à l'aide de \verb|millis()|.
+La routine d'interruption de l'ADC récupère le résultat en fin de
+conversion. Le programme principal exploite ce résultat pour mettre à
+jour la LED et l'affichage sur la console série.
+
+\acompleter{configuration de l'interruption ADC et programme associé}
+
+\subsection{Vérification sur la console série}
+
+\acompleter{relevés autour du seuil et comparaison avec le mode polling}

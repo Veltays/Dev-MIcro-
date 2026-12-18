@@ -1,0 +1,12 @@
+{
+    "files.exclude": {
+        ".vscode": true,
+        "Rapport/GRAN_Yassine_Rapport2.aux": true,
+        "Rapport/GRAN_Yassine_Rapport2.log": true,
+        "Rapport/GRAN_Yassine_Rapport2.out": true,
+        "Rapport/GRAN_Yassine_Rapport2.toc": true,
+        "Rapport/rapport.synctex.gz": true,
+        "Rapport/tmp": true,
+        "Rapport/scripts": true
+    }
+}

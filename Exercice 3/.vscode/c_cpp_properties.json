@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "Arduino Mega 2560",
+            "compilerPath": "${env:USERPROFILE}/.platformio/packages/toolchain-atmelavr/bin/avr-g++.exe",
+            "compilerArgs": ["-mmcu=atmega2560"],
+            "includePath": [
+                "${env:USERPROFILE}/.platformio/packages/framework-arduino-avr/cores/arduino",
+                "${env:USERPROFILE}/.platformio/packages/framework-arduino-avr/variants/mega",
+                "${env:USERPROFILE}/.platformio/packages/framework-arduino-avr/libraries/**",
+                "${workspaceFolder}/**"
+            ],
+            "defines": [
+                "F_CPU=16000000L",
+                "ARDUINO=10808",
+                "ARDUINO_AVR_MEGA2560",
+                "ARDUINO_ARCH_AVR"
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++11"
+        }
+    ],
+    "version": 4
+}

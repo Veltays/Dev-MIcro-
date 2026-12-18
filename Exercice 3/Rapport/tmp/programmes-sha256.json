@@ -1,0 +1,22 @@
+[
+  [
+    "Exercice 1.1/1.1.1 - Mode normal polling",
+    "e8d9d6ad01739bbd9235f52c6f244eb30beec368a99533d9ae219879326d57c1"
+  ],
+  [
+    "Exercice 1.1/1.1.2 - Mode CTC polling",
+    "3ef274ecdc12b741ab1561d0790b4c9347d5d20ca5924a3ec9682b211e939643"
+  ],
+  [
+    "Exercice 1.1/1.1.3 - Mode normal interruption",
+    "0078a278442ed76508d3bcec6833dedc7deac6e3fd23dafa1edb7f90dcdddcc8"
+  ],
+  [
+    "Exercice 1.1/1.1.4 - Mode CTC interruption",
+    "edff7921bcaad4eb7bc5c3b0162515317b9048c98f3b4255987b52f27b8332ff"
+  ],
+  [
+    "Exercice 1.2 - Horloge 100 kHz",
+    "eb938e054c5664f427f99ae155a622e5a7000254d41e33c38f4f5b9c229380d2"
+  ]
+]

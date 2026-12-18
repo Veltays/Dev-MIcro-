@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper]{article}
+
+\input{preambule}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+    \thispagestyle{empty}
+
+    \begin{center}
+        \vspace*{0.5cm}
+        \includegraphics[trim=128bp 410bp 128bp 391bp,clip,width=5cm]{Assets/Commun/commun-logo-hepl-haute-resolution.png}\par
+        \vspace{0.8cm}
+
+        {\Large\scshape Haute École de la Province de Liège\par}
+        \vspace{0.3cm}
+        {\large Sciences de l'ingénieur industriel\\Orientation Électronique -- Systèmes embarqués \par}
+
+        \vfill
+
+        {\color{blue}\rule{\textwidth}{1.5pt}\par}
+        \vspace{0.8cm}
+        {\Huge\bfseries Exercice 3\par}
+        \vspace{0.5cm}
+        {\LARGE Conversion analogique-numérique (ADC)\par}
+        \vspace{0.8cm}
+        {\color{blue}\rule{\textwidth}{1.5pt}\par}
+
+        \vfill
+
+        {\large
+        \begin{tabular}{rl}
+            \textbf{Cours :} &  Introduction à la programmation µC\\
+            \textbf{Sujet :} &  Mesure d'une tension avec l'ADC\\
+        \end{tabular}
+        \par}
+
+        \vfill
+
+        {\large
+        \textbf{Réalisé par}\par
+        \vspace{0.25cm}
+        Yassine Gran
+        \par}
+
+        \vspace{1.2cm}
+        {\large Année académique 2026--2027\par}
+    \end{center}
+\end{titlepage}
+
+\pagestyle{rapport}
+\setlength{\parskip}{0.35em}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\hypersetup{pageanchor=true}
+\pagenumbering{arabic}
+
+
+
+\section*{Introduction}
+\phantomsection
+\addcontentsline{toc}{section}{Introduction}
+\markright{Introduction}
+\input{src/01-introduction}
+
+\renewcommand{\thesection}{1.\arabic{section}}
+\setcounter{section}{0}
+
+\clearpage
+\section{Utilisation de l'ADC avec les fonctions Arduino}
+\input{src/02-tp1-arduino}
+
+\clearpage
+\section{Utilisation de l'ADC par polling}
+\input{src/03-tp2-polling}
+
+\clearpage
+\section{Utilisation de l'ADC par interruption}
+\input{src/04-tp3-interruption}
+
+\clearpage
+\section*{Questions d'analyse}
+\phantomsection
+\addcontentsline{toc}{section}{Questions d'analyse}
+\markright{Questions d'analyse}
+\begingroup
+\renewcommand{\thesubsection}{\arabic{subsection}}
+\renewcommand{\theHsubsection}{analyse.\arabic{subsection}}
+\renewcommand{\theHsubsubsection}{analyse.\arabic{subsection}.\arabic{subsubsection}}
+\setcounter{subsection}{0}
+\input{src/05-analyse}
+\endgroup
+
+\clearpage
+\section*{Conclusion}
+\phantomsection
+\addcontentsline{toc}{section}{Conclusion}
+\markright{Conclusion}
+\input{src/06-conclusion}
+
+\clearpage
+\section*{Annexes}
+\phantomsection
+\addcontentsline{toc}{part}{Annexes}
+\markright{Annexes}
+\vfill
+\clearpage
+\appendix
+\renewcommand{\thesection}{\Alph{section}}
+\section{Brochage et codes sources}
+\input{src/07-annexes}
+
+\clearpage
+\input{src/08-consignes}
+
+\end{document}

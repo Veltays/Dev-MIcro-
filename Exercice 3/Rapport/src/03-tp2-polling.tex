@@ -1,0 +1,26 @@
+\subsection{Montage}
+
+Le curseur du potentiomètre est raccordé à l'entrée A2. La LED reste
+éteinte sous \qty{3.5}{\volt} et s'allume à partir de ce seuil.
+
+\subsection{Code}
+
+L'ADC est configuré à l'aide de ses registres. Une conversion est lancée
+toutes les secondes avec \verb|millis()|. Le programme surveille la fin
+de conversion par polling avant de lire le résultat et de mettre à jour
+la LED.
+
+\acompleter{configuration des registres et programme en mode polling}
+
+\subsection{Vérification sur la console série}
+
+La console doit afficher le code ADC, la tension calculée et l'état de
+la LED. L'énoncé donne l'exemple suivant.
+
+\begin{verbatim}
+ADC = 625
+Vin = 3.05 V
+LED = OFF
+\end{verbatim}
+
+\acompleter{relevés sous le seuil et au-dessus du seuil}
