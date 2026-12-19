@@ -12,29 +12,48 @@
 \@writefile{toc}{\contentsline {section}{Introduction}{1}{section*.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {1.1}Utilisation de l'ADC avec les fonctions Arduino}{2}{section.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {1.1.1}Montage}{2}{subsection.1.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.1.2}Code}{2}{subsection.1.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.1.3}Vérification sur la console série}{2}{subsection.1.3}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Comparaison des codes ADC attendus et relevés.}}{2}{table.caption.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {1.2}Utilisation de l'ADC par polling}{3}{section.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.1}Montage}{3}{subsection.2.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.2}Code}{3}{subsection.2.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.3}Vérification sur la console série}{3}{subsection.2.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {1.3}Utilisation de l'ADC par interruption}{4}{section.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.1}Montage}{4}{subsection.3.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.2}Code}{4}{subsection.3.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.3}Vérification sur la console série}{4}{subsection.3.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{Questions d'analyse}{5}{section*.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {1}Compréhension des codes}{5}{subsection.analyse.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.1}Fonctions Arduino}{5}{subsubsection.analyse.1.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2}Par polling}{5}{subsubsection.analyse.1.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3}Par interruption}{5}{subsubsection.analyse.1.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2}Liens vers le datasheet}{5}{subsection.analyse.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{Conclusion}{6}{section*.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {part}{Annexes}{7}{section*.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {A}Brochage et codes sources}{8}{appendix.A}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Brochage de l'Arduino Mega 2560 et repérage des entrées analogiques.}}{8}{figure.caption.6}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {B}Consignes du laboratoire ADC}{9}{appendix.B}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces TP1. Mesure d'une tension avec les fonctions Arduino.}}{9}{figure.caption.7}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces TP1. Fonctions \texttt  {analogReference()} et \texttt  {analogRead()}.}}{10}{figure.caption.8}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces TP2 et TP3. Acquisition par polling et par interruption.}}{11}{figure.caption.9}\protected@file@percent }
-\gdef \@abspage@last{13}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Montage du potentiomètre sur l'entrée A0.}}{2}{figure.caption.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.1.2}Code}{3}{subsection.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.1.3}Vérification sur la console série}{3}{subsection.1.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Comparaison entre la tension estimée et la mesure réelle.}}{3}{figure.caption.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.2}Utilisation de l'ADC par polling}{4}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.1}Reflexion au préalable}{4}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.1.1}Quelle tension de référence vais-je utiliser et pourquoi ?}{4}{subsubsection.2.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.1.2}Quelle valeur pour le prescaler et pourquoi ?}{4}{subsubsection.2.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.1.3}Déterminer la valeur ADC pour une tension de 3,5 V ?}{4}{subsubsection.2.1.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.1.4}Calculer l’erreur maximale réelle de quantification sur ce seuil ?}{5}{subsubsection.2.1.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.2}Code}{5}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.2.1}Configuration de la LED}{5}{subsubsection.2.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.2.2}Activation de l'ADC}{5}{subsubsection.2.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.2.3}Choix du prescaler}{6}{subsubsection.2.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.2.4}Sélection de l'entrée et de la référence}{6}{subsubsection.2.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.2.5}Initialisation}{7}{subsubsection.2.2.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2.2.6}Conversion par polling}{7}{subsubsection.2.2.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.3}Utilisation de l'ADC par interruption}{9}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.1}Montage}{9}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.2}Code}{9}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.1}Routine d'interruption ADC}{9}{subsubsection.3.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.2}Configuration de la LED}{9}{subsubsection.3.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.3}Activation de l'ADC}{10}{subsubsection.3.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.4}Choix du prescaler}{10}{subsubsection.3.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.5}Sélection du canal ADC}{11}{subsubsection.3.2.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.6}Sélection de la tension de référence}{11}{subsubsection.3.2.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.7}Activation des interruptions}{12}{subsubsection.3.2.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.8}Initialisation}{12}{subsubsection.3.2.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3.2.9}Boucle principale}{13}{subsubsection.3.2.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.3}Vérification sur la console série}{14}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{Questions d'analyse}{15}{section*.20}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1}Compréhension des codes}{15}{subsection.analyse.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.1}Fonctions Arduino}{15}{subsubsection.analyse.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.2}Par polling}{15}{subsubsection.analyse.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {1.3}Par interruption}{15}{subsubsection.analyse.1.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2}Liens vers le datasheet}{15}{subsection.analyse.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{Conclusion}{16}{section*.21}\protected@file@percent }
+\@writefile{toc}{\contentsline {part}{Annexes}{17}{section*.22}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {A}Brochage et codes sources}{18}{appendix.A}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Brochage de l'Arduino Mega 2560 et repérage des entrées analogiques.}}{18}{figure.caption.23}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {B}Consignes du laboratoire ADC}{25}{appendix.B}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces TP1. Mesure d'une tension avec les fonctions Arduino.}}{25}{figure.caption.40}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces TP1. Fonctions \texttt  {analogReference()} et \texttt  {analogRead()}.}}{26}{figure.caption.41}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces TP2 et TP3. Acquisition par polling et par interruption.}}{27}{figure.caption.42}\protected@file@percent }
+\gdef \@abspage@last{30}

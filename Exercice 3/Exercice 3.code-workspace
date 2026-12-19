@@ -1,0 +1,16 @@
+{
+    "folders": [
+        {
+            "path": "Exercice 1 - ADC avec Arduino"
+        },
+        {
+            "path": "Exercice 2 - ADC avec Registre Pooling"
+        },
+        {
+            "path": "Rapport"
+        }
+    ],
+    "settings": {
+        "platformio-ide.activateProjectOnTextEditorChange": true
+    }
+}

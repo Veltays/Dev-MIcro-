@@ -40,6 +40,14 @@
     belowskip=0.7em
 }
 
+% Les extraits sont aussi exportés en PNG avec Ray.so (scripts/ray-code.mjs).
+\newcommand{\codeimage}[2]{%
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.92\textwidth,height=#2\textheight,keepaspectratio]{#1}
+    \end{figure}%
+}
+
 \titleformat{\section}
     {\Large\bfseries\color{reportblue}}
     {\thesection}{0.8em}{}

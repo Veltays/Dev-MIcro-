@@ -1,26 +1,207 @@
-\subsection{Montage}
+\subsection{Reflexion au préalable}
 
-Le curseur du potentiomètre est raccordé à l'entrée A2. La LED reste
-éteinte sous \qty{3.5}{\volt} et s'allume à partir de ce seuil.
+
+\subsubsection{Quelle tension de référence vais-je utiliser et pourquoi ?}
+
+On va ici, utiliser comme tension de référence, la tension de référence AVCC,
+Pourquoi ? 
+
+Car nous devons détecter un seuil de tension qui doit, au dessus de 3.5V allumer l'alarme et en dessous l'éteindre.
+Par élimination, on peut donc éliminer la tension de référence interne de 1.1V, car elle est trop basse pour notre application.
+On peut également éliminer la tension de référence externe, car nous n'avons pas de source de tension externe à disposition.
+Et on peut éliminer la tension de référence interne de 2.56V, car elle est également trop basse pour notre application.
+
+Il ne nous reste donc que notre AVCC, qui est de 5V, et qui est donc la tension de référence que nous allons utiliser.
+
+
+\subsubsection{Quelle valeur pour le prescaler et pourquoi ?}
+
+Pour le prescaler, nous allons respecter les conditions de la datasheet, 
+elle demande explicitement pour l'ATMEGA une fréquence d'horloge de l'ADC entre 50kHz et 200kHz.
+
+La fréquence de base d'horloge de l'ATMEGA est de 16MHz, donc pour obtenir une fréquence d'horloge de l'ADC entre 50kHz et 200kHz, 
+nous allons utiliser un prescaler de 128, ce qui nous donnera une fréquence d'horloge de l'ADC de 125kHz, ce qui est dans la plage demandée par la datasheet.
+
+
+Mais pourquoi l'ADC a besoin d'une fréquence d'horloge entre 50kHz et 200kHz ?
+car l'ADC est un convertisseur analogique-numérique, pour pouvoir trouver sa valeur numérique, il va prendre VREF et généré une tension a la moitié de VREF
+il va ensuite comparer cette tension avec la tension d'entrée, si la tension d'entrée est plus grande que la tension de référence, 
+il va généré une tension de référence à la moitié de la tension de référence, et ainsi de suite jusqu'à ce qu'il trouve la valeur numérique correspondant à la tension d'entrée.
+
+en bref c'est une recherche dichotomique, elle prend en moyenne 13 cycles d'horloge pour trouver la valeur numérique correspondant à la tension d'entrée, pour chacun des test, il faut généré une tension 
+de stable pour pouvoir la comparer, ainsi, un ASR prend du temps, il faut donc pouvoir arranger ce probleme en mettant une fréquence d'hologe plus basse
+
+
+
+\subsubsection{Déterminer la valeur ADC pour une tension de 3,5 V ?}
+
+Pour se faire on peut reprendre notre formule de conversion de la tension en valeur numérique, qui est la suivante :
+
+\[
+    N = \frac{V_\mathrm{in}}{V_\mathrm{ref}}\times 2^n
+\]
+
+Ou VIN = la tension d'entré soit, 3.5V
+Ou VREF = la tension de référence soit, 5V
+ou n = le nombre de bits de l'ADC soit, 10 bits
+
+
+on applique donc
+\[
+    N = \frac{3.5}{5.0}\times 2^{10} \simeq 716
+\]
+
+Ceci nous donne une valeur de 716, donc si la valeur de l'ADC est supérieur ou égale à 716, on allume l'alarme, sinon on l'éteint.
+
+
+
+\subsubsection{Calculer l’erreur maximale réelle de quantification sur ce seuil ?}
+
+Pour se faire il faut d'abord trouver le pas de quantification, qui est la différence entre deux valeurs numériques consécutives de l'ADC, qui est la suivante :
+
+\[
+    Q = \frac{V_\mathrm{ref}}{2^n}
+\]
+
+pour notre cas, on a VREF = 5V et n = 10 bits, donc on applique :
+\[
+    Q = \frac{5}{2^{10}}
+\]
+
+ce qui nous donne un pas de quantification de 0.0048828125V, soit 4.88mV
+
+
+On peut ensuite calculer l'erreur maximale réelle de quantification sur ce seuil, qui est la moitié du pas de quantification, soit :
+
+\[
+    E = \frac{Q}{2}
+      = \frac{0.0048828125}{2}
+      = 0.00244140625~\si{\volt},
+\]
+soit \qty{2.44}{\milli\volt}.
+
+On a donc une erreur de quantification de 2.44mV sur notre seuil de 3.5V, ce qui est très faible et donc acceptable pour notre application.
 
 \subsection{Code}
 
-L'ADC est configuré à l'aide de ses registres. Une conversion est lancée
-toutes les secondes avec \verb|millis()|. Le programme surveille la fin
-de conversion par polling avant de lire le résultat et de mettre à jour
-la LED.
+\subsubsection{Configuration de la LED}
 
-\acompleter{configuration des registres et programme en mode polling}
+\begin{lstlisting}
+void set_pin_led()
+{
+    SetBit(DDRB, PB7);  // Configure PB7 as an output for the LED
+    ClrBit(PORTB, PB7); // Set PB7 to 0 to turn off the LED
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp2-set-pin-led.png}{0.20}
 
-\subsection{Vérification sur la console série}
+La fonction configure la broche PB7 en sortie grâce au registre \verb|DDRB|,
+et force ensuite sa sortie à zéro pour éteindre la LED au démarrage.
 
-La console doit afficher le code ADC, la tension calculée et l'état de
-la LED. L'énoncé donne l'exemple suivant.
+\subsubsection{Activation de l'ADC}
 
-\begin{verbatim}
-ADC = 625
-Vin = 3.05 V
-LED = OFF
-\end{verbatim}
+\begin{lstlisting}
+void enableADC()
+{
+    SetBit(ADCSRA, ADEN); // Enable the ADC
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp2-enable-adc.png}{0.18}
 
-\acompleter{relevés sous le seuil et au-dessus du seuil}
+Le bit \verb|ADEN| du registre \verb|ADCSRA| active le convertisseur
+analogique-numérique.
+
+\subsubsection{Choix du prescaler}
+
+\begin{lstlisting}
+void set_prescaler()
+{
+    SetBit(ADCSRA, ADPS2);
+    SetBit(ADCSRA, ADPS1);
+    SetBit(ADCSRA, ADPS0);
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp2-set-prescaler.png}{0.18}
+
+Les trois bits \verb|ADPS| à 1 sélectionnent une division par 128. Avec une
+horloge CPU de \qty{16}{\mega\hertz}, l'horloge de l'ADC vaut donc
+\qty{125}{\kilo\hertz}.
+
+\subsubsection{Sélection de l'entrée et de la référence}
+
+\begin{lstlisting}
+void select_ADC_channel()
+{
+    ClrBit(ADCSRB, MUX5);
+    ClrBit(ADMUX, MUX4);
+    ClrBit(ADMUX, MUX3);
+    ClrBit(ADMUX, MUX2);
+    SetBit(ADMUX, MUX1);
+    ClrBit(ADMUX, MUX0);
+}
+
+void set_reference_tension()
+{
+    ClrBit(ADMUX, REFS1);
+    SetBit(ADMUX, REFS0);
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp2-select-channel.png}{0.28}
+
+La combinaison des bits \verb|MUX| sélectionne l'entrée ADC2, reliée à A2.
+Les bits \verb|REFS1:0| sélectionnent AVcc comme référence, soit environ
+\qty{5}{\volt}.
+
+\subsubsection{Initialisation}
+
+\begin{lstlisting}
+void setup()
+{
+    Serial.begin(9600);
+    set_pin_led();
+    enableADC();
+    set_prescaler();
+    select_ADC_channel();
+    set_reference_tension();
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp2-setup.png}{0.23}
+
+\verb|setup()| initialise la communication série et appelle les fonctions de
+configuration une seule fois après le démarrage de la carte.
+
+\subsubsection{Conversion par polling}
+
+\begin{lstlisting}
+void loop()
+{
+    static unsigned long lastMillis = 0;
+    if (millis() - lastMillis >= DELAY_SECOND)
+    {
+        lastMillis = millis();
+        SetBit(ADCSRA, ADIF);
+        SetBit(ADCSRA, ADSC);
+        while (TestBit(ADCSRA, ADIF) == 0);
+        uint16_t value_ADC = ADC;
+
+        if (value_ADC >= THRESHOLD_ALARM)
+            SetBit(PORTB, PB7);
+        else
+            ClrBit(PORTB, PB7);
+
+        Serial.print("ADC = ");
+        Serial.println(value_ADC);
+        Serial.print("Vin = ");
+        Serial.println(value_ADC * VREF / 1024.0);
+        Serial.print("LED = ");
+        Serial.println(TestBit(PORTB, PB7) ? "ON" : "OFF");
+    }
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp2-loop.png}{0.50}
+
+La conversion est lancée toutes les secondes. Le programme attend
+activement le drapeau \verb|ADIF| : c'est le polling. Le résultat est ensuite
+comparé à 716, valeur correspondant à \qty{3.5}{\volt}, puis la LED et la
+console série sont mises à jour.
+

@@ -5,13 +5,169 @@ tension mesurée atteint le seuil de \qty{3.5}{\volt}.
 
 \subsection{Code}
 
-Une conversion est lancée toutes les secondes à l'aide de \verb|millis()|.
-La routine d'interruption de l'ADC récupère le résultat en fin de
-conversion. Le programme principal exploite ce résultat pour mettre à
-jour la LED et l'affichage sur la console série.
+Contrairement au polling, la boucle principale n'attend pas la fin de la
+conversion. Le vecteur d'interruption \verb|ADC_vect| est appelé
+automatiquement lorsque le bit \verb|ADIF| est activé.
 
-\acompleter{configuration de l'interruption ADC et programme associé}
+\subsubsection{Routine d'interruption ADC}
+
+\begin{lstlisting}
+ISR(ADC_vect)
+{
+    value_ADC = ADC;
+    conversion_done = true;
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-isr.png}{0.20}
+
+L'ISR lit immédiatement le résultat dans le registre \verb|ADC| et positionne
+\verb|conversion_done|. Elle reste volontairement courte : les affichages
+série sont réalisés dans \verb|loop()|, et non dans l'interruption.
+
+\subsubsection{Configuration de la LED}
+
+\begin{lstlisting}
+void set_pin_led()
+{
+    SetBit(DDRB, PB7);  // Configure PB7 as an output for the LED
+    ClrBit(PORTB, PB7); // Set PB7 to 0 to turn off the LED
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-set-pin-led.png}{0.20}
+
+PB7 est configurée en sortie et placée à zéro pour que la LED soit éteinte
+au démarrage.
+
+\subsubsection{Activation de l'ADC}
+
+\begin{lstlisting}
+void enableADC()
+{
+    SetBit(ADCSRA, ADEN); // Enable the ADC
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-enable-adc.png}{0.18}
+
+Le bit \verb|ADEN| active le convertisseur analogique-numérique.
+
+\subsubsection{Choix du prescaler}
+
+\begin{lstlisting}
+void set_prescaler()
+{
+    SetBit(ADCSRA, ADPS2);
+    SetBit(ADCSRA, ADPS1);
+    SetBit(ADCSRA, ADPS0);
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-set-prescaler.png}{0.18}
+
+Les bits \verb|ADPS2:0| valent 111, ce qui sélectionne une division par 128
+et une fréquence ADC de \qty{125}{\kilo\hertz} pour une horloge CPU de
+\qty{16}{\mega\hertz}.
+
+\subsubsection{Sélection du canal ADC}
+
+\begin{lstlisting}
+void select_ADC_channel()
+{
+    ClrBit(ADCSRB, MUX5);
+    ClrBit(ADMUX, MUX4);
+    ClrBit(ADMUX, MUX3);
+    ClrBit(ADMUX, MUX2);
+    SetBit(ADMUX, MUX1);
+    ClrBit(ADMUX, MUX0);
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-select-channel.png}{0.28}
+
+La combinaison des bits \verb|MUX| sélectionne le canal ADC2, relié à
+l'entrée analogique A2.
+
+\subsubsection{Sélection de la tension de référence}
+
+\begin{lstlisting}
+void set_reference_tension()
+{
+    ClrBit(ADMUX, REFS1);
+    SetBit(ADMUX, REFS0);
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-set-reference.png}{0.20}
+
+Les bits \verb|REFS1:0| sélectionnent AVcc comme référence. La plage de
+mesure va ainsi approximativement de 0 à \qty{5}{\volt}.
+
+\subsubsection{Activation des interruptions}
+
+\begin{lstlisting}
+void enable_ADC_interrupt()
+{
+    SetBit(ADCSRA, ADIE); // Enable ADC interrupt
+    sei();                // Enable global interrupts
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-enable-interrupt.png}{0.20}
+
+\verb|ADIE| autorise l'interruption de fin de conversion ADC et \verb|sei()|
+active globalement les interruptions du microcontrôleur.
+
+\subsubsection{Initialisation}
+
+\begin{lstlisting}
+void setup()
+{
+    Serial.begin(9600);
+    set_pin_led();
+    enableADC();
+    set_prescaler();
+    select_ADC_channel();
+    set_reference_tension();
+    enable_ADC_interrupt();
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-setup.png}{0.28}
+
+\verb|setup()| initialise la liaison série et appelle une seule fois les
+fonctions de configuration de la LED et de l'ADC.
+
+\subsubsection{Boucle principale}
+
+\begin{lstlisting}
+void loop()
+{
+    static unsigned long lastMillis = 0;
+    if (millis() - lastMillis >= DELAY_SECOND)
+    {
+        lastMillis = millis();
+        SetBit(ADCSRA, ADSC);
+    }
+
+    if (conversion_done)
+    {
+        conversion_done = false;
+        if (value_ADC >= THRESHOLD_ALARM)
+            SetBit(PORTB, PB7);
+        else
+            ClrBit(PORTB, PB7);
+
+        Serial.print("ADC = ");
+        Serial.println(value_ADC);
+        Serial.print("Vin = ");
+        Serial.println(value_ADC * VREF / 1024.0);
+        Serial.print("LED = ");
+        Serial.println(TestBit(PORTB, PB7) ? "ON" : "OFF");
+    }
+}
+\end{lstlisting}
+\codeimage{Assets/Rayso/tp3-loop.png}{0.48}
+
+Toutes les secondes, \verb|ADSC| lance une conversion puis la boucle
+continue sans attendre. Lorsque l'ISR a mis \verb|conversion_done| à vrai,
+le programme compare la valeur à 716, commande la LED et affiche le résultat.
 
 \subsection{Vérification sur la console série}
 
-\acompleter{relevés autour du seuil et comparaison avec le mode polling}
+Le résultat est identique au mode polling pour une même tension d'entrée.
+Le polling bloque la boucle pendant la conversion, tandis que l'interruption
+permet au programme principal de continuer d'autres traitements.

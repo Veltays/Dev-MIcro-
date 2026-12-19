@@ -1,31 +1,38 @@
 \subsection{Montage}
 
-Les deux extrémités du potentiomètre sont reliées au \qty{5}{\volt} et à
-la masse. Le curseur fournit la tension à mesurer sur une entrée analogique.
+Les deux extrémités du potentiomètre sont reliées au \qty{5}{\volt} et à la
+masse. Son curseur est relié à l'entrée analogique A0. Une breadboard permet
+de mesurer cette même tension au multimètre sans modifier le montage.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.72\textwidth]{Assets/Tp1/Montage/Montage.png}
+    \caption{Montage du potentiomètre sur l'entrée A0.}
+\end{figure}
+
+\newpage
 
 \subsection{Code}
 
 La mesure est effectuée toutes les secondes à l'aide de \verb|millis()|.
-La fonction \verb|analogReference()| permet de choisir la référence et
-\verb|analogRead()| donne le résultat de la conversion sur 10 bits.
-La valeur est envoyée à la console série via l'UART.
+La référence par défaut est la tension AVcc, soit environ \qty{5}{\volt}, et
+\verb|analogRead()| renvoie un résultat compris entre 0 et 1023. La tension
+estimée est calculée par $V_\mathrm{in}=N\times 5/1023$.
 
-\acompleter{programme ADC utilisant les fonctions Arduino}
+\codeimage{Assets/Rayso/tp1-arduino.png}{0.65}
+
+Le test de soustraction entre deux valeurs de \verb|millis()| reste valable
+lorsque le compteur déborde : la boucle est non bloquante.
 
 \subsection{Vérification sur la console série}
 
-\begin{table}[H]
+Les valeurs estimées ont été comparées aux mesures du multimètre dans le
+fichier Excel fourni avec le projet. Les deux séries suivent la même tendance.
+Les écarts s'expliquent par la quantification sur 10 bits, la tolérance du
+potentiomètre et la précision des appareils de mesure.
+
+\begin{figure}[H]
     \centering
-    \begin{tabular}{ccc}
-        \toprule
-        Tension estimée & Code ADC attendu & Code ADC relevé \\
-        \midrule
-        \qty{0}{\volt}   & -- & -- \\
-        \qty{1}{\volt}   & -- & -- \\
-        \qty{2.5}{\volt} & -- & -- \\
-        \qty{4}{\volt}   & -- & -- \\
-        \qty{5}{\volt}   & -- & -- \\
-        \bottomrule
-    \end{tabular}
-    \caption{Comparaison des codes ADC attendus et relevés.}
-\end{table}
+    \includegraphics[width=1\textwidth]{Assets/Tp1/TableauExclTP1.png}
+    \caption{Comparaison entre la tension estimée et la mesure réelle.}
+\end{figure}
