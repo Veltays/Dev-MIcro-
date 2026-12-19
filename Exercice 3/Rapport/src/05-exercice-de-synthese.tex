@@ -1,0 +1,238 @@
+\section{Exercice de synthèse}
+
+\subsection{Étude préalable}
+
+\subsubsection{Étude pour l'ADC}
+
+\textbf{Calculer la résolution ADC pour $V_\mathrm{ref} = \qty{5}{\volt}$
+et $n = 10$ bits.}
+
+Pour ce faire, j'ai réalisé un fichier Excel, comme la consigne le demande,
+qui va calculer la résolution ADC pour $V_\mathrm{ref} = \qty{5}{\volt}$
+et $n = 10$ bits, et qui va me permettre de calculer la valeur numérique
+pour une tension d'entrée de \qty{3.5}{\volt}, ainsi que l'erreur maximale
+réelle de quantification sur ce seuil.
+
+\[
+ADC = \frac{V_\mathrm{in}}{V_\mathrm{ref}} \times 2^n
+\]
+
+On applique la formule pour $V_\mathrm{ref} = \qty{5}{\volt}$,
+$n = 10$ bits et $V_\mathrm{in} = \qty{3.5}{\volt}$, ce qui nous donne :
+
+\[
+ADC = \frac{3.5}{5} \times 2^{10}
+\]
+
+Soit :
+
+\[
+ADC \simeq 716
+\]
+
+\textbf{Compléter un tableau $V_\mathrm{in}$ ; valeur ADC pour
+\qty{0}{\volt}, \qty{1}{\volt}, \qty{2.5}{\volt}, \qty{3}{\volt},
+\qty{4}{\volt} et \qty{5}{\volt}.}
+
+J'ai également calculé les valeurs ADC pour \qty{0}{\volt},
+\qty{1}{\volt}, \qty{2.5}{\volt}, \qty{3}{\volt}, \qty{4}{\volt}
+et \qty{5}{\volt}, afin d'avoir une meilleure idée des valeurs numériques
+obtenues pour ces tensions d'entrée.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Assets/Synthèse/Excel.png}
+    \caption{Calcul des valeurs ADC et des fréquences dans Excel}
+\end{figure}
+
+Pour ce faire, j'ai utilisé la formule suivante :
+
+\[
+ADC = \frac{V_\mathrm{in}}{V_\mathrm{ref}} \times 2^n
+\]
+
+Qui, traduite dans Excel, donne la formule suivante :
+
+\begin{verbatim}
+=(F4/$C$5)*2^$C$4
+\end{verbatim}
+
+Où C5 correspond à la tension de référence, C4 correspond au nombre
+de bits de l'ADC et F4 correspond à la tension d'entrée.
+
+\textbf{En tenant compte d'une échelle linéaire, comment calculer
+la fréquence théorique voulue à partir de la valeur ADC ?
+Trouver la formule à utiliser dans le code en se basant sur une
+équation linéaire de type $f = a \cdot ADC + b$.}
+
+L'idée est d'avoir la fonction de transfert entre la valeur ADC
+obtenue à partir de la tension d'entrée et la fréquence de sortie
+que l'on souhaite obtenir.
+
+Dans notre cas, nous avons comme consigne d'avoir une fréquence
+de sortie qui va de \qty{125}{\hertz} à \qty{100}{\kilo\hertz}.
+On sait que notre ADC ne va que de 0 à 1023. On va donc devoir
+utiliser une équation linéaire pour avoir la fréquence de sortie
+en fonction de la valeur ADC.
+
+On sait que pour un ADC de 0, on aura une fréquence de
+\qty{125}{\hertz}, et que pour un ADC de 1023, on aura une
+fréquence de \qty{100}{\kilo\hertz}.
+
+On va donc devoir trouver les coefficients $a$ et $b$ pour
+avoir notre équation linéaire.
+
+Pour calculer $a$, qui correspond ici à la pente, nous utilisons
+la formule suivante :
+
+\[
+a = m = \frac{y_2 - y_1}{x_2 - x_1}
+\]
+
+Soit :
+
+\[
+a = m = \frac{100\,000 - 125}{1023 - 0}
+\]
+
+\[
+a = m = \frac{99\,875}{1023} \simeq 97.6295
+\]
+
+Pour $b$, il correspond à $y(0)$, soit :
+
+\[
+b = 125
+\]
+
+On a donc notre formule. Notre fréquence est égale à :
+
+\[
+f = a \cdot ADC + b
+\]
+
+Soit :
+
+\[
+f = 97.6295 \cdot ADC + 125
+\]
+
+On peut vérifier pour 0 et pour 1000 :
+
+\[
+f = 97.6295 \cdot 0 + 125 = \qty{125}{\hertz}
+\]
+
+\[
+f = 97.6295 \cdot 1000 + 125 = \qty{97754.5}{\hertz}
+\]
+
+\subsubsection{Étude pour le timer en mode CTC}
+
+\textbf{Choisir le prescaler adéquat pour couvrir les fréquences
+de \qty{125}{\hertz} à \qty{100}{\kilo\hertz}.}
+
+Pour ce faire, nous devons trouver un prescaler qui va nous permettre
+d'avoir une fréquence de sortie entre \qty{125}{\hertz} et
+\qty{100}{\kilo\hertz}.
+
+J'avais par conséquent choisi, par défaut, un prescaler de 64,
+qui donne une fréquence de :
+
+\[
+f_\mathrm{timer} = \frac{\qty{16}{\mega\hertz}}{64}
+= \qty{250}{\kilo\hertz}
+\]
+
+Cette fréquence est supérieure à notre fréquence maximale de
+\qty{100}{\kilo\hertz}.
+
+En théorie, cette fréquence serait suffisante. Cependant, pour notre
+application, après avoir fait plusieurs calculs, j'ai remarqué que
+plus la fréquence souhaitée était élevée, plus le nombre de ticks
+nécessaires par demi-période se rapprochait de 1.
+
+Par exemple, pour des fréquences de \qty{60}{\kilo\hertz},
+\qty{90}{\kilo\hertz} et \qty{100}{\kilo\hertz}, on obtient
+respectivement environ 2.08, 1.39 et 1.25 ticks.
+
+Il est donc impossible pour le compteur TCNT1 de compter exactement
+ce nombre de ticks, étant donné qu'il s'agit d'un compteur de 16 bits
+qui ne peut prendre que des valeurs entières.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Assets/Synthèse/PS64FAUX.png}
+    \caption{Calcul des valeurs avec un prescaler de 64}
+\end{figure}
+
+J'ai donc choisi de redescendre à un prescaler de 8, qui me donne
+une fréquence de :
+
+\[
+f_\mathrm{timer} = \frac{\qty{16}{\mega\hertz}}{8}
+= \qty{2}{\mega\hertz}
+\]
+
+Cette fréquence est largement supérieure à notre fréquence maximale
+de \qty{100}{\kilo\hertz} et nous permet d'avoir des valeurs de
+compteur plus cohérentes et une meilleure précision pour notre
+application, comme on peut le voir dans le tableau ci-dessous.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Assets/Synthèse/Excel.png}
+    \caption{Calcul des valeurs avec un prescaler de 8}
+\end{figure}
+
+\textbf{Calculer OCR1A pour les valeurs ADC du tableau déterminé
+ci-dessus.}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Assets/Synthèse/Excel.png}
+    \caption{Valeurs calculées pour le registre OCR1A}
+\end{figure}
+
+\textbf{Déterminer une formule pour calculer OCR1A à partir
+de la fréquence CPU et du prescaler.}
+
+La formule utilisée pour calculer OCR1A est la suivante,
+avec comme données :
+
+\begin{itemize}
+    \item $f_d$ : fréquence désirée ;
+    \item $T_\mathrm{tick}$ : durée d'un tick du timer.
+\end{itemize}
+
+\[
+OCR1A = \frac{1}{2 \cdot f_d \cdot T_\mathrm{tick}} - 1
+\]
+
+On prend donc la période de la fréquence désirée, puis on regarde
+combien de ticks du timer il y a dans cette période.
+
+On divise ensuite par 2, car il faut un front montant et un front
+descendant pour avoir une période complète, et on soustrait 1,
+car le compteur commence à 0.
+
+Sachant que la durée d'un tick du timer est égale à :
+
+\[
+T_\mathrm{tick} = \frac{Prescaler}{f_\mathrm{CPU}}
+\]
+
+On obtient donc :
+
+\[
+OCR1A = \frac{f_\mathrm{CPU}}{2 \cdot Prescaler \cdot f_d} - 1
+\]
+
+Dans Excel, cela se traduit de la manière suivante :
+
+\begin{verbatim}
+=ARRONDI(((1/$H4)/$C$17)/2-1;0)
+\end{verbatim}
+
+Où H4 correspond à la fréquence désirée et C17 correspond
+à la durée d'un tick du timer.

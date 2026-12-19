@@ -9,5 +9,6 @@
         "Rapport/rapport.synctex.gz": true,
         "Rapport/tmp": true,
         "Rapport/scripts": true
-    }
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:venv"
 }
